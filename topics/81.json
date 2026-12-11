@@ -1,0 +1,55 @@
+{
+  "id": 81,
+  "title": "Diverticular disease",
+  "subtitle": "Hinchey, no-antibiotic care, Hartmann's vs anastomosis",
+  "specialty": "colorectal",
+  "source_doc": "Colorectal Surgery – Complete exit-exam notes",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🌀",
+      "title": "Diverticular disease",
+      "body": "In Asians, diverticula are often **right-sided** — so right-sided diverticulitis mimics appendicitis."
+    },
+    {
+      "type": "classification",
+      "title": "Modified Hinchey",
+      "body": "Ia / Ib | Phlegmon / pericolic abscess\nII | Distant or pelvic abscess\nIII | **Purulent** peritonitis\nIV | Faecal peritonitis"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "≥3–4 cm | abscess → **percutaneous** drainage\n6–8 wk | colonoscopy after complicated episode\n2 | attacks — no longer an automatic colectomy trigger"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Immunocompetent, uncomplicated diverticulitis on CT. Antibiotics?",
+      "reveal": "Not always — selected patients can be managed **without** antibiotics (DIABOLO, AVOD)."
+    },
+    {
+      "type": "pathophys",
+      "title": "Hartmann's or anastomosis?",
+      "body": "💡 Calm weather: rebuild the **bridge** with a temporary detour (ileostomy). Hurricane: close the road (end colostomy) — many never reopen."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Hartmann's for every perforated diverticulitis?”\n✗ Always Hartmann's\n✓ Stable: resection, **primary** anastomosis ± loop ileostomy (DIVERTI, LADIES)"
+    },
+    {
+      "type": "management",
+      "title": "Colovesical fistula",
+      "body": "Pneumaturia, faecaluria, recurrent UTI\nCT: air in **bladder**\nColonoscopy ± cystoscopy to exclude cancer\nSigmoid colectomy, bladder repair, omentum"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Hinchey IV, septic shock, on steroids. Operation?",
+      "reveal": "**Hartmann's** procedure (or damage control if very unstable)."
+    }
+  ],
+  "references": [
+    "Hall J et al. ASCRS clinical practice guidelines for left-sided colonic diverticulitis. Dis Colon Rectum 2020;63:728-747. PMID 32384404."
+  ]
+}

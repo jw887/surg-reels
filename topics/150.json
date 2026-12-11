@@ -1,0 +1,58 @@
+{
+  "id": 150,
+  "title": "Oral cavity & laryngeal cancer",
+  "subtitle": "Betel quid, the N0 neck, larynx preservation",
+  "specialty": "general",
+  "source_doc": "150 – Oral cavity & laryngeal cancer",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "👅",
+      "title": "Oral & laryngeal cancer",
+      "body": "In Malaysia **betel quid** drives oral cancer. A non-healing tongue ulcer over 3 weeks needs a biopsy."
+    },
+    {
+      "type": "classification",
+      "title": "Neck dissection",
+      "body": "Radical | I–V + SCM, IJV, SAN\nModified radical | I–V, preserve ≥1 of SAN/IJV/SCM\nSelective | e.g. **supraomohyoid** I–III\nExtended | Extra structures"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": ">90% | squamous cell carcinoma\n~1 cm | clinical margin, oral cavity\n>3–4 mm | DOI → elective neck dissection\n88% | larynx kept at 2 yr, CRT (**RTOG 91-11**)"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "cN0 tongue cancer, depth of invasion 6 mm. Neck?",
+      "reveal": "**Elective** selective neck dissection (I–IV for tongue) — D'Cruz: better survival than wait-and-watch."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why early glottic cancer does well",
+      "body": "True cords have almost no **lymphatics**, and hoarseness appears early — so nodes are rarely involved."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Adding cisplatin to adjuvant RT for perineural invasion?”\n✗ Perineural alone\n✓ Cisplatin for **positive margins** or extranodal extension."
+    },
+    {
+      "type": "management",
+      "title": "Larynx by stage",
+      "body": "T1 glottic: laser or RT\nT2: RT, laser or partial laryngectomy\nT3: chemoradiotherapy (organ preservation)\nT4a cartilage: **total laryngectomy** + adjuvant\nStridor: awake tracheostomy"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Post-laryngectomy patient desaturates. Where does the oxygen mask go?",
+      "reveal": "Over the **stoma** — the airway is completely separated from the mouth and nose."
+    }
+  ],
+  "references": [
+    "D'Cruz AK et al. Elective versus therapeutic neck dissection in node-negative oral cancer. N Engl J Med 2015;373:521-529. PMID 26027881.",
+    "Forastiere AA et al. Concurrent chemoradiotherapy for organ preservation in advanced laryngeal cancer (RTOG 91-11). N Engl J Med 2003;349:2091-2098. PMID 14645636.",
+    "Bernier J et al. Postoperative irradiation with or without chemotherapy (EORTC 22931). N Engl J Med 2004;350:1945-1952. PMID 15128894.",
+    "Mehanna H et al. PET-CT surveillance versus neck dissection (PET-NECK). N Engl J Med 2016;374:1444-1454. PMID 27007578."
+  ]
+}

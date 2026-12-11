@@ -1,0 +1,58 @@
+{
+  "id": 135,
+  "title": "Head injury, EDH & SDH",
+  "subtitle": "Secondary injury, CT rules, burr hole, craniotomy",
+  "specialty": "neuro",
+  "source_doc": "135–136 – Neurosurgery – Complete exit-exam notes",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🪖",
+      "title": "Head injury",
+      "body": "The primary injury is done at impact. Your job is stopping **secondary** injury — hypoxia, hypotension, expanding clot."
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "≥110 | SBP, age 15–49 or >70\n>30 mL | EDH → evacuate\n>10 mm / >5 mm | **ASDH** thickness / shift\n<3 h | tranexamic acid (CRASH-3)"
+    },
+    {
+      "type": "classification",
+      "title": "Bleeds",
+      "body": "EDH | Middle meningeal artery; lucid interval; **convex** lens\nAcute SDH | Bridging veins; crescent; brain injured\nChronic SDH | Elderly, anticoagulants; burr hole + drain"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Key step after evacuating an EDH, to stop re-accumulation?",
+      "reveal": "Dural **hitch** (tenting) sutures to the bone edge and flap."
+    },
+    {
+      "type": "pathophys",
+      "title": "Lucid interval",
+      "body": "The brain under an EDH is often barely hurt.\n💡 A slow leak behind a **door**: fine until the water reaches the handle, then flooding."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Dexamethasone for chronic subdural haematoma?”\n✗ Steroids\n✓ Dex-CSDH: **worse** outcomes — burr hole, subdural drain, consider MMA embolisation"
+    },
+    {
+      "type": "management",
+      "title": "District burr hole",
+      "body": "Only if herniating and transfer too late\nSide of the **dilated** pupil\nTemporal: 2–3 cm above zygoma, 2 cm before tragus\nEvacuate, haemostasis\nTransfer immediately"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Base-of-skull fracture with CSF rhinorrhoea. Which tube must you avoid?",
+      "reveal": "**Nasogastric** tube (and nasal airway) — use orogastric."
+    }
+  ],
+  "references": [
+    "Carney N et al. Guidelines for the management of severe TBI, 4th ed. Neurosurgery 2017;80:6-15. PMID 27654000.",
+    "CRASH-3 trial collaborators. Tranexamic acid in acute traumatic brain injury. Lancet 2019;394:1713-1723. PMID 31623894.",
+    "Hutchinson PJ et al. Trial of dexamethasone for chronic subdural hematoma (Dex-CSDH). N Engl J Med 2020;383:2616-2627. PMID 33326713.",
+    "NICE. Head injury: assessment and early management (NG232). 2023."
+  ]
+}

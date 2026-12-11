@@ -1,0 +1,58 @@
+{
+  "id": 151,
+  "title": "MEN, phaeochromocytoma & pancreatic NETs",
+  "subtitle": "Alpha before beta, RET codons, insulinoma",
+  "specialty": "breast-endo",
+  "source_doc": "151 – MEN syndromes, phaeochromocytoma & neuroendocrine tumours",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "⚡",
+      "title": "MEN & phaeochromocytoma",
+      "body": "Always exclude a **phaeochromocytoma** before operating on medullary thyroid cancer or any MEN2 patient."
+    },
+    {
+      "type": "classification",
+      "title": "MEN syndromes",
+      "body": "MEN1 | Parathyroid, pancreas, pituitary (11q13)\nMEN2A | MTC, phaeo, **hyperparathyroidism** (RET)\nMEN2B | MTC, phaeo, mucosal neuromas, marfanoid"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "7–14 d | **alpha**-blockade before surgery\n30–40% | phaeos hereditary — test all\n<1 yr | thyroidectomy for RET M918T\n≤5 yr | thyroidectomy for RET C634"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "First-line biochemical test for phaeochromocytoma?",
+      "reveal": "Plasma free (or 24-h urine fractionated) **metanephrines** — image only after biochemistry."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why alpha before beta",
+      "body": "Beta-blockade alone removes beta-2 **vasodilatation** → unopposed alpha vasoconstriction → hypertensive crisis and heart failure."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“The rule of 10s for phaeochromocytoma?”\n✗ 10% hereditary, 10% malignant\n✓ ~30–40% **hereditary**; WHO 2022 calls all potentially metastatic."
+    },
+    {
+      "type": "management",
+      "title": "Phaeo surgery",
+      "body": "Alpha-blocker 7–14 days\nHigh-salt diet and fluids\nBeta-blocker only after alpha\nLaparoscopic adrenalectomy, early vein ligation\nPost-op: **hypotension**, hypoglycaemia"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "MEN1 hyperparathyroidism. Operation?",
+      "reveal": "**Subtotal** (3½-gland) or total parathyroidectomy with autotransplant, plus transcervical thymectomy."
+    }
+  ],
+  "references": [
+    "Wells SA Jr et al. Revised ATA guidelines for medullary thyroid carcinoma. Thyroid 2015;25:567-610. PMID 25810047.",
+    "Lenders JW et al. Pheochromocytoma and paraganglioma: Endocrine Society guideline. J Clin Endocrinol Metab 2014;99:1915-1942. PMID 24893135.",
+    "Thakker RV et al. Clinical practice guidelines for MEN1. J Clin Endocrinol Metab 2012;97:2990-3011. PMID 22723327.",
+    "Falconi M et al. ENETS consensus guidelines for pancreatic NETs. Neuroendocrinology 2016;103:153-171. PMID 26742109."
+  ]
+}

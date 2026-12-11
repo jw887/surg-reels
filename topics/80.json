@@ -1,0 +1,56 @@
+{
+  "id": 80,
+  "title": "Inflammatory bowel disease",
+  "subtitle": "UC vs Crohn's, acute severe colitis, Crohn's vs TB",
+  "specialty": "colorectal",
+  "source_doc": "Colorectal Surgery – Complete exit-exam notes",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🔥",
+      "title": "IBD",
+      "body": "Surgery **cures** ulcerative colitis but not Crohn's — so in Crohn's you preserve every centimetre of bowel."
+    },
+    {
+      "type": "classification",
+      "title": "UC vs Crohn's",
+      "body": "UC | Rectum up, continuous, mucosal\nCrohn's | Mouth to anus, skip, **transmural**\nSmoking | Protects in UC; harms in Crohn's"
+    },
+    {
+      "type": "numbers",
+      "title": "ASUC numbers",
+      "body": "≥6 | bloody stools/day + toxicity (Truelove–Witts)\n100 mg | IV hydrocortisone 6-hourly\nDay 3 | >8 stools or CRP >45 → **rescue**\n~Day 7 | no response → colectomy"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Emergency operation for acute severe UC?",
+      "reveal": "**Subtotal** colectomy with end ileostomy; rectal stump left — never a pouch in an emergency."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Bloody colitis — withhold VTE prophylaxis?”\n✗ Hold heparin\n✓ IBD is **prothrombotic** — give prophylaxis despite bleeding."
+    },
+    {
+      "type": "classification",
+      "title": "Crohn's or TB? (Malaysia)",
+      "body": "TB | Transverse ulcers, **caseating** granulomas, patulous valve\nCrohn's | Longitudinal ulcers, skip lesions, perianal disease\nUnsure | Anti-TB trial first"
+    },
+    {
+      "type": "management",
+      "title": "Crohn's surgery",
+      "body": "Operate for complications\nDrain abscess percutaneously first\n**Stricturoplasty** for short strictures\nStop smoking, wean steroids, feed\nColonoscopy at 6–12 months"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Commonest complication after ileal pouch–anal anastomosis?",
+      "reveal": "**Pouchitis** — treat with metronidazole or ciprofloxacin."
+    }
+  ],
+  "references": [
+    "Spinelli A et al. ECCO guidelines on therapeutics in ulcerative colitis: surgical treatment. J Crohns Colitis 2022;16:179-189. PMID 34635910.",
+    "Adamina M et al. ECCO guidelines on therapeutics in Crohn's disease: surgical treatment. J Crohns Colitis 2020;14:155-168. PMID 31742338."
+  ]
+}

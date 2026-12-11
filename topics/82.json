@@ -1,0 +1,51 @@
+{
+  "id": 82,
+  "title": "Lower GI bleeding & angiodysplasia",
+  "subtitle": "Shock index, Oakland, CTA first, no blind resection",
+  "specialty": "colorectal",
+  "source_doc": "Colorectal Surgery – Complete exit-exam notes",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🩸",
+      "title": "Lower GI bleeding",
+      "body": "Most stop on their own. The unstable one gets a **CT angiogram** first — not a blind laparotomy."
+    },
+    {
+      "type": "classification",
+      "title": "Causes",
+      "body": "Diverticular | Commonest, painless\nAngiodysplasia | Elderly, right colon, aortic stenosis (**Heyde's**)\nColitis | Ischaemic, infective, IBD\nUpper GI | Up to 15% of severe bleeds"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": ">1 | **shock index** = unstable\n≤8 | Oakland score → outpatient\n70–90 g/L | Hb target\n80–100 g/L | with cardiovascular disease"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Brisk haematochezia, shocked, high urea. First test?",
+      "reveal": "**OGDS** — an upper GI source causes up to 15% of severe haematochezia."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Stop aspirin in every lower GI bleed?”\n✗ Stop all antiplatelets\n✓ **Continue** secondary-prevention aspirin; discuss DAPT with cardiology."
+    },
+    {
+      "type": "management",
+      "title": "Unstable patient",
+      "body": "Resuscitate, restrictive transfusion\nCT angiography\nSuperselective **embolisation**\nCTA negative → OGDS\nStable → colonoscopy after prep"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Exsanguinating, source never found. Operation?",
+      "reveal": "**Subtotal** colectomy — never a blind segmental resection."
+    }
+  ],
+  "references": [
+    "Oakland K et al. BSG guideline on acute lower gastrointestinal bleeding. Gut 2019;68:776-789. PMID 30792244.",
+    "Sengupta N et al. ACG guideline: management of lower GI bleeding. Am J Gastroenterol 2023;118:208-231. PMID 36735555."
+  ]
+}

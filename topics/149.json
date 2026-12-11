@@ -1,0 +1,59 @@
+{
+  "id": 149,
+  "title": "Perioperative anticoagulation & reversal",
+  "subtitle": "Bridging, PAUSE, antiplatelets, reversal agents",
+  "specialty": "general",
+  "source_doc": "149 – Perioperative anticoagulation, bleeding disorders & reversal",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🩸",
+      "title": "Anticoagulants & surgery",
+      "body": "Weigh **thrombotic** risk off the drug against the bleeding risk of the operation — write both down."
+    },
+    {
+      "type": "numbers",
+      "title": "Stop times",
+      "body": "Warfarin | 5 days; INR ≤1.5 day before\nXa inhibitor | 1 day low-risk, 2 days high-risk\nClopidogrel | 5 days\nTicagrelor 3–5 d; **prasugrel** 7 d"
+    },
+    {
+      "type": "classification",
+      "title": "Bridge?",
+      "body": "High risk | Mechanical **mitral** valve, stroke/VTE <3 mo\nModerate | Individualise\nLow | AF CHA₂DS₂-VASc ≤4; old VTE — no bridge"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "In BRIDGE, what did LMWH bridging do in AF?",
+      "reveal": "More **major bleeding**, no fewer strokes or emboli."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why warfarin is slow",
+      "body": "Warfarin shuts the clotting-factor **factory**.\n💡 Vitamin K restarts it (6–12 h); PCC delivers ready-made factors now."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Give FFP to correct a high INR in cirrhosis before a procedure?”\n✗ Chase the INR\n✓ Haemostasis is **rebalanced** — target fibrinogen and platelets, use TEG/ROTEM."
+    },
+    {
+      "type": "management",
+      "title": "Reversal",
+      "body": "Warfarin: IV vitamin K + 4-factor PCC\nDabigatran: **idarucizumab** 5 g\nXa inhibitors: andexanet or PCC 50 IU/kg\nHeparin: protamine\nMajor bleed: tranexamic acid early"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Elective PCI with a stent 2 months ago; rectal cancer needs surgery. Earliest time?",
+      "reveal": "After at least **1 month** of DAPT, with cardiology — continue aspirin, stop ticagrelor 3–5 days before."
+    }
+  ],
+  "references": [
+    "Douketis JD et al. Perioperative bridging anticoagulation in atrial fibrillation (BRIDGE). N Engl J Med 2015;373:823-833. PMID 26095867.",
+    "Douketis JD et al. Perioperative management of patients with AF receiving a DOAC (PAUSE). JAMA Intern Med 2019;179:1469-1478. PMID 31380891.",
+    "Douketis JD et al. Perioperative management of antithrombotic therapy: ACCP guideline. Chest 2022;162:e207-e243. PMID 35964704.",
+    "Halvorsen S et al. 2022 ESC Guidelines on non-cardiac surgery. Eur Heart J 2022;43:3826-3924. PMID 36017553.",
+    "Pollack CV Jr et al. Idarucizumab for dabigatran reversal (RE-VERSE AD). N Engl J Med 2017;377:431-441. PMID 28693366."
+  ]
+}

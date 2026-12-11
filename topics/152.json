@@ -1,0 +1,58 @@
+{
+  "id": 152,
+  "title": "Large bowel obstruction & volvulus",
+  "subtitle": "Closed loop, detorsion, SEMS, Ogilvie's",
+  "specialty": "colorectal",
+  "source_doc": "152 – Large bowel obstruction & volvulus",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🎈",
+      "title": "Large bowel obstruction",
+      "body": "A competent ileocaecal valve makes a **closed loop** — and the caecum blows first."
+    },
+    {
+      "type": "classification",
+      "title": "Volvulus",
+      "body": "Sigmoid | Elderly; **coffee-bean** sign → endoscopic detorsion\nCaecal | Younger; mobile caecum → right hemicolectomy\nTransverse | Rare"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "~60% | LBO due to colorectal cancer\n>12 cm | tender caecum → laparotomy\n2 mg | IV **neostigmine** for Ogilvie's\n45–70% | volvulus recurrence without resection"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Why does the caecum perforate in distal obstruction?",
+      "reveal": "Law of **Laplace** — wall tension ∝ radius, and the caecum is widest."
+    },
+    {
+      "type": "pathophys",
+      "title": "Ogilvie's",
+      "body": "Massive colonic dilatation with no mechanical cause — autonomic imbalance after surgery, illness, **opioids**, low K/Mg/Ca."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Endoscopic detorsion for caecal volvulus?”\n✗ Endoscopy — low success, delays surgery\n✓ **Right hemicolectomy**"
+    },
+    {
+      "type": "management",
+      "title": "Sigmoid volvulus",
+      "body": "Resuscitate; CT\nNo ischaemia → flexible sigmoidoscopic **detorsion** + flatus tube\nSigmoid colectomy same admission\nIschaemia or failure → Hartmann's"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Obstructing sigmoid cancer, septic shock, faecal peritonitis. Operation?",
+      "reveal": "**Hartmann's** procedure."
+    }
+  ],
+  "references": [
+    "Alavi K et al. ASCRS guidelines for colonic volvulus and acute colonic pseudo-obstruction. Dis Colon Rectum 2021;64:1046-1057. PMID 34016826.",
+    "Pisano M et al. 2017 WSES guidelines on colon and rectal cancer emergencies. World J Emerg Surg 2018;13:36. PMID 30123315.",
+    "van Hooft JE et al. Self-expandable metal stents for obstructing colonic cancer: ESGE Guideline Update 2020. Endoscopy 2020;52:389-407. PMID 32259849.",
+    "Ponec RJ et al. Neostigmine for the treatment of acute colonic pseudo-obstruction. N Engl J Med 1999;341:137-141. PMID 10403850."
+  ]
+}

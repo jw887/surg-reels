@@ -141,3 +141,36 @@ All 35 PMIDs cited in this batch were checked against PubMed.
 
 ### 155, 156, 157, 158, 159, 162
 - No errors found against the cited guidelines and trials.
+
+## Batch 5 – topics 149–153, 135–136, 80–82
+
+All 30 PMIDs cited on these reels were checked against PubMed (esummary), and all match.
+135/136 share one neurosurgery doc, and 80–82 come from the combined colorectal doc. Each
+topic got its own reel.
+
+### 150 – Oral cavity & laryngeal cancer
+- **RTOG 91-11 larynx preservation:** the doc says about 84% at 2 years, but the trial abstract
+  (PMID 14645636) reports **88%** for concurrent cisplatin-RT, against 75% for induction
+  chemotherapy then RT and 70% for RT alone. The card uses 88%.
+
+### 153 – Mesenteric ischaemia
+- **Mortality:** the doc says around 50%, and your vascular notes say 50–70%. The card quotes
+  ~50–70% for acute arterial AMI.
+
+### 151 – MEN / phaeochromocytoma
+- The "rule of 10s" is shown as an exam trap. About 30–40% of phaeochromocytomas are
+  hereditary, and WHO 2022 calls them all potentially metastatic.
+
+### 135–136 – Head injury, raised ICP
+- **Outdated points the cards avoid:** steroids, loop diuretics and hypothermia in "stage 2"
+  ICP control; treating ICP over 20–25 (BTF 4th says over 22); SBP over 90 as the target;
+  dexamethasone for chronic SDH (Dex-CSDH).
+- **EVD height** is in cmH₂O: 10 cmH₂O ≈ 7.4 mmHg, not 10 mmHg.
+
+### 80–82 – IBD, diverticular disease, lower GI bleeding
+- **Outdated points the cards avoid:** stopping all aspirin, routine NG aspirate, and red cell
+  scan first in LGIB; antibiotics for all uncomplicated diverticulitis; colectomy after two
+  attacks; "wait and see" in acute severe UC.
+
+### 149, 152
+- No errors found against the cited guidelines and trials.

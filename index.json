@@ -225,6 +225,56 @@
       "id": 154,
       "title": "Enterocutaneous fistula & intestinal failure",
       "specialty": "colorectal"
+    },
+    {
+      "id": 153,
+      "title": "Mesenteric ischaemia & ischaemic colitis",
+      "specialty": "vascular"
+    },
+    {
+      "id": 152,
+      "title": "Large bowel obstruction & volvulus",
+      "specialty": "colorectal"
+    },
+    {
+      "id": 151,
+      "title": "MEN, phaeochromocytoma & pancreatic NETs",
+      "specialty": "breast-endo"
+    },
+    {
+      "id": 150,
+      "title": "Oral cavity & laryngeal cancer",
+      "specialty": "general"
+    },
+    {
+      "id": 149,
+      "title": "Perioperative anticoagulation & reversal",
+      "specialty": "general"
+    },
+    {
+      "id": 136,
+      "title": "Raised ICP, shunts & lumbar puncture",
+      "specialty": "neuro"
+    },
+    {
+      "id": 135,
+      "title": "Head injury, EDH & SDH",
+      "specialty": "neuro"
+    },
+    {
+      "id": 82,
+      "title": "Lower GI bleeding & angiodysplasia",
+      "specialty": "colorectal"
+    },
+    {
+      "id": 81,
+      "title": "Diverticular disease",
+      "specialty": "colorectal"
+    },
+    {
+      "id": 80,
+      "title": "Inflammatory bowel disease",
+      "specialty": "colorectal"
     }
   ]
 }

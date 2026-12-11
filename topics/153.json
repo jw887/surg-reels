@@ -1,0 +1,57 @@
+{
+  "id": 153,
+  "title": "Mesenteric ischaemia & ischaemic colitis",
+  "subtitle": "Pain out of proportion, CTA, revascularise",
+  "specialty": "vascular",
+  "source_doc": "153 – Acute mesenteric ischaemia & ischaemic colitis",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🩸",
+      "title": "Acute mesenteric ischaemia",
+      "body": "Pain **out of proportion** to signs in an older patient with AF — get a CT angiogram now, not a lactate."
+    },
+    {
+      "type": "classification",
+      "title": "Four types",
+      "body": "Embolic | ~40–50%; AF; spares proximal jejunum\nThrombotic | SMA origin; prior food fear\nNOMI | Low-flow, vasopressors\n**Venous** | Thrombophilia; anticoagulate"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "~50–70% | mortality, arterial AMI\n3–10 cm | embolus lodges beyond SMA origin\n24–48 h | **second-look** laparotomy\n<48 h | colonoscopy in ischaemic colitis"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Lactate 2.1, soft abdomen, AF, severe pain. Reassured?",
+      "reveal": "**No** — lactate rises late. Heparin, antibiotics, immediate CT angiography."
+    },
+    {
+      "type": "pathophys",
+      "title": "Watershed areas",
+      "body": "Griffiths' point — **splenic flexure** (SMA–IMA).\nSudeck's point — rectosigmoid (IMA–internal iliac).\nAcute occlusion leaves no time to grow collaterals."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Resect the dusky bowel first, then revascularise?”\n✗ Resect first\n✓ **Revascularise** first; resect only frankly dead bowel; second look at 24–48 h."
+    },
+    {
+      "type": "management",
+      "title": "Arterial AMI",
+      "body": "Resuscitate; IV **heparin**; antibiotics\nCTA triple phase\nPeritonitis → laparotomy (hybrid theatre ideally)\nEmbolectomy, bypass or ROMS\nDamage control + second look"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Bloody diarrhoea on day 2 after open AAA repair. Next step?",
+      "reveal": "Urgent **flexible sigmoidoscopy** — ischaemic colitis from IMA ligation."
+    }
+  ],
+  "references": [
+    "Björck M et al. ESVS guidelines on diseases of mesenteric arteries and veins. Eur J Vasc Endovasc Surg 2017;53:460-510. PMID 28359440.",
+    "Bala M et al. Acute mesenteric ischemia: updated WSES guidelines. World J Emerg Surg 2022;17:54. PMID 36261857.",
+    "Brandt LJ et al. ACG clinical guideline: colon ischemia. Am J Gastroenterol 2015;110:18-44. PMID 25559486."
+  ]
+}

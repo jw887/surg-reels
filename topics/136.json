@@ -1,0 +1,57 @@
+{
+  "id": 136,
+  "title": "Raised ICP, shunts & lumbar puncture",
+  "subtitle": "Monro–Kellie, mannitol, EVD, VP shunt in the abdomen",
+  "specialty": "neuro",
+  "source_doc": "135–136 – Neurosurgery – Complete exit-exam notes",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧠",
+      "title": "Raised ICP",
+      "body": "The skull is a fixed box. Once CSF and venous blood are squeezed out, one more mL makes **ICP** spike."
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": ">22 mmHg | treat ICP (BTF 4th)\n60–70 | CPP target, mmHg\n~500 mL/day | **CSF** production\n10 cmH₂O | ≈ 7.4 mmHg"
+    },
+    {
+      "type": "pathophys",
+      "title": "Monro–Kellie",
+      "body": "Brain + blood + CSF = constant.\n💡 A packed **suitcase**: squeeze soft clothes aside, then one more shirt bursts the zip."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Hypotensive patient with raised ICP. Mannitol or hypertonic saline?",
+      "reveal": "**Hypertonic** saline — pulls water from brain without the diuresis that drops BP."
+    },
+    {
+      "type": "classification",
+      "title": "Hydrocephalus",
+      "body": "Obstructive | Block in ventricles — EVD, **ETV**, shunt\nCommunicating | Absorption failure after SAH, meningitis\nNPH | Gait, dementia, incontinence"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Stage 2 ICP: steroids, loop diuretics, hypothermia?”\n✗ Steroids raise TBI deaths (**CRASH**)\n✓ SIBICC tiers: CSF drainage, osmotherapy, then craniectomy"
+    },
+    {
+      "type": "management",
+      "title": "VP shunt + perforated bowel",
+      "body": "Involve neurosurgery\n**Externalise** distal catheter\nTreat sepsis, antibiotics\nRe-internalise or re-site when clean\nTap the shunt before blaming the bowel"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "When is lumbar puncture contraindicated?",
+      "reveal": "Mass lesion, midline shift or obstructive hydrocephalus (risk of **coning**); coagulopathy; local infection."
+    }
+  ],
+  "references": [
+    "Carney N et al. Guidelines for the management of severe TBI, 4th ed. Neurosurgery 2017;80:6-15. PMID 27654000.",
+    "Hawryluk GWJ et al. A management algorithm for patients with ICP monitoring: SIBICC. Intensive Care Med 2019;45:1783-1794. PMID 31659383.",
+    "Hutchinson PJ et al. Decompressive craniectomy for traumatic intracranial hypertension (RESCUEicp). N Engl J Med 2016;375:1119-1130. PMID 27602507."
+  ]
+}
