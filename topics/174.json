@@ -1,0 +1,56 @@
+{
+  "id": 174,
+  "title": "Gynaecomastia & male breast cancer",
+  "subtitle": "Causes, tamoxifen, ASCO 2020",
+  "specialty": "breast-endo",
+  "source_doc": "174 – Gynaecomastia & male breast cancer",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "♂️",
+      "title": "Gynaecomastia & male breast cancer",
+      "body": "Gynaecomastia is a **concentric** rubbery disc under the areola. Cancer is eccentric, hard and fixed."
+    },
+    {
+      "type": "classification",
+      "title": "Causes of gynaecomastia",
+      "body": "Physiological | Neonatal, pubertal, older age\nIdiopathic | ~25%\nDrugs | ~20% — e.g. **spironolactone**\nLow androgen | Klinefelter, orchitis\nHigh oestrogen | Testicular tumours, cirrhosis"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "<1% | of breast cancers occur in men\n>90% | male breast cancer ER+\n<12 mo | tamoxifen window for gynaecomastia\n6–8% | lifetime risk with **BRCA2**"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "25-year-old with gynaecomastia and raised β-hCG. Next test?",
+      "reveal": "Testicular **ultrasound** — look for a germ cell tumour."
+    },
+    {
+      "type": "pathophys",
+      "title": "Mechanism",
+      "body": "A raised **oestrogen-to-androgen** ratio drives ductal proliferation.\n💡 Early, wet clay that tamoxifen can reshape; after a year, fired pottery — only surgery."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Adjuvant endocrine therapy for ER+ male breast cancer?”\n✗ Aromatase inhibitor alone\n✓ **Tamoxifen**. An AI only with a GnRH agonist (ASCO 2020)."
+    },
+    {
+      "type": "management",
+      "title": "Gynaecomastia",
+      "body": "Pubertal → reassure, review\nStop the offending drug\nTreat the cause (testis, thyroid, liver)\nRecent, painful → **tamoxifen** 3–6 months\nPersistent → liposuction + periareolar excision"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Which men with breast cancer should be offered germline genetic testing?",
+      "reveal": "**All** of them (BRCA1/2, PALB2, CHEK2) — ASCO 2020."
+    }
+  ],
+  "references": [
+    "Braunstein GD. Gynecomastia. N Engl J Med 2007;357:1229-37. PMID 17881754.",
+    "Hassett MJ et al. Management of male breast cancer: ASCO guideline. J Clin Oncol 2020;38:1849-1863. PMID 32058842."
+  ]
+}

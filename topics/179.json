@@ -1,0 +1,57 @@
+{
+  "id": 179,
+  "title": "Aortic dissection",
+  "subtitle": "Stanford A/B, anti-impulse, TEVAR",
+  "specialty": "vascular",
+  "source_doc": "179 – Aortic dissection",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "💥",
+      "title": "Aortic dissection",
+      "body": "Tearing pain, maximal at onset. For a general surgeon it often arrives as gut or limb **malperfusion**."
+    },
+    {
+      "type": "classification",
+      "title": "Classification",
+      "body": "Stanford A | Ascending aorta involved → **surgery**\nStanford B | Ascending spared → mostly medical\nHyperacute | <24 h\nAcute | 1–14 days\nChronic | >90 days"
+    },
+    {
+      "type": "numbers",
+      "title": "Anti-impulse targets",
+      "body": "<60 | heart rate (bpm)\n100–120 | systolic BP (mmHg)\n~70% | have **hypertension**\n>20 mmHg | inter-arm BP difference"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Which drug goes first — vasodilator or β-blocker? Why?",
+      "reveal": "IV **β-blocker** first (labetalol/esmolol). A vasodilator alone causes reflex tachycardia and raises shear stress."
+    },
+    {
+      "type": "pathophys",
+      "title": "How it kills",
+      "body": "Intimal tear → **false lumen** → rupture, tamponade, aortic regurgitation, or branch occlusion.\n💡 Water splitting layers of plywood, pushing over doorways."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Chest pain with inferior STEMI — thrombolyse?”\n✓ Exclude **Type A** first: it can occlude the right coronary, and thrombolysis can be fatal."
+    },
+    {
+      "type": "management",
+      "title": "Type B pathway",
+      "body": "Anti-impulse therapy, analgesia, arterial line\nUncomplicated → medical; imaging surveillance\nComplicated (rupture, malperfusion, refractory pain/BP) → **TEVAR**\nGut ischaemia: restore flow, then laparotomy"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "First-line imaging in a stable patient with suspected dissection?",
+      "reveal": "**CT angiography** chest–abdomen–pelvis. TOE if unstable."
+    }
+  ],
+  "references": [
+    "Isselbacher EM et al. 2022 ACC/AHA guideline for aortic disease. Circulation 2022;146:e334-e482. PMID 36322642.",
+    "Nienaber CA et al. INSTEAD-XL: endovascular repair of type B dissection. Circ Cardiovasc Interv 2013;6:407-16. PMID 23922146.",
+    "Hagan PG et al. IRAD: new insights into an old disease. JAMA 2000;283:897-903. PMID 10685714."
+  ]
+}

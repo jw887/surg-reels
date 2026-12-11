@@ -1,0 +1,57 @@
+{
+  "id": 182,
+  "title": "Upper UTI",
+  "subtitle": "Pyelonephritis, pyonephrosis, EPN, XGP",
+  "specialty": "urology",
+  "source_doc": "182 – Upper urinary tract infection – pyelonephritis, pyonephrosis & renal abscess",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🫘",
+      "title": "Upper urinary tract infection",
+      "body": "The surgical question is always: is the kidney **obstructed**? An infected obstructed kidney is a urological emergency."
+    },
+    {
+      "type": "classification",
+      "title": "Huang–Tseng: emphysematous pyelonephritis",
+      "body": "1 | Gas in collecting system only\n2 | Gas in parenchyma\n3A | Into **perinephric** space\n3B | Into pararenal space\n4 | Bilateral or solitary kidney"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "75–90% | caused by **E. coli**\n90–95% | of EPN patients are diabetic\n<3 cm | renal abscess: antibiotics alone\n2–4 wk | wait before definitive stone surgery"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Fever, rigors, loin pain and a 7 mm obstructing ureteric stone. Definitive step today?",
+      "reveal": "**Decompress** — JJ stent or nephrostomy (equally effective), plus antibiotics. Treat the stone 2–4 weeks later."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why obstruction is deadly",
+      "body": "High pelvic pressure drives bacteria and endotoxin back into the **circulation**; antibiotics can't reach undrained pus.\n💡 A sealed pressure cooker — open the lid first."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Why not do ureteroscopy for the stone now?”\n✓ Pressurised irrigation of infected urine → **septic** shock. Drain only; stone later."
+    },
+    {
+      "type": "management",
+      "title": "EPN by class",
+      "body": "Resuscitate, IV antibiotics, glucose control\nClass 1–2 → antibiotics + percutaneous drainage\nClass 3–4, <2 risk factors → drainage\n≥2 risk factors or failed drainage → **nephrectomy**"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Non-functioning kidney, staghorn calculus, ‘bear's paw’ on CT, Proteus in urine. Diagnosis?",
+      "reveal": "**Xanthogranulomatous** pyelonephritis — lipid-laden foamy macrophages. Treat with nephrectomy (often difficult)."
+    }
+  ],
+  "references": [
+    "Huang JJ, Tseng CC. Emphysematous pyelonephritis: clinicoradiological classification. Arch Intern Med 2000;160:797-805. PMID 10737279.",
+    "Gupta K et al. IDSA/ESCMID guidelines for uncomplicated cystitis and pyelonephritis. Clin Infect Dis 2011;52:e103-20. PMID 21292654.",
+    "EAU Guidelines on Urological Infections (current edition)."
+  ]
+}

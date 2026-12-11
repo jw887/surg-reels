@@ -1,0 +1,57 @@
+{
+  "id": 181,
+  "title": "Paediatric hydronephrosis",
+  "subtitle": "PUJ obstruction, VUR, posterior urethral valves",
+  "specialty": "urology",
+  "source_doc": "181 – Paediatric hydronephrosis – PUJ obstruction, VUR & posterior urethral valves",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "👦",
+      "title": "Paediatric hydronephrosis",
+      "body": "A boy with antenatal **bilateral** hydronephrosis and a thick bladder has posterior urethral valves until proven otherwise."
+    },
+    {
+      "type": "classification",
+      "title": "Causes of antenatal hydronephrosis",
+      "body": "Transient | Most — resolves\nPUJ obstruction | **Commonest** pathological cause\nVUR | Reflux, graded I–V on MCUG\nPUV | Boys — the one not to miss\nOthers | Megaureter, duplex, MCDK"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "1–5% | of pregnancies show ANH\n48 h | wait before first postnatal US\n<40% | split function → **pyeloplasty**\n>10% | fall in function → pyeloplasty"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Which test diagnoses posterior urethral valves?",
+      "reveal": "**MCUG** — dilated posterior urethra above the valves, often with reflux. MAG3 shows drainage; DMSA shows scars."
+    },
+    {
+      "type": "pathophys",
+      "title": "Weigert–Meyer rule (duplex)",
+      "body": "Upper-pole ureter opens lower and medial → **obstructs** (ureterocoele, ectopia).\nLower-pole ureter opens higher and lateral → refluxes."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Why delay the first postnatal ultrasound to 48 h?”\n✓ Neonatal **oliguria** underestimates dilatation.\nException: suspected PUV, bilateral severe or solitary kidney — scan sooner."
+    },
+    {
+      "type": "management",
+      "title": "PUV pathway",
+      "body": "Drain bladder: **feeding tube** (not Foley)\nWatch post-obstructive diuresis, salt loss\nEndoscopic valve ablation once stable\nVesicostomy if urethra too small\nLifelong bladder and renal follow-up"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "What did the RIVUR trial show about antibiotic prophylaxis in VUR?",
+      "reveal": "It roughly **halved** recurrent UTI but did not reduce renal scarring."
+    }
+  ],
+  "references": [
+    "Nguyen HT et al. UTD classification system. J Pediatr Urol 2014;10:982-98. PMID 25435247.",
+    "RIVUR Trial Investigators. Antimicrobial prophylaxis for children with vesicoureteral reflux. N Engl J Med 2014;370:2367-76. PMID 24795142.",
+    "Sharma S et al. Consensus on the management of posterior urethral valves. J Indian Assoc Pediatr Surg 2019;24:4-14. PMID 30686881."
+  ]
+}

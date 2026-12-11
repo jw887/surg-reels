@@ -1,24 +1,130 @@
 {
   "version": 1,
   "specialties": {
-    "colorectal": { "label": "Colorectal", "color": "#f97316" },
-    "hpb": { "label": "HPB", "color": "#eab308" },
-    "breast-endo": { "label": "Breast / Endo", "color": "#ec4899" },
-    "paeds": { "label": "Paeds", "color": "#22d3ee" },
-    "neuro": { "label": "Neuro", "color": "#a78bfa" },
-    "vascular": { "label": "Vascular", "color": "#ef4444" },
-    "thoracic": { "label": "Thoracic", "color": "#60a5fa" },
-    "trauma": { "label": "Trauma", "color": "#f43f5e" },
-    "upper-gi": { "label": "Upper GI", "color": "#84cc16" },
-    "urology": { "label": "Urology", "color": "#facc15" },
-    "plastics": { "label": "Plastics", "color": "#2dd4bf" },
-    "general": { "label": "General / Periop", "color": "#94a3b8" }
+    "colorectal": {
+      "label": "Colorectal",
+      "color": "#f97316"
+    },
+    "hpb": {
+      "label": "HPB",
+      "color": "#eab308"
+    },
+    "breast-endo": {
+      "label": "Breast / Endo",
+      "color": "#ec4899"
+    },
+    "paeds": {
+      "label": "Paeds",
+      "color": "#22d3ee"
+    },
+    "neuro": {
+      "label": "Neuro",
+      "color": "#a78bfa"
+    },
+    "vascular": {
+      "label": "Vascular",
+      "color": "#ef4444"
+    },
+    "thoracic": {
+      "label": "Thoracic",
+      "color": "#60a5fa"
+    },
+    "trauma": {
+      "label": "Trauma",
+      "color": "#f43f5e"
+    },
+    "upper-gi": {
+      "label": "Upper GI",
+      "color": "#84cc16"
+    },
+    "urology": {
+      "label": "Urology",
+      "color": "#facc15"
+    },
+    "plastics": {
+      "label": "Plastics",
+      "color": "#2dd4bf"
+    },
+    "general": {
+      "label": "General / Periop",
+      "color": "#94a3b8"
+    }
   },
   "topics": [
-    { "id": 188, "title": "Hand infections & tendon injuries", "specialty": "plastics" },
-    { "id": 187, "title": "Melanoma", "specialty": "plastics" },
-    { "id": 186, "title": "Biliary atresia & choledochal cyst", "specialty": "paeds" },
-    { "id": 185, "title": "Necrotising enterocolitis", "specialty": "paeds" },
-    { "id": 184, "title": "Neonatal intestinal obstruction", "specialty": "paeds" }
+    {
+      "id": 188,
+      "title": "Hand infections & tendon injuries",
+      "specialty": "plastics"
+    },
+    {
+      "id": 187,
+      "title": "Melanoma",
+      "specialty": "plastics"
+    },
+    {
+      "id": 186,
+      "title": "Biliary atresia & choledochal cyst",
+      "specialty": "paeds"
+    },
+    {
+      "id": 185,
+      "title": "Necrotising enterocolitis",
+      "specialty": "paeds"
+    },
+    {
+      "id": 184,
+      "title": "Neonatal intestinal obstruction",
+      "specialty": "paeds"
+    },
+    {
+      "id": 183,
+      "title": "SAH & spontaneous ICH",
+      "specialty": "neuro"
+    },
+    {
+      "id": 182,
+      "title": "Upper UTI",
+      "specialty": "urology"
+    },
+    {
+      "id": 181,
+      "title": "Paediatric hydronephrosis",
+      "specialty": "urology"
+    },
+    {
+      "id": 180,
+      "title": "Lymphoedema & vascular malformations",
+      "specialty": "vascular"
+    },
+    {
+      "id": 179,
+      "title": "Aortic dissection",
+      "specialty": "vascular"
+    },
+    {
+      "id": 178,
+      "title": "Pancreatic cystic neoplasms",
+      "specialty": "hpb"
+    },
+    {
+      "id": 177,
+      "title": "Anastomotic leak",
+      "specialty": "colorectal"
+    },
+    {
+      "id": 176,
+      "title": "Oesophageal perforation",
+      "specialty": "upper-gi"
+    },
+    {
+      "id": 175,
+      "title": "Primary aldosteronism & Cushing's",
+      "specialty": "breast-endo"
+    },
+    {
+      "id": 174,
+      "title": "Gynaecomastia & male breast cancer",
+      "specialty": "breast-endo"
+    }
   ]
 }

@@ -1,0 +1,56 @@
+{
+  "id": 176,
+  "title": "Oesophageal perforation",
+  "subtitle": "Boerhaave & iatrogenic",
+  "specialty": "upper-gi",
+  "source_doc": "176 – Oesophageal perforation (Boerhaave & iatrogenic)",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧨",
+      "title": "Oesophageal perforation",
+      "body": "The most lethal GI perforation — mortality climbs sharply when **diagnosis** is delayed beyond 24 hours."
+    },
+    {
+      "type": "classification",
+      "title": "Causes",
+      "body": "Iatrogenic | ~60% — **endoscopy** commonest\nBoerhaave | ~15% — forceful vomiting\nForeign body | Food bolus, bones\nOthers | Trauma, caustic, cancer"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "10–25% | overall mortality\n>24 h | delay → mortality up to ~40%\n2–3 cm | above GOJ, left **posterolateral**\n4–6 wk | remove covered stent by"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Name Mackler's triad.",
+      "reveal": "Vomiting, lower chest pain, **subcutaneous** emphysema — present in only a minority."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why so dangerous",
+      "body": "No serosa, and negative intrathoracic pressure **sucks** saliva and gastric contents into the mediastinum.\n💡 A leaking pipe running through a vacuum chamber."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Why give an antifungal?”\n✓ Oral and gastric **Candida** contaminate the mediastinum — add it to broad-spectrum antibiotics."
+    },
+    {
+      "type": "management",
+      "title": "Tiered",
+      "body": "NBM, PPI, antibiotics + **antifungal**, drains, feeding\nContained, no sepsis → conservative\nSmall fresh iatrogenic → clips\nModerate → stent or EVT + drainage\nFree leak with sepsis → surgery"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Thoracotomy side for a distal thoracic perforation? And mid-thoracic?",
+      "reveal": "Distal → **left** (7th space). Mid-thoracic → right."
+    }
+  ],
+  "references": [
+    "Chirica M et al. Esophageal emergencies: WSES guidelines. World J Emerg Surg 2019;14:26. PMID 31164915.",
+    "Paspatis GA et al. ESGE position statement on iatrogenic endoscopic perforations, update 2020. Endoscopy 2020;52:792-810. PMID 32781470."
+  ]
+}

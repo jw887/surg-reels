@@ -51,3 +51,35 @@ couldn't settle is flagged, not stated as fact.
 - Added a **Plastics** specialty colour, because melanoma and hand topics fit none of the
   10 requested specialties. Also added **General / Periop** for upcoming topics such as
   ERAS, sepsis and local anaesthetics.
+
+---
+
+## Batch 2 — docs 174–183
+
+All 29 PMIDs cited in this batch were checked against PubMed (author, year and title match).
+
+### 175 – Primary aldosteronism & Cushing's
+- **Who to screen for PA:** the note says to screen "resistant or hypokalaemic" hypertension
+  (2016 guideline). The **2025 Endocrine Society update** suggests screening **all adults
+  with hypertension**, and the quiz card uses that.
+- ⚠️ **MACS cut-offs** (cortisol 51–138 / >138 nmol/L after dexamethasone): these come from
+  ESE 2016. The 2023 update describes MACS as >50 nmol/L without the 138 band. Kept off the
+  cards.
+
+### 177 – Anastomotic leak
+- ⚠️ **ICG fluorescence angiography:** the note says RCTs show fewer leaks. The trials are
+  mixed (some positive, others with no significant difference). Left off the cards rather
+  than stated as fact.
+
+### 181 – Paediatric hydronephrosis
+- ⚠️ **PUV and end-stage kidney disease:** the note's "30–50% reach ESKD by adulthood"
+  varies widely between cohorts, and the 2024 meta-analysis found high heterogeneity
+  (I² = 89%). Left off the cards.
+
+### 183 – SAH & spontaneous ICH
+- The doc itself already corrects two older notes: in ICH, avoid an SBP **below 130**
+  (not 110), and evacuate a **cerebellar** haematoma for deterioration, brainstem
+  compression or hydrocephalus. The cards follow AHA/ASA 2022.
+
+### 174, 176, 178, 179, 180, 182
+- No errors found against the cited guidelines.

@@ -1,0 +1,56 @@
+{
+  "id": 180,
+  "title": "Lymphoedema & vascular malformations",
+  "subtitle": "Filariasis, CDT, ISSVA, haemangioma",
+  "specialty": "vascular",
+  "source_doc": "180 – Lymphoedema & vascular malformations",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🦵",
+      "title": "Lymphoedema & vascular malformations",
+      "body": "Worldwide, the commonest cause of a lymphoedematous leg is **filariasis** — still relevant in parts of Malaysia."
+    },
+    {
+      "type": "classification",
+      "title": "ISL lymphoedema stages",
+      "body": "0 | Latent — no swelling yet\nI | Pitting, reduces with **elevation**\nII | No longer reduces; fibrosis\nIII | Elephantiasis, skin changes"
+    },
+    {
+      "type": "numbers",
+      "title": "Primary lymphoedema by age",
+      "body": "<2 y | congenita (Milroy)\nPuberty–35 | **praecox** — commonest\n>35 y | tarda\nGLUT-1+ | marks infantile haemangioma"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "You can't pinch the skin at the base of the second toe. Name the sign and meaning.",
+      "reveal": "Positive **Stemmer's** sign — lymphoedema. Lipoedema is Stemmer-negative and spares the feet."
+    },
+    {
+      "type": "pathophys",
+      "title": "Haemangioma vs malformation",
+      "body": "Haemangioma: proliferates then **involutes**.\nMalformation: present at birth, grows with the child, never involutes.\n💡 Temporary building crew vs badly laid plumbing."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Ligate the feeding artery of an AVM?”\n✗ Proximal ligation\n✓ Embolise the **nidus** ± excise — ligation recruits collaterals and blocks future access."
+    },
+    {
+      "type": "management",
+      "title": "Lymphoedema",
+      "body": "Complex **decongestive** therapy: MLD, bandaging, skin care, exercise\nCompression garments for maintenance\nPenicillin prophylaxis after recurrent cellulitis\nSurgery if selected: LVA, VLNT, liposuction"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "First-line treatment for a problematic (periocular or ulcerated) infantile haemangioma?",
+      "reveal": "Oral **propranolol** — started early in the proliferative phase."
+    }
+  ],
+  "references": [
+    "International Society of Lymphology. 2020 Consensus Document on peripheral lymphedema. Lymphology 2020;53:3-19. PMID 32521126.",
+    "Wassef M et al. Vascular anomalies classification: ISSVA recommendations. Pediatrics 2015;136:e203-14. PMID 26055853."
+  ]
+}

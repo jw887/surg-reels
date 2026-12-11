@@ -1,0 +1,56 @@
+{
+  "id": 177,
+  "title": "Anastomotic leak",
+  "subtitle": "ISREC grades, prevention, management",
+  "specialty": "colorectal",
+  "source_doc": "177 – Anastomotic leak – prevention, recognition & management",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🔗",
+      "title": "Anastomotic leak",
+      "body": "Every colorectal long case ends with: “What's your biggest worry post-op?” The answer is **leak**."
+    },
+    {
+      "type": "classification",
+      "title": "ISREC grades (rectal)",
+      "body": "A | No change in management\nB | Intervention **without** relaparotomy\nC | Relaparotomy"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "5–15% | leak after low anterior resection\n<5 cm | from anal verge — highest **risk**\nDay 3–5 | weakest anastomosis\n>150 | CRP mg/L day 3–5 — warning"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Earliest, most reliable clinical sign of a leak?",
+      "reveal": "**Tachycardia** — often before fever, pain or peritonism. Then CT with IV and rectal contrast."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why days 3–5?",
+      "body": "Collagenase breaks down old **collagen** at the cut ends before new collagen is laid down.\n💡 Old scaffolding removed before the new steel arrives."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Does a defunctioning ileostomy prevent leaks?”\n✗ Yes\n✓ It reduces **symptomatic** leaks and reoperation (Matthiessen 2007), not leak occurrence."
+    },
+    {
+      "type": "management",
+      "title": "Grade-based",
+      "body": "Resuscitate; sepsis bundle\nSmall contained → antibiotics\nLarger collection → percutaneous **drainage**\nLow pelvic → transanal drain / EVT, defunction\nPeritonitis or shock → relaparotomy"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Septic shock from a colorectal leak at relaparotomy. Usual operation?",
+      "reveal": "Take down the anastomosis and form an **end colostomy** (Hartmann's)."
+    }
+  ],
+  "references": [
+    "Rahbari NN et al. Definition and grading of anastomotic leakage after anterior resection (ISREC). Surgery 2010;147:339-51. PMID 20004450.",
+    "Matthiessen P et al. Defunctioning stoma reduces symptomatic anastomotic leakage after LAR. Ann Surg 2007;246:207-14. PMID 17667498."
+  ]
+}

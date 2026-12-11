@@ -1,0 +1,57 @@
+{
+  "id": 178,
+  "title": "Pancreatic cystic neoplasms",
+  "subtitle": "IPMN, MCN, SCN — Kyoto 2024",
+  "specialty": "hpb",
+  "source_doc": "178 – Pancreatic cystic neoplasms (IPMN, MCN, SCN)",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🫧",
+      "title": "Pancreatic cystic neoplasms",
+      "body": "Incidental cysts are common. The skill is spotting the few **mucinous** ones that will become cancer — without operating on everyone."
+    },
+    {
+      "type": "classification",
+      "title": "Cyst types",
+      "body": "Pseudocyst | Post-pancreatitis; high amylase\nSCN | Honeycomb, stellate scar — benign\nMCN | Women, body/tail, **ovarian** stroma\nMD-IPMN | Duct >5 mm — high risk\nBD-IPMN | Often watched"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": ">192 | ng/mL fluid CEA → mucinous\n<50 | mg/dL fluid glucose → mucinous\n~60% | MD-IPMN **malignancy** risk\n≥4 cm | MCN → resect"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Name the Kyoto 2024 high-risk stigmata of IPMN.",
+      "reveal": "Jaundice with head cyst, enhancing nodule ≥5 mm, main duct **≥10 mm**, positive cytology → resect if fit."
+    },
+    {
+      "type": "pathophys",
+      "title": "Molecular clues",
+      "body": "GNAS mutation is specific to **IPMN**; VHL in serous; β-catenin in SPN.\n💡 IPMN is mould in the pipes — main pipe high risk, side pipe watch."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“IPMN resected — surveillance finished?”\n✗ Stop follow-up\n✓ IPMN is a **field** defect: keep imaging the remnant. Resected non-invasive MCN needs none."
+    },
+    {
+      "type": "management",
+      "title": "Pathway",
+      "body": "Characterise with **MRI/MRCP**\nHigh-risk stigmata → resect\nWorrisome features → EUS ± FNA, MDT\nNeither → size-based surveillance\nStop if no longer fit for surgery"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Cyst with a central stellate scar and honeycomb pattern. Malignant potential?",
+      "reveal": "**Serous** cystic neoplasm — almost never malignant. Resect only if symptomatic or diagnosis uncertain."
+    }
+  ],
+  "references": [
+    "Ohtsuka T et al. International evidence-based Kyoto guidelines for IPMN. Pancreatology 2024;24:255-270. PMID 38182527.",
+    "European Study Group on Cystic Tumours of the Pancreas. European evidence-based guidelines. Gut 2018;67:789-804. PMID 29574408.",
+    "Elta GH et al. ACG clinical guideline: pancreatic cysts. Am J Gastroenterol 2018;113:464-479. PMID 29485131."
+  ]
+}

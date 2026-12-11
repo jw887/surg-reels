@@ -1,0 +1,58 @@
+{
+  "id": 183,
+  "title": "SAH & spontaneous ICH",
+  "subtitle": "Aneurysms, nimodipine, BP targets",
+  "specialty": "neuro",
+  "source_doc": "183 – Subarachnoid & spontaneous intracerebral haemorrhage",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "⚡",
+      "title": "SAH & spontaneous ICH",
+      "body": "A **thunderclap** headache is SAH until proven otherwise — and the on-call general surgeon often sees it first in ED."
+    },
+    {
+      "type": "classification",
+      "title": "WFNS grading (SAH)",
+      "body": "I | GCS 15\nII | GCS 13–14, no deficit\nIII | GCS 13–14 + motor **deficit**\nIV | GCS 7–12\nV | GCS 3–6"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "~100% | CT sensitivity <6 h\n≥12 h | wait before LP for **xanthochromia**\n60 mg | nimodipine 4-hourly × 21 days\nDay 4–14 | vasospasm / DCI window"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Acute ICH, SBP 190. What systolic target — and what is the floor?",
+      "reveal": "Aim **~140 mmHg** within an hour; avoid dropping below 130 (potentially harmful, AHA/ASA 2022)."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why patients deteriorate",
+      "body": "Re-bleed (first 24 h), hydrocephalus, then delayed cerebral **ischaemia** from vasospasm and microthrombi.\n💡 Blood soaking the arteries makes them cramp days later."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Day-5 hyponatraemia after SAH — fluid restrict?”\n✗ Fluid restriction\n✓ Usually cerebral salt **wasting**: give saline ± fludrocortisone, keep euvolaemic."
+    },
+    {
+      "type": "management",
+      "title": "aSAH pathway",
+      "body": "ABC; intubate if GCS ≤8; refer\nNimodipine 60 mg 4-hourly\nSecure aneurysm early — **coil** if feasible (ISAT)\nEVD for hydrocephalus\nEuvolaemia; induced hypertension for DCI"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "40 mL cerebellar haematoma with hydrocephalus. EVD alone?",
+      "reveal": "**No** — suboccipital craniectomy and evacuation. EVD alone risks upward herniation and doesn't relieve brainstem compression."
+    }
+  ],
+  "references": [
+    "Hoh BL et al. 2023 AHA/ASA guideline for aneurysmal subarachnoid hemorrhage. Stroke 2023;54:e314-e370. PMID 37212182.",
+    "Greenberg SM et al. 2022 AHA/ASA guideline for spontaneous intracerebral hemorrhage. Stroke 2022;53:e282-e361. PMID 35579034.",
+    "Molyneux A et al. ISAT: clipping vs coiling in 2143 ruptured aneurysms. Lancet 2002;360:1267-74. PMID 12414200.",
+    "Pradilla G et al. ENRICH: early minimally invasive removal of ICH. N Engl J Med 2024;390:1277-1289. PMID 38598795."
+  ]
+}

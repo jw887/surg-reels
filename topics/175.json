@@ -1,0 +1,58 @@
+{
+  "id": 175,
+  "title": "Primary aldosteronism & Cushing's",
+  "subtitle": "ARR, AVS, steroid cover",
+  "specialty": "breast-endo",
+  "source_doc": "175 – Primary aldosteronism & Cushing's syndrome",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧂",
+      "title": "Primary aldosteronism & Cushing's",
+      "body": "Primary aldosteronism is the commonest **curable** cause of hypertension — and most patients have a normal potassium."
+    },
+    {
+      "type": "classification",
+      "title": "Endogenous Cushing's syndrome",
+      "body": "Pituitary | ~70% — Cushing's **disease**\nEctopic ACTH | ~15% — e.g. SCLC, carcinoid\nAdrenal | ~15% — adenoma, carcinoma"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "5–10% | of hypertensives have PA\n>4 | AVS lateralisation index\n~40% | CT misjudges **laterality**\n~94% | biochemical cure after adrenalectomy"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Hypertension with hypokalaemia. First test?",
+      "reveal": "**Aldosterone-to-renin ratio**. The 2025 Endocrine Society guideline suggests screening all hypertensive adults."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why steroid cover after Cushing's adenoma?",
+      "body": "The adenoma suppressed ACTH, so the other gland **atrophied**.\n💡 A rogue factory ignores head office; the idle one needs months to restart."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Potassium after adrenalectomy for PA?”\n✗ Keep supplements\n✓ Stop K⁺ and spironolactone — risk of **hyperkalaemia** from contralateral suppression."
+    },
+    {
+      "type": "management",
+      "title": "Primary aldosteronism",
+      "body": "Screen with ARR; confirm if needed\nThin-slice adrenal CT\nAdrenal venous sampling for laterality\nUnilateral → laparoscopic **adrenalectomy**\nBilateral → spironolactone"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Main operative hazard of right adrenalectomy?",
+      "reveal": "The short right adrenal vein drains straight into the **IVC**."
+    }
+  ],
+  "references": [
+    "Funder JW et al. Management of primary aldosteronism: Endocrine Society guideline. J Clin Endocrinol Metab 2016;101:1889-916. PMID 26934393.",
+    "Williams TA et al. PASO: outcomes after adrenalectomy for unilateral PA. Lancet Diabetes Endocrinol 2017;5:689-699. PMID 28576687.",
+    "Nieman LK et al. Diagnosis of Cushing's syndrome: Endocrine Society guideline. J Clin Endocrinol Metab 2008;93:1526-40. PMID 18334580.",
+    "Adler GK et al. Primary aldosteronism: an Endocrine Society clinical practice guideline (2025 update)."
+  ]
+}
