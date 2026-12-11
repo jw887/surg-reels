@@ -1,0 +1,55 @@
+{
+  "id": 85,
+  "title": "Stomas – types & complications",
+  "subtitle": "Siting, spouts, high output, parastomal hernia",
+  "specialty": "colorectal",
+  "source_doc": "Colorectal Surgery – Complete exit-exam notes",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "💩",
+      "title": "Stomas",
+      "body": "An ileostomy is **spouted** 2–3 cm because small-bowel enzymes digest skin; a colostomy sits flush."
+    },
+    {
+      "type": "classification",
+      "title": "Types",
+      "body": "End colostomy | APR, Hartmann's; left iliac fossa\nEnd ileostomy | Subtotal colectomy; **right** iliac fossa\nLoop ileostomy | Defunctions low anastomosis"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": ">1.5–2 L/day | **high** output\n≥90 mmol/L | sodium in St Mark's solution\nUp to 50% | parastomal hernia after end colostomy\n~32→11% | hernia with prophylactic mesh"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Dusky stoma on day 1. How do you decide on re-operation?",
+      "reveal": "Test tube or scope: necrosis **below** the fascia means return to theatre."
+    },
+    {
+      "type": "pathophys",
+      "title": "Defunctioning stoma",
+      "body": "💡 A traffic **diversion** above a repaired road: the road can still crack, but no traffic crosses it — leaks stay small."
+    },
+    {
+      "type": "management",
+      "title": "High-output ileostomy",
+      "body": "Exclude obstruction, sepsis, C. difficile\nRestrict hypotonic fluid to ~1 L\nSt Mark's **oral** rehydration solution\nLoperamide before meals ± codeine\nCheck Na, K, Mg"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Prophylactic mesh at every end colostomy — strong recommendation?”\n✗ Strong, for all\n✓ EHS 2023: **conditional**, if fair life expectancy"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Ideal stoma site?",
+      "reveal": "Through **rectus**, flat skin the patient can see — away from scars, folds and belt line; sited pre-op by a stoma nurse."
+    }
+  ],
+  "references": [
+    "Stabilini C et al. EHS rapid guideline: parastomal hernia prevention. J Abdom Wall Surg 2023;2:11549. PMID 38312414."
+  ]
+}

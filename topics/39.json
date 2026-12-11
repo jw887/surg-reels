@@ -1,0 +1,58 @@
+{
+  "id": 39,
+  "title": "VTE prophylaxis",
+  "subtitle": "Caprini, LMWH dosing, 28 days for cancer, neuraxial timing",
+  "specialty": "general",
+  "source_doc": "039 – VTE prophylaxis",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🦵",
+      "title": "VTE prophylaxis",
+      "body": "Every surgical patient needs a documented **VTE** and bleeding risk assessment — on admission and whenever things change."
+    },
+    {
+      "type": "classification",
+      "title": "Caprini (ACCP 2012)",
+      "body": "0 | Early ambulation\n1–2 | Mechanical — IPC preferred\n3–4 | LMWH/UFH (or IPC)\n≥5 | LMWH/UFH **plus** mechanical"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "40 mg | enoxaparin OD prophylaxis\n28 days | after abdominopelvic **cancer** surgery\n12 h | low-dose LMWH → neuraxial needle\n4 weeks | stop oestrogens pre-op"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "eGFR 22, needs prophylaxis after laparotomy. Agent?",
+      "reveal": "Low-dose **UFH** 5,000 units SC (or reduced-dose LMWH) — UFH isn't renally cleared."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Enoxaparin 1 mg/kg for prophylaxis?”\n✗ 1 mg/kg\n✓ Fixed **40 mg** daily — 1 mg/kg twice daily is a treatment dose"
+    },
+    {
+      "type": "management",
+      "title": "High bleeding risk",
+      "body": "IPC from admission and in theatre\nAdd LMWH once **haemostasis** secure\nNo prophylactic IVC filter\nNo screening duplex\nReassess daily"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Platelets halve on day 7 of heparin, new DVT. Diagnosis and action?",
+      "reveal": "**HIT** — stop all heparin; argatroban, fondaparinux or a DOAC; no platelet transfusion."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Stockings on top of LMWH for every elective patient?”\n✗ Always both\n✓ GAPS: LMWH alone **non-inferior**; IPC preferred if mechanical needed"
+    }
+  ],
+  "references": [
+    "Gould MK et al. Prevention of VTE in nonorthopedic surgical patients (ACCP 9th ed). Chest 2012;141:e227S-e277S. PMID 22315263.",
+    "Felder S et al. Prolonged thromboprophylaxis with LMWH for abdominal or pelvic surgery. Cochrane Database Syst Rev 2019;8:CD004318. PMID 31449321.",
+    "Shalhoub J et al. Graduated compression stockings as adjuvant to pharmaco-thromboprophylaxis (GAPS). BMJ 2020;369:m1309. PMID 32404430.",
+    "NICE. Venous thromboembolism in over 16s (NG89). 2018, amended 2021."
+  ]
+}

@@ -262,6 +262,36 @@
       "specialty": "neuro"
     },
     {
+      "id": 102,
+      "title": "Anorectal tumours",
+      "specialty": "colorectal"
+    },
+    {
+      "id": 101,
+      "title": "Anal fissure & fistula-in-ano",
+      "specialty": "colorectal"
+    },
+    {
+      "id": 100,
+      "title": "Haemorrhoids",
+      "specialty": "colorectal"
+    },
+    {
+      "id": 85,
+      "title": "Stomas – types & complications",
+      "specialty": "colorectal"
+    },
+    {
+      "id": 84,
+      "title": "Rectal cancer – AR & APR",
+      "specialty": "colorectal"
+    },
+    {
+      "id": 83,
+      "title": "Colon cancer & colectomy",
+      "specialty": "colorectal"
+    },
+    {
       "id": 82,
       "title": "Lower GI bleeding & angiodysplasia",
       "specialty": "colorectal"
@@ -275,6 +305,26 @@
       "id": 80,
       "title": "Inflammatory bowel disease",
       "specialty": "colorectal"
+    },
+    {
+      "id": 41,
+      "title": "Postoperative respiratory complications",
+      "specialty": "general"
+    },
+    {
+      "id": 40,
+      "title": "Post-op monitoring & pain",
+      "specialty": "general"
+    },
+    {
+      "id": 39,
+      "title": "VTE prophylaxis",
+      "specialty": "general"
+    },
+    {
+      "id": 38,
+      "title": "Antibiotic prophylaxis",
+      "specialty": "general"
     }
   ]
 }

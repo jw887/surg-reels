@@ -174,3 +174,53 @@ topic got its own reel.
 
 ### 149, 152
 - No errors found against the cited guidelines and trials.
+
+## Batch 6 – colorectal 83–85, 100–102; topics 38–41
+
+All 23 PMIDs on these reels were checked against PubMed (esummary), and all match.
+
+### 83 – Colon cancer
+- **ATOMIC (2026)** was checked against the published abstract (PMID 41880612). 3-year DFS
+  was 86.3% vs 76.2%, so the card's figures match.
+- **Outdated:** 5-FU + levamisole for a year; routine neoadjuvant chemotherapy for locally
+  advanced colon cancer (FOxTROT missed its endpoint, and NeoCol was negative). Resecting an
+  asymptomatic primary in stage IV is shown as a trap (CAIRO4, SYNCHRONOUS).
+
+### 84 – Rectal cancer
+- **Outdated:** "long-course CRT then surgery for all". Treatment is now MRI risk-adapted: TNT,
+  watch and wait, and PD-1 blockade for dMMR.
+
+### 100 – Haemorrhoids
+- **Outdated:** "haemorrhoids are portal varicosities" (they are vascular cushions), and
+  "stapled has fewer complications". eTHoS found lower recurrence and better long-term control
+  with excision.
+
+### 85 – Stomas
+- **Prophylactic mesh at end colostomy** is now a *conditional* recommendation (EHS 2023),
+  not strong (2018).
+
+### 41 – Post-op respiratory complications
+- **Outdated:**
+  - "Atelectasis is the commonest cause of post-op fever; bronchoscope it."
+  - Aminoglycoside + penicillin for pneumonia.
+  - Thrombolysis for a post-operative PE (recent major surgery contraindicates it).
+  - Incentive spirometry alone as prevention.
+- The 2023 global ARDS definition is used.
+
+### 40 – Monitoring & pain
+- **Outdated:** pethidine and fentanyl patches for acute pain; "epidural reduces mortality"
+  (MASTER: less respiratory failure only); routine gabapentinoids; "pre-emptive" analgesia.
+
+### 39 – VTE prophylaxis
+- **Outdated:**
+  - Enoxaparin 1 mg/kg as prophylaxis. The prophylactic dose is a fixed 40 mg daily.
+  - "Extended prophylaxis not routine." It is 28 days after abdominopelvic cancer surgery.
+  - Stopping the OCP 6 weeks before surgery. NICE says 4 weeks.
+
+### 38 – Antibiotic prophylaxis
+- **Outdated:** "≤30 min before incision", "broad spectrum", and "2–3 post-op doses". The
+  standard is now within 60 min, narrow spectrum and a single dose.
+
+### 101, 102
+- No errors found against the cited guidelines. Two of 102's references (ESMO 2021 and ASCO
+  2024 anal cancer) are cited without PMIDs, because the doc gave none.

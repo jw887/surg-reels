@@ -1,0 +1,51 @@
+{
+  "id": 102,
+  "title": "Anorectal tumours",
+  "subtitle": "Anal SCC, Nigro, melanoma, rectal NETs",
+  "specialty": "colorectal",
+  "source_doc": "Colorectal Surgery – Complete exit-exam notes",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🎯",
+      "title": "Anal cancer",
+      "body": "Anal squamous cell carcinoma is treated with **chemoradiotherapy**, not surgery — most patients keep their sphincter."
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": ">90% | anal SCC is HPV-driven\n~26 wk | assess **response** (ACT II)\n<1 cm | rectal NET → endoscopic resection\n>2 cm | rectal NET → TME"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Where do tumours below the dentate line spread first?",
+      "reveal": "**Inguinal** nodes — examine and FNA the groins."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Residual anal tumour at 8 weeks — salvage APR now?”\n✗ Rush to surgery\n✓ Many respond **slowly**; reassess at ~26 weeks"
+    },
+    {
+      "type": "management",
+      "title": "Anal SCC",
+      "body": "EUA and biopsy; HIV test\nMRI pelvis, CT chest/abdomen\nRT + **mitomycin** + 5-FU/capecitabine\nAssess at ~26 weeks\nSalvage APR if persistent"
+    },
+    {
+      "type": "classification",
+      "title": "Other tumours",
+      "body": "Melanoma | Poor prognosis; local excision\nRetrorectal | No **transrectal** biopsy\nVillous adenoma | Can cause hypokalaemia\nAdenocarcinoma | Treat as low rectal"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Tailgut cyst in the presacral space. Biopsy route?",
+      "reveal": "**None** transrectally — excise via a posterior (Kraske) or abdominal approach."
+    }
+  ],
+  "references": [
+    "Rao S et al. Anal cancer: ESMO Clinical Practice Guidelines. Ann Oncol 2021;32:1087-1100.",
+    "ASCO. Systemic therapy for stage I–III anal squamous cell carcinoma: ASCO guideline. J Clin Oncol 2024."
+  ]
+}

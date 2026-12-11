@@ -1,0 +1,59 @@
+{
+  "id": 40,
+  "title": "Post-op monitoring & pain",
+  "subtitle": "NEWS2, pain as 5th vital sign, PCA, epidural, PROSPECT",
+  "specialty": "general",
+  "source_doc": "040 – Postoperative monitoring & pain management",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "📈",
+      "title": "Pain & monitoring",
+      "body": "In Malaysia pain is the **5th** vital sign: score it with every set of vitals and act at 4 or more."
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "≥9 | modified **Aldrete** → leave recovery\n≥5 or red 3 | NEWS2 urgent review\n≥7 | critical-care response\n30–60 min | reassess after analgesia"
+    },
+    {
+      "type": "pathophys",
+      "title": "Central sensitisation",
+      "body": "💡 An **amplifier** in the spinal cord: the same wound signal comes out louder, and light touch hurts. Preventive analgesia keeps the volume down."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Why no background infusion on a morphine PCA?",
+      "reveal": "PCA is safe because a drowsy patient stops **pressing**; a background infusion keeps giving opioid."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Epidural reduces mortality after major surgery?”\n✗ Mortality benefit\n✓ Less **respiratory** failure only (MASTER); laparoscopic colorectal: wound infiltration instead"
+    },
+    {
+      "type": "management",
+      "title": "Multimodal plan",
+      "body": "Regular paracetamol + NSAID/COX-2\nIV **dexamethasone**\nInfiltration, TAP, rectus sheath or ESP\nOpioid as rescue\nNo pethidine, patches or routine gabapentin"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Thoracic epidural, new leg weakness on day 2. Next step?",
+      "reveal": "Stop infusion; urgent **MRI** for haematoma or abscess — decompress ideally within 8–12 h."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Drowsy but rousable on PCA, RR 7. Action?",
+      "reveal": "Stop PCA, oxygen, **naloxone** in small IV increments."
+    }
+  ],
+  "references": [
+    "Royal College of Physicians. National Early Warning Score (NEWS) 2. London: RCP; 2017.",
+    "Lirk P et al. PROSPECT guideline for laparoscopic colorectal surgery. Eur J Anaesthesiol 2024;41:161-173. PMID 38298101.",
+    "Rigg JR et al. Epidural anaesthesia and outcome of major surgery (MASTER). Lancet 2002;359:1276-1282. PMID 11965272.",
+    "Corcoran TB et al. Dexamethasone and surgical-site infection (PADDI). N Engl J Med 2021;384:1731-1741. PMID 33951362."
+  ]
+}

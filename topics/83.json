@@ -1,0 +1,52 @@
+{
+  "id": 83,
+  "title": "Colon cancer & colectomy",
+  "subtitle": "CME, Lynch, IDEA, ATOMIC, obstructed cancer",
+  "specialty": "colorectal",
+  "source_doc": "Colorectal Surgery – Complete exit-exam notes",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧬",
+      "title": "Colon cancer",
+      "body": "Test **every** colorectal cancer for mismatch repair — it finds Lynch and now changes treatment."
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "≥12 | nodes harvested\n5 cm | proximal and distal margins\n3 months | CAPOX for low-risk stage III (**IDEA**)\n3–5% | synchronous cancers"
+    },
+    {
+      "type": "classification",
+      "title": "Hereditary",
+      "body": "FAP | APC, dominant; colectomy at 16–25\nLynch | **MMR** genes; right-sided, endometrial\nMUTYH | Recessive — affected siblings"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Stage II dMMR colon cancer. Fluoropyrimidine adjuvant?",
+      "reveal": "**No** — good prognosis and no benefit."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Resect the asymptomatic primary in unresectable stage IV?”\n✗ Upfront resection\n✓ Systemic therapy first — **CAIRO4**, SYNCHRONOUS: no survival gain"
+    },
+    {
+      "type": "management",
+      "title": "Stage III dMMR (ATOMIC 2026)",
+      "body": "6 months mFOLFOX6\nPlus **atezolizumab**\nThen atezolizumab to 12 months\n3-yr DFS 86.3% vs 76.2%"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Obstructing right colon cancer, stable. Operation?",
+      "reveal": "Right hemicolectomy with **primary** ileocolic anastomosis."
+    }
+  ],
+  "references": [
+    "Vogel JD et al. ASCRS clinical practice guidelines for the management of colon cancer. Dis Colon Rectum 2022;65:148-177. PMID 34775402.",
+    "Grothey A et al. Duration of adjuvant chemotherapy for stage III colon cancer (IDEA). N Engl J Med 2018;378:1177-1188. PMID 29590544.",
+    "Sinicrope FA et al. Atezolizumab plus FOLFOX for stage III mismatch repair-deficient colon cancer (ATOMIC). N Engl J Med 2026. PMID 41880612."
+  ]
+}

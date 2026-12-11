@@ -1,0 +1,56 @@
+{
+  "id": 101,
+  "title": "Anal fissure & fistula-in-ano",
+  "subtitle": "Diltiazem, sphincterotomy, Parks, Goodsall, LIFT",
+  "specialty": "colorectal",
+  "source_doc": "Colorectal Surgery – Complete exit-exam notes",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🏰",
+      "title": "Fissure & fistula",
+      "body": "A **lateral** or multiple fissure is not a simple fissure — think Crohn's, TB, HIV, syphilis or cancer."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why fissures don't heal",
+      "body": "Sphincter spasm squeezes the blood supply.\n💡 A cut on a **knuckle** you keep clenching — relax the fist and it heals."
+    },
+    {
+      "type": "management",
+      "title": "Chronic fissure",
+      "body": "Fibre, softeners, sitz baths\nTopical **diltiazem** 2% for 6–8 weeks\nBotulinum toxin\nLateral internal sphincterotomy (>90% heal)"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Perianal abscess. Wait for fluctuance and give antibiotics?",
+      "reveal": "No — prompt **incision** and drainage; antibiotics only for cellulitis, sepsis or immunosuppression."
+    },
+    {
+      "type": "classification",
+      "title": "Parks",
+      "body": "Intersphincteric | ~45%\nTrans-sphincteric | ~30%\nSuprasphincteric | ~20%\n**Extrasphincteric** | ~5%"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Lay open an anterior fistula in a woman?”\n✗ Fistulotomy\n✓ Complex — **sphincter-sparing**: seton, LIFT or advancement flap"
+    },
+    {
+      "type": "numbers",
+      "title": "Fistula options",
+      "body": "Fistulotomy | >90% heal, simple low tracks\n**LIFT** | 60–90% heal\nFlap | 60–80% heal\nLoose seton | Controls sepsis"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Goodsall's rule — posterior external opening?",
+      "reveal": "Track **curves** to the posterior midline."
+    }
+  ],
+  "references": [
+    "Davids JS et al. ASCRS clinical practice guidelines for the management of anal fissures. Dis Colon Rectum 2023. PMID 36321851.",
+    "Gaertner WB et al. ASCRS guidelines for anorectal abscess, fistula-in-ano and rectovaginal fistula. Dis Colon Rectum 2022. PMID 35732009."
+  ]
+}

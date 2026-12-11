@@ -1,0 +1,58 @@
+{
+  "id": 38,
+  "title": "Antibiotic prophylaxis",
+  "subtitle": "Wound classes, timing, redosing, single dose, allergy",
+  "specialty": "general",
+  "source_doc": "038 – Antibiotic prophylaxis",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "💉",
+      "title": "Antibiotic prophylaxis",
+      "body": "The antibiotic must be in the tissue at **incision** — and one dose is usually enough."
+    },
+    {
+      "type": "classification",
+      "title": "Wound class",
+      "body": "Clean | None — unless implant/mesh\nClean-contaminated | Prophylaxis\nContaminated | Prophylaxis ± treatment\n**Dirty** | Treatment course"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "60 min | before incision\n120 min | vancomycin, fluoroquinolones\n2 g / 3 g | cefazolin; 3 g if **≥120 kg**\n>1500 mL | blood loss → redose"
+    },
+    {
+      "type": "pathophys",
+      "title": "Timing & redosing",
+      "body": "💡 **Guards** at the gate: in position before it opens, relieved after two half-lives (cefazolin 4 h). Guards posted after the raiders leave just breed resistance."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Cefazolin at 08:30, incision 09:00. Redose due when?",
+      "reveal": "**12:30** — 4 hours from the first dose, not from incision."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Continue antibiotics until the drains come out?”\n✗ Post-op doses\n✓ **Stop** at closure — no benefit when best practice followed (WHO, CDC)"
+    },
+    {
+      "type": "management",
+      "title": "Elective colectomy",
+      "body": "IV cefazolin + metronidazole at induction\nMechanical prep **plus** oral antibiotics\nNever mechanical prep alone\nNo post-op doses"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Prosthetic valve, needs ERCP. Endocarditis prophylaxis?",
+      "reveal": "**Not** routinely — only for dental procedures in high-risk patients."
+    }
+  ],
+  "references": [
+    "Bratzler DW et al. Clinical practice guidelines for antimicrobial prophylaxis in surgery. Am J Health Syst Pharm 2013;70:195-283. PMID 23327981.",
+    "de Jonge SW et al. Postoperative continuation of antibiotic prophylaxis: meta-analysis. Lancet Infect Dis 2020;20:1182-1192. PMID 32470329.",
+    "Willis MA et al. Combined mechanical and oral antibiotic bowel preparation. Cochrane Database Syst Rev 2023;2:CD014909. PMID 36748942.",
+    "Ministry of Health Malaysia. National Antimicrobial Guideline 2024, 4th ed."
+  ]
+}

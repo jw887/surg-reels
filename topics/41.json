@@ -1,0 +1,59 @@
+{
+  "id": 41,
+  "title": "Postoperative respiratory complications",
+  "subtitle": "FRC vs closing capacity, ARISCAT, I COUGH, ARDS 2023",
+  "specialty": "general",
+  "source_doc": "041 – Postoperative respiratory complications",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🫁",
+      "title": "Post-op chest",
+      "body": "A pulmonary complication raised 30-day mortality from 0.5% to **19.5%** in the ARISCAT cohort."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why patients desaturate",
+      "body": "FRC falls below **closing** capacity → small airways shut.\n💡 Low tide over sandbars: boats run aground. Sit up, PEEP, deep breaths raise the tide."
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "≥45 | ARISCAT high risk\n≤315 | SpO₂/FiO₂ in ARDS (2023)\n≥30 L/min | HFNO for non-intubated ARDS\n7 days | **HAP/VAP** antibiotics"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Does incentive spirometry alone prevent pulmonary complications?",
+      "reveal": "**No** — bundles (I COUGH) and a pre-op physiotherapy education session do."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Atelectasis is the commonest cause of day-1 fever — bronchoscope it?”\n✗ Fever from atelectasis; routine bronchoscopy\n✓ Not a proven fever cause; **analgesia**, mobilise, physio"
+    },
+    {
+      "type": "management",
+      "title": "I COUGH",
+      "body": "Incentive spirometry\nCough and deep breathe\nOral care twice daily\nUnderstanding — educate\n**Getting** out of bed ×3/day; Head up"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Shocked saddle PE on day 2 after Whipple's. Treatment?",
+      "reveal": "Surgical **embolectomy** or catheter-directed therapy — recent major surgery contraindicates thrombolysis."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Routine prophylactic CPAP after laparotomy?”\n✗ Prevents pneumonia\n✓ PRISM: no benefit; **NIV** treats established failure"
+    }
+  ],
+  "references": [
+    "Canet J et al. Prediction of postoperative pulmonary complications (ARISCAT). Anesthesiology 2010;113:1338-1350. PMID 21045639.",
+    "Matthay MA et al. A new global definition of ARDS. Am J Respir Crit Care Med 2024;209:37-47. PMID 37487152.",
+    "PRISM trial group. Postoperative CPAP after major abdominal surgery. Lancet Respir Med 2021;9:1221-1230. PMID 34153272.",
+    "Boden I et al. Preoperative physiotherapy (LIPPSMAck POP). BMJ 2018;360:j5916. PMID 29367198.",
+    "Cassidy MR et al. I COUGH. JAMA Surg 2013;148:740-745. PMID 23740240."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": 84,
+  "title": "Rectal cancer – AR & APR",
+  "subtitle": "MRI risk groups, TNT, watch and wait, TME",
+  "specialty": "colorectal",
+  "source_doc": "Colorectal Surgery – Complete exit-exam notes",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧭",
+      "title": "Rectal cancer",
+      "body": "Rectal cancer is now **MRI**-driven: not everyone needs radiotherapy, and not everyone needs surgery."
+    },
+    {
+      "type": "numbers",
+      "title": "MRI numbers",
+      "body": "≤1 mm | to mesorectal fascia = threatened **CRM**\n>1 mm | CRM clear on histology\n1 cm | acceptable distal margin, low tumours\n5 cm | mesorectum below upper tumours"
+    },
+    {
+      "type": "classification",
+      "title": "Risk groups",
+      "body": "Very early | Local excision (TAMIS)\nEarly–intermediate | TME ± short-course RT\nLocally advanced | **Total** neoadjuvant therapy\ndMMR | PD-1 blockade"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "dMMR locally advanced rectal cancer. First treatment?",
+      "reveal": "**Dostarlimab** (PD-1 blockade) — complete clinical response in all patients in the first series."
+    },
+    {
+      "type": "pathophys",
+      "title": "TME plane",
+      "body": "💡 Peel an **orange** with the pith on the fruit: mesorectum out intact, presacral fascia left behind."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Presacral bleeding — clamp and diathermy it?”\n✗ Blind clamping\n✓ Finger **pressure**, massive transfusion, thumbtacks, muscle welding; pack if uncontrolled"
+    },
+    {
+      "type": "management",
+      "title": "Watch and wait",
+      "body": "Clinical complete response on MRI, endoscopy, DRE\nNo surgery\nMRI + scope every 3–4 months, 2 years\nRegrowth 25–35% — **salvage** surgery"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Low rectal tumour invading the levators. Operation?",
+      "reveal": "**Extralevator** APR (ELAPE) — avoids waisting and a positive CRM."
+    }
+  ],
+  "references": [
+    "Hofheinz RD et al. Localised rectal cancer: ESMO Clinical Practice Guideline. Ann Oncol 2025;36:1007-1024.",
+    "Cercek A et al. PD-1 blockade in mismatch repair-deficient, locally advanced rectal cancer. N Engl J Med 2022;386:2363-2376. PMID 35660797."
+  ]
+}

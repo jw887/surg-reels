@@ -1,0 +1,51 @@
+{
+  "id": 100,
+  "title": "Haemorrhoids",
+  "subtitle": "Goligher grades, banding, excision vs stapled",
+  "specialty": "colorectal",
+  "source_doc": "Colorectal Surgery – Complete exit-exam notes",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍑",
+      "title": "Haemorrhoids",
+      "body": "Rectal bleeding over 40–50, with anaemia or a change in bowel habit, needs a **colonoscopy** before you blame piles."
+    },
+    {
+      "type": "classification",
+      "title": "Goligher grade",
+      "body": "I | Bleed only\nII | Prolapse, reduce spontaneously\nIII | Need **manual** reduction\nIV | Permanently prolapsed"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Haemorrhoids are portal varices?”\n✗ Varicose veins\n✓ Vascular **cushions** at 3, 7, 11 o'clock; portal hypertension causes rectal varices"
+    },
+    {
+      "type": "management",
+      "title": "By grade",
+      "body": "All: fibre, fluids, no straining\nI–II: rubber **band** ligation\nOn anticoagulants: sclerotherapy\nIII–IV or failed banding: surgery"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Fever, pain and urinary retention after banding. Concern?",
+      "reveal": "**Pelvic** sepsis — an emergency; urgent CT and treatment."
+    },
+    {
+      "type": "numbers",
+      "title": "After excision",
+      "body": "<24 h | reactionary bleed → theatre\n7–14 d | **secondary** bleed (infection)\n15–20% | urinary retention"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Excisional haemorrhoidectomy vs stapled — which recurs less?",
+      "reveal": "**Excisional** — best long-term control (eTHoS); stapled has less early pain."
+    }
+  ],
+  "references": [
+    "Hawkins AT et al. ASCRS clinical practice guidelines for the management of hemorrhoids. Dis Colon Rectum 2024;67:614-623. PMID 38294832.",
+    "Watson AJM et al. Stapled haemorrhoidopexy vs excisional surgery (eTHoS). Lancet 2016;388:2375-2385. PMID 27726951."
+  ]
+}
