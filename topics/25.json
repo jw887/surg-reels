@@ -1,0 +1,59 @@
+{
+  "id": 25,
+  "title": "Organ donation & brain death",
+  "subtitle": "Preconditions, brainstem tests, apnoea test, DBD vs DCD, Malaysia",
+  "specialty": "general",
+  "source_doc": "025 – Transplant – organ donation & brain death",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧠",
+      "title": "Brainstem death",
+      "body": "Brainstem death **is** death. Diagnose in three steps: preconditions, exclusions, tests — apnoea last."
+    },
+    {
+      "type": "management",
+      "title": "Three steps",
+      "body": "Apnoeic coma + known irreversible cause\nExclude drugs, NMB, cold, metabolic\nTwo independent **specialists**\nBrainstem reflexes absent\nApnoea test last"
+    },
+    {
+      "type": "numbers",
+      "title": "UK Code 2025",
+      "body": "≥36 °C | core temperature\n≥8.0 kPa | end PaCO2 (rise ≥2.7)\n<7.30 | **pH**\n≥5 min | off ventilator on CPAP"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Donor: urine 500 mL/h, Na rising 148 → 158. Next step?",
+      "reveal": "Central **diabetes** insipidus — desmopressin or vasopressin plus free water."
+    },
+    {
+      "type": "pathophys",
+      "title": "Apnoea test",
+      "body": "💡 Pressing the **test** button on a smoke alarm: create the strongest stimulus to breathe and check the medullary alarm stays silent."
+    },
+    {
+      "type": "classification",
+      "title": "Maastricht (DCD)",
+      "body": "I | Found dead\nII | Failed resuscitation\nIII | Planned **withdrawal** (controlled)\nIV | Arrest while brain dead"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“He pledged on MySejahtera, so retrieve without asking?”\n✗ Pledge overrides family\n✓ Opt-in: family **always** asked; ~90% refuse"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Is EEG a recommended ancillary test in the UK 2025 Code?",
+      "reveal": "**No** — blood-flow studies only, and only if the exam can't be completed."
+    }
+  ],
+  "references": [
+    "Academy of Medical Royal Colleges. Code of Practice for the Diagnosis and Confirmation of Death: 2025 update.",
+    "Malaysian Medical Council. Guideline: Brain Death, Version 2/2025.",
+    "Greer DM et al. The World Brain Death Project. JAMA 2020;324:1078-1097. PMID 32761206.",
+    "Kotloff RM et al. Management of the potential organ donor in the ICU. Crit Care Med 2015;43:1291-1325. PMID 25978154.",
+    "Khoo LS, Ballesté C. 25-year review of organ donation in Malaysia. Clin Transplant Res 2024;38:163-187. PMID 39099237."
+  ]
+}

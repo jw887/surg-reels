@@ -1,0 +1,58 @@
+{
+  "id": 18,
+  "title": "Hirschsprung's & paediatric colostomy",
+  "subtitle": "Pathophysiology, biopsy, washouts, pull-through, HAEC, stomas",
+  "specialty": "paeds",
+  "source_doc": "018 – Hirschsprung's disease & paediatric colostomy",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🚼",
+      "title": "Hirschsprung's",
+      "body": "No meconium by 24–48 h in a term baby is Hirschsprung's until **proven** otherwise."
+    },
+    {
+      "type": "pathophys",
+      "title": "Functional obstruction",
+      "body": "No ganglion cells → no relaxation; absent RAIR.\n💡 A **door** that cannot open: the bowel above pushes harder and dilates, but nothing is narrowed."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Auerbach is submucosal, Meissner is myenteric?”\n✗ Swapped (old notes)\n✓ Auerbach = **myenteric**; Meissner = submucosal"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "How is the diagnosis confirmed?",
+      "reveal": "Suction rectal **biopsy**: H&E plus calretinin (ERNICA 2025)."
+    },
+    {
+      "type": "management",
+      "title": "Management",
+      "body": "Saline **irrigations** 1–3×/day\nStoma if washouts fail, HAEC, perforation\nStoma in ganglionic bowel (frozen section)\nPull-through when stable and growing\nTransect 5–10 cm above normal biopsy"
+    },
+    {
+      "type": "classification",
+      "title": "Pull-throughs",
+      "body": "Swenson | Full-thickness rectal resection\nDuhamel | Retrorectal, side-to-side; TCA, redo\nSoave | Endorectal **cuff**\nTERPT | Transanal, single stage"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Fever, explosive foul diarrhoea and distension after pull-through?",
+      "reveal": "**HAEC** — admit, IV fluids, IV antibiotics, rectal washouts; look for obstruction if recurrent."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Routine anal dilatations after Soave?”\n✗ Routine dilatation\n✓ ERNICA 2025: **calibrate** when indicated; dilate only a real stricture"
+    }
+  ],
+  "references": [
+    "Rossi D et al. Updated ERNICA guidelines for rectosigmoid Hirschsprung's disease 2025. J Pediatr Gastroenterol Nutr 2026;83:185-207.",
+    "Kyrklund K et al. ERNICA guidelines for rectosigmoid Hirschsprung's disease. Orphanet J Rare Dis 2020;15:164. PMID 32586397.",
+    "Gosain A et al. Diagnosis and management of Hirschsprung-associated enterocolitis. Pediatr Surg Int 2017;33:517-521. PMID 28154902.",
+    "Chen Y et al. Transanal vs transabdominal pull-through: meta-analysis. J Pediatr Surg 2013;48:642-651. PMID 23480925."
+  ]
+}

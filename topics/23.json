@@ -1,0 +1,60 @@
+{
+  "id": 23,
+  "title": "Urinary diversion, circumcision & vasectomy",
+  "subtitle": "Conduit vs neobladder, acid–base, foreskin, AUA 2026 vasectomy",
+  "specialty": "urology",
+  "source_doc": "023 – Urinary diversion, circumcision & vasectomy",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🚽",
+      "title": "Bowel in urine",
+      "body": "An ileal segment acts as a reverse **kidney** — it reclaims the ammonium and chloride the kidney excreted."
+    },
+    {
+      "type": "classification",
+      "title": "Segment → metabolic effect",
+      "body": "Ileum/colon | **Hyperchloraemic** acidosis, low K\nJejunum | High K, low Na, acidosis\nStomach | Hypochloraemic alkalosis\nTerminal ileum loss | B12 deficiency"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Strong EAU contraindication to a neobladder?",
+      "reveal": "Invasive tumour at the **urethral** margin. Age and N1 alone are not."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Paraphimosis — circumcise as an emergency?”\n✗ Circumcise\n✓ **Reduce** it; dorsal incision if that fails"
+    },
+    {
+      "type": "management",
+      "title": "Phimosis",
+      "body": "Ballooning, adhesions: reassure\nSymptomatic: **steroid** 4–8 weeks\nBXO or refractory: circumcise\nAny anomaly: no simple circumcision\nPlain LA, bipolar only"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Which finding means never do a simple circumcision?",
+      "reveal": "**Hypospadias** (dorsal hood) — the foreskin is needed for repair. Also buried penis, epispadias."
+    },
+    {
+      "type": "numbers",
+      "title": "Vasectomy (AUA 2026)",
+      "body": "8 weeks | earliest semen test\n1 | clear sample needed\n≤100k/mL | non-motile, read within 2 h\n1 in 2,000 | **pregnancy** risk after clearance"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Motile sperm 6 months after vasectomy. Next?",
+      "reveal": "Treat as **failure** — continue contraception, discuss repeat vasectomy."
+    }
+  ],
+  "references": [
+    "van der Heijden AG et al. EAU Guidelines on muscle-invasive and metastatic bladder cancer: 2025 summary. Eur Urol 2025;87:582-600. PMID 40118736.",
+    "EAU/ESPU. Guidelines on Paediatric Urology: phimosis and penile skin abnormalities.",
+    "Schlegel PN et al. Vasectomy: AUA Guideline (2026) Part I. J Urol 2026;215:240-249. PMID 41363403.",
+    "Fariz MMA et al. Bipolar diathermy vs dorsal slit for ritual circumcision: Malaysian experience. Clin Ter 2011;162:543-545. PMID 22262325.",
+    "Cano Megías M, Muñoz Delgado EG. Bone and metabolic complications of urinary diversions. Endocrinol Nutr 2015;62:100-105. PMID 25481805."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 21,
+  "title": "Spina bifida",
+  "subtitle": "Myelomeningocoele: newborn care, closure, shunts, MOMS, prevention",
+  "specialty": "paeds",
+  "source_doc": "Paediatric Surgery – complete exit-exam notes, §4.11 (doc 021 link)",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧷",
+      "title": "Spina bifida",
+      "body": "Myelomeningocoele is the commonest form — and largely **preventable** with periconceptional folic acid."
+    },
+    {
+      "type": "management",
+      "title": "Newborn with myelomeningocoele",
+      "body": "Sterile moist non-adherent dressing\nNurse **prone**\nLatex-free from day one\nClose within 48 h\nWatch for hydrocephalus"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Why avoid latex from birth?",
+      "reveal": "High risk of latex **allergy** from repeated exposure in these children."
+    },
+    {
+      "type": "numbers",
+      "title": "MOMS trial (2011)",
+      "body": "<26 weeks | prenatal repair\n40 vs 82% | **shunt** by 12 months\nBetter | motor function at 30 months\nCost | preterm birth, uterine dehiscence"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Folic acid 0.4 mg for everyone, including after an affected pregnancy?”\n✗ Same dose\n✓ **High** dose (4–5 mg) after a previous affected pregnancy"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Lifelong problems to plan for?",
+      "reveal": "**Neurogenic** bladder (clean intermittent catheterisation), bowel care, shunt problems, tethered cord."
+    }
+  ],
+  "references": [
+    "Adzick NS et al. A randomized trial of prenatal versus postnatal repair of myelomeningocele (MOMS). N Engl J Med 2011;364:993-1004. PMID 21306277.",
+    "Paediatric Surgery – complete exit-exam notes (Drive), section 4.11."
+  ]
+}

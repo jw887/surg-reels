@@ -1,0 +1,59 @@
+{
+  "id": 27,
+  "title": "Minimally invasive surgery",
+  "subtitle": "Pneumoperitoneum, entry, low pressure, SILS, NOTES, pregnancy",
+  "specialty": "general",
+  "source_doc": "027 – Minimally invasive surgery – principles, laparoscopy, single-site, NOTES",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🔭",
+      "title": "Laparoscopy",
+      "body": "CO2 absorption causes **respiratory** acidosis — not metabolic. Old model answers get this wrong."
+    },
+    {
+      "type": "classification",
+      "title": "Pneumoperitoneum effects",
+      "body": "Pressure | IVC compression, SVR up, CO down\nLungs | FRC down, airway pressure up\nGas | Hypercarbia, **arrhythmia**, shoulder pain\nKidney | Oliguria, recovers"
+    },
+    {
+      "type": "pathophys",
+      "title": "Why CO falls",
+      "body": "💡 Abdomen is a balloon on a garden **hose** (IVC). Low pressure barely kinks it; over ~15 mmHg or when dry, flow drops sharply."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Cochrane 2019: which entry method is safest for vascular injury?",
+      "reveal": "**None** proven safer. Direct trocar entry just fails less often than Veress."
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "<10 mmHg | low pressure: less pain, shorter stay\n≥10 mm | close port **fascia**\n×2.5 | SILS incisional hernia odds\n10–15 mmHg | pregnancy (SAGES)"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Laparoscopy is contraindicated in pregnancy?”\n✗ Avoid it\n✓ Any **trimester**: left tilt, open entry, capnography"
+    },
+    {
+      "type": "management",
+      "title": "Sudden EtCO2 fall + hypotension",
+      "body": "Suspect gas **embolism**\nStop insufflation, desufflate\n100% oxygen\nLeft lateral, head down\nAspirate via central line; CPR"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Where is NOTES today?",
+      "reveal": "Mainly **hybrid** transvaginal surgery, vNOTES and POEM; pure NOTES is investigational."
+    }
+  ],
+  "references": [
+    "Ahmad G et al. Laparoscopic entry techniques. Cochrane Database Syst Rev 2019;1:CD006583. PMID 30657163.",
+    "Reijnders-Boerboom GTJA et al. Low intra-abdominal pressure in laparoscopic surgery: meta-analysis. Int J Surg 2023;109:1400-1411. PMID 37026807.",
+    "Deerenberg EB et al. EHS/AHS guideline for closure of abdominal wall incisions. Br J Surg 2022;109:1239-1250. PMID 36026550.",
+    "Haueter R et al. Single-port vs conventional laparoscopic cholecystectomy: meta-analysis. Br J Surg 2017;104:1141-1159. PMID 28569406.",
+    "Kumar SS et al. SAGES guidelines for laparoscopy during pregnancy. Surg Endosc 2024;38:2947-2963. PMID 38700549."
+  ]
+}

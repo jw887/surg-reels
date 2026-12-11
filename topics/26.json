@@ -1,0 +1,59 @@
+{
+  "id": 26,
+  "title": "Transplant: preservation & rejection",
+  "subtitle": "UW vs HTK, machine perfusion, crossmatch, Banff, immunosuppression",
+  "specialty": "general",
+  "source_doc": "026 – Transplant – organ preservation & rejection",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🫘",
+      "title": "Transplant",
+      "body": "Cold **slows** metabolism but never stops it — ischaemia–reperfusion injury is the graft's main enemy."
+    },
+    {
+      "type": "classification",
+      "title": "Preservation solutions",
+      "body": "UW | High K+, viscous, lactobionate\nHTK | Low K+, **histidine** buffer\nCelsior, IGL-1 | Similar outcomes\nEuro-Collins | Historical, worse"
+    },
+    {
+      "type": "pathophys",
+      "title": "Why HOPE works",
+      "body": "💡 Cold storage runs up a succinate **debt**. Warm blood calls it in at once (oxidative burst); HOPE pays it off cold, in instalments."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Kidney goes mottled and flaccid minutes after clamp release. Mechanism?",
+      "reveal": "Hyperacute rejection — **preformed** anti-ABO or anti-HLA antibody with complement."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Classify rejection by timing: hyperacute, acute, chronic?”\n✗ Timing alone\n✓ By **mechanism**: TCMR vs AMR (Banff)"
+    },
+    {
+      "type": "numbers",
+      "title": "Machine perfusion",
+      "body": "6 vs 18% | DCD liver strictures with D-HOPE\nHMP | less DGF in deceased **kidneys**\n~4–6 h | heart cold ischaemia limit\n25% | HLA-identical sibling chance"
+    },
+    {
+      "type": "management",
+      "title": "Treat rejection by type",
+      "body": "Borderline/TCMR I: pulsed **steroids**\nResistant or vascular: ATG\nActive AMR: PLEX + IVIg ± rituximab\nChronic: optimise, adherence\nAlways biopsy (Banff)"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Which immunosuppressant impairs wound healing and causes lymphocele?",
+      "reveal": "**Sirolimus** (mTOR inhibitor) — often avoided early after surgery."
+    }
+  ],
+  "references": [
+    "Naesens M et al. The Banff 2022 Kidney Meeting Report. Am J Transplant 2024;24:338-349. PMID 38032300.",
+    "Tingle SJ et al. Machine perfusion vs static cold storage for deceased donor kidneys. Cochrane Database Syst Rev 2024;7:CD011671. PMID 38979743.",
+    "van Rijn R et al. Hypothermic machine perfusion in liver transplantation. N Engl J Med 2021;384:1391-1401. PMID 33626248.",
+    "Nasralla D et al. Normothermic preservation in liver transplantation. Nature 2018;557:50-56. PMID 29670285.",
+    "Kotton CN et al. Fourth International Consensus Guidelines on CMV in solid organ transplantation. Transplantation 2025;109:1066-1110. PMID 40200403."
+  ]
+}

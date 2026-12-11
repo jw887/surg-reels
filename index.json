@@ -375,6 +375,56 @@
       "id": 28,
       "title": "Robotic-assisted surgery",
       "specialty": "general"
+    },
+    {
+      "id": 27,
+      "title": "Minimally invasive surgery",
+      "specialty": "general"
+    },
+    {
+      "id": 26,
+      "title": "Transplant: preservation & rejection",
+      "specialty": "general"
+    },
+    {
+      "id": 25,
+      "title": "Organ donation & brain death",
+      "specialty": "general"
+    },
+    {
+      "id": 24,
+      "title": "Surgical technology",
+      "specialty": "general"
+    },
+    {
+      "id": 23,
+      "title": "Urinary diversion, circumcision & vasectomy",
+      "specialty": "urology"
+    },
+    {
+      "id": 22,
+      "title": "Cleft lip & palate",
+      "specialty": "plastics"
+    },
+    {
+      "id": 21,
+      "title": "Spina bifida",
+      "specialty": "paeds"
+    },
+    {
+      "id": 20,
+      "title": "Congenital diaphragmatic hernia",
+      "specialty": "paeds"
+    },
+    {
+      "id": 19,
+      "title": "Oesophageal atresia & TOF",
+      "specialty": "paeds"
+    },
+    {
+      "id": 18,
+      "title": "Hirschsprung's & paediatric colostomy",
+      "specialty": "paeds"
     }
   ]
 }

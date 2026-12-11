@@ -311,3 +311,78 @@ All 23 PMIDs on these reels were checked against PubMed (esummary), and all matc
   - "Robotic prostatectomy gives better sexual function." RCT showed similar function.
   - Robotic cholecystectomy "comparable". US data show ~3× bile duct injury.
 - ⚠️ "£1 million" price and "5 µm precision" could not be sourced; left out.
+
+## Batch 8 – topics 27–18
+
+### 27 – Minimally invasive surgery
+- **Error:** past-year answer "hypercarbia → metabolic acidosis". CO2 absorption causes
+  **respiratory** acidosis.
+- **Outdated:**
+  - "Open (Hasson) entry has fewer vascular injuries." Cochrane 2019: no method proven safer.
+  - Low pressure "in some studies". A 2023 meta-analysis (85 RCTs) now supports <10 mmHg.
+- Clarified: CVP reading rises while true preload falls.
+
+### 26 – Transplant: preservation & rejection
+- **Outdated:**
+  - Rejection classified by timing alone. Now by mechanism (TCMR vs AMR, Banff 2022/2024).
+  - Donor age limit "<70 years". No fixed upper limit.
+  - UNOS "1-hour decision" (US system). Malaysia allocates nationally via HKL.
+  - Machine perfusion absent. Added HMP, HOPE, NMP, NRP evidence.
+- **Error:** "A living donor cannot specify the recipient." Living donation is usually directed.
+
+### 25 – Organ donation & brain death
+- **Outdated:**
+  - Temperature >32 °C / >34–35 °C. UK 2025: ≥36 °C.
+  - Apnoea test to PaCO2 6.65 kPa over 10 min via tracheal catheter. UK 2025: ≥8.0 kPa,
+    rise ≥2.7, pH <7.30, ≥5 min on CPAP off the ventilator.
+  - Time of death at first test. UK 2025: at completion of the second set.
+  - EEG as confirmatory test. No longer recommended in the UK.
+  - "Rule of 100s". Replaced by standard ICU donor targets.
+- ⚠️ Malaysian 2024 consensus full text not accessible; local figures quoted from the
+  2003 consensus and MMC 2025 only.
+
+### 24 – Surgical technology
+- **Outdated:**
+  - "Above 10 kHz avoids nerve stimulation." Standard teaching is ~100 kHz.
+  - Coag described by pulse count. Key point is high voltage, low duty cycle.
+  - "Switch the ICD off." Device-specific plan (suspend tachytherapy, pads on).
+- ⚠️ "Mesh tensile strength 360 mmHg" could not be confirmed; not used.
+
+### 23 – Urinary diversion, circumcision & vasectomy
+- **Outdated:**
+  - Paraphimosis as an indication for circumcision. Reduce, dorsal incision if needed.
+  - "BXO infection." BXO is lichen sclerosus, not an infection.
+  - AUA 2012 vasectomy guidance (PVSA 8–16 weeks). AUA 2026: from 8 weeks, one clear sample.
+- ⚠️ Complication rates "bleeding 1%, oozing 30%, cellulitis 5%" could not be traced; EAU
+  ranges used instead.
+
+### 22 – Cleft lip & palate
+- No errors. Refined: palate timing per ACPA 2024 and TOPS 2023; rule of 10s is a guide;
+  "Pierre Robin" → "Robin sequence"; routine ventilation tubes at palatoplasty unproven.
+
+### 21 – Spina bifida
+- ⚠️ The Drive link for topic 021 opens the combined "Paediatric Surgery – complete exit-exam
+  notes", not a dedicated doc. The reel is built from its short §4.11 plus the MOMS trial
+  abstract (verified on PubMed). Kept to 6 cards; worth expanding when a full 021 doc exists.
+
+### 20 – Congenital diaphragmatic hernia
+- **Outdated:**
+  - Routine bicarbonate; adrenaline as the default inotrope.
+  - "Stabilise 48 h then operate." Operate on physiological readiness criteria.
+  - HFOV as a primary option. Conventional ventilation first (VICI).
+  - Routine chest drain after repair.
+- ⚠️ The Oct 2026 notes cite a "CDH EURO 2024 update" that could not be verified; the 2015
+  update and Canadian 2023 update are used.
+
+### 19 – Oesophageal atresia & TOF
+- **Outdated:**
+  - "Surgery within 24 h." Stabilise and get an echo; repair in the first days.
+  - Early oesophageal replacement for long gap. Native oesophagus first (ERNICA 2021).
+
+### 18 – Hirschsprung's & paediatric colostomy
+- **Error:** Auerbach and Meissner plexuses swapped in 2015 notes.
+- **Outdated:**
+  - Washouts only for short segment. Irrigations for all until pull-through.
+  - Blind sigmoid colostomy without frozen section.
+  - Routine dilatation after Soave (ERNICA 2025: not recommended).
+  - Dissection "0.5–2 cm above dentate line". Now above the anorectal line.

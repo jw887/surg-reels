@@ -1,0 +1,59 @@
+{
+  "id": 22,
+  "title": "Cleft lip & palate",
+  "subtitle": "Embryology, classification, timing, TOPS, VPI, bone graft",
+  "specialty": "plastics",
+  "source_doc": "022 – Cleft lip & palate",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "👶",
+      "title": "Clefts",
+      "body": "Cleft lip ± palate and isolated cleft palate are **different** diseases — different embryology, sex ratio and syndromes."
+    },
+    {
+      "type": "classification",
+      "title": "Two clefts",
+      "body": "CL±P | Weeks 4–7, boys, mostly non-syndromic\nIsolated CP | Weeks 8–12, girls, more **syndromic**\nBoundary | Incisive foramen"
+    },
+    {
+      "type": "pathophys",
+      "title": "Levator in a cleft palate",
+      "body": "💡 A **hammock** cut in the middle, each half nailed to the wall behind. Intravelar veloplasty re-ties the sling so it can lift."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Complete left cleft of lip, alveolus, hard and soft palate. Veau class?",
+      "reveal": "**III** — complete unilateral cleft lip and palate (IV is bilateral)."
+    },
+    {
+      "type": "numbers",
+      "title": "Timeline",
+      "body": "3–6 months | lip repair\n9–14 months | palate (ACPA; by 18 m)\n3–5 years | VPI surgery\n8–11 years | alveolar **bone** graft, before canine"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“The rule of 10s must be met before lip repair?”\n✗ Strict rule\n✓ A historical **guide** — only weight predicts complications"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "TOPS: palate repair at 6 vs 12 months for isolated CP?",
+      "reveal": "Less **VPI** at 5 years (8.9 vs 15.0%), similar complications."
+    },
+    {
+      "type": "management",
+      "title": "Newborn priorities",
+      "body": "Airway (Robin: position, NPA, sleep study)\n**Feeding**: squeezable bottle, cleft nurse\nHearing screen\nGenetics review if CP\nCleft team referral"
+    }
+  ],
+  "references": [
+    "Mossey PA et al. Cleft lip and palate. Lancet 2009;374:1773-1785. PMID 19747722.",
+    "Gamble C et al. Timing of Primary Surgery for Cleft Palate (TOPS). N Engl J Med 2023;389:795-807. PMID 37646677.",
+    "ACPA. Parameters of Care for cleft lip/palate and craniofacial conditions. 2024 update.",
+    "Chow I et al. Evaluating the rule of 10s in cleft lip repair. Plast Reconstr Surg 2016;138:670-679. PMID 27556606.",
+    "Breugem CC et al. Diagnosis and evaluation of infants with Robin sequence. JAMA Pediatr 2016;170:894-902. PMID 27429161."
+  ]
+}

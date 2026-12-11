@@ -1,0 +1,58 @@
+{
+  "id": 19,
+  "title": "Oesophageal atresia & TOF",
+  "subtitle": "Gross types, bedside diagnosis, pre-transfer care, Spitz, repair, follow-up",
+  "specialty": "paeds",
+  "source_doc": "019 – Tracheo-oesophageal fistula",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍼",
+      "title": "OA/TOF",
+      "body": "Frothy saliva and choking at the first feed: pass a 10 Fr tube — it **stops** about 10 cm from the gums."
+    },
+    {
+      "type": "classification",
+      "title": "Gross types",
+      "body": "C | Proximal atresia + distal TOF, ~**85%**\nA | Pure atresia, gasless abdomen\nE | H-type, late cough with feeds\nB, D | Proximal fistula, rare"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Atresia with a completely gasless abdomen. Likely type?",
+      "reveal": "Gross **A** (pure atresia) — no distal fistula; usually long gap."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why no bag-mask",
+      "body": "💡 The fistula is a **side** door from airway to stomach: air takes the easy route, the stomach balloons, the lungs suffer."
+    },
+    {
+      "type": "management",
+      "title": "Pre-transfer (10 marks)",
+      "body": "Head-up, NBM\n**Replogle** on continuous suction\nIV dextrose, warmth, vitamin K\nAntibiotics if aspiration\nEcho, VACTERL screen, transfer"
+    },
+    {
+      "type": "numbers",
+      "title": "Spitz groups",
+      "body": "I | ≥1,500 g, no major cardiac → 97%\nII | One risk factor → 59%\nIII | **Both** → 22%\n~50% | have another anomaly"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Repair within 24 hours of birth”?\n✗ Night-time emergency\n✓ Stabilise, echo, repair in first **days** — unless fistula steal"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Commonest late complication after repair?",
+      "reveal": "Anastomotic **stricture** — plus routine PPI for the first year and lifelong surveillance."
+    }
+  ],
+  "references": [
+    "Spitz L et al. Oesophageal atresia: at-risk groups for the 1990s. J Pediatr Surg 1994;29:723-725. PMID 8078005.",
+    "Krishnan U et al. ESPGHAN-NASPGHAN guidelines for GI complications in EA-TEF. J Pediatr Gastroenterol Nutr 2016;63:550-570. PMID 27579697.",
+    "Dingemann C et al. ERNICA consensus on long-gap oesophageal atresia. Eur J Pediatr Surg 2021;31:214-225. PMID 32668485.",
+    "Alansari AN et al. Thoracoscopic vs open EA/TEF repair: meta-analysis. Pediatr Surg Int 2025;41:289."
+  ]
+}

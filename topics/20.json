@@ -1,0 +1,58 @@
+{
+  "id": 20,
+  "title": "Congenital diaphragmatic hernia",
+  "subtitle": "Hypoplasia, pulmonary hypertension, gentle ventilation, timing, FETO",
+  "specialty": "paeds",
+  "source_doc": "020 – Congenital diaphragmatic hernia",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🫁",
+      "title": "CDH",
+      "body": "The baby dies of the **lungs**, not the hole — hypoplasia and pulmonary hypertension."
+    },
+    {
+      "type": "classification",
+      "title": "Types",
+      "body": "Bochdalek | Posterolateral, ~85% **left**, neonatal\nMorgagni | Anterior, later, has a sac\nEventration | Thin intact diaphragm"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Cyanosed at 30 min, scaphoid abdomen, bowel in left chest. First step?",
+      "reveal": "**Intubate** and decompress the stomach — never bag-mask ventilate."
+    },
+    {
+      "type": "pathophys",
+      "title": "The ductus",
+      "body": "💡 A pressure-release **valve** for a failing right ventricle — PGE1 keeps it open, at the cost of post-ductal desaturation."
+    },
+    {
+      "type": "numbers",
+      "title": "Targets",
+      "body": "80–95% | pre-ductal SpO2\n50–70 mmHg | permissive PaCO2\n<3 mmol/L | lactate before surgery\nFiO2 <0.5 | readiness (**CDH** EURO)"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Stabilise 48 h, then operate”?\n✗ Fixed clock\n✓ Operate when **physiologically** ready"
+    },
+    {
+      "type": "management",
+      "title": "NICU",
+      "body": "Conventional ventilation first (VICI)\nPermissive hypercapnia\nEcho-guided **inotropes**\niNO, PGE1, sildenafil for PH\nECMO if failing"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "TOTAL trial: who benefits from FETO?",
+      "reveal": "**Severe** isolated left CDH (survival 15 → 40%); not moderate. More PPROM and preterm birth."
+    }
+  ],
+  "references": [
+    "Snoek KG et al. CDH EURO Consortium consensus – 2015 update. Neonatology 2016;110:66-74. PMID 27077664.",
+    "Snoek KG et al. Conventional ventilation vs HFOV for CDH (VICI). Ann Surg 2016;263:867-874. PMID 26692079.",
+    "Deprest JA et al. Fetal surgery for severe left diaphragmatic hernia (TOTAL). N Engl J Med 2021;385:107-118. PMID 34106556.",
+    "Puligandla P et al. CDH: 2023 update from the Canadian CDH Collaborative. Arch Dis Child Fetal Neonatal Ed 2024;109:239-252."
+  ]
+}

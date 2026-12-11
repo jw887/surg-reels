@@ -1,0 +1,59 @@
+{
+  "id": 24,
+  "title": "Surgical technology",
+  "subtitle": "Diathermy, sealers, ultrasonic, ablation, mesh, fluoroscopy, ICG",
+  "specialty": "general",
+  "source_doc": "024 – Surgical technology – energy sources, biomaterials, imaging",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "⚡",
+      "title": "Energy in theatre",
+      "body": "Diathermy is all about current **density**: focused at the tip, spread at the plate."
+    },
+    {
+      "type": "pathophys",
+      "title": "Current density",
+      "body": "💡 Sunlight through a **magnifying** glass: same energy, but it burns only where focused. Peeling plate = focused = burn."
+    },
+    {
+      "type": "classification",
+      "title": "Waveforms & devices",
+      "body": "Cut | Low voltage, continuous\nCoag | High voltage, interrupted → more **coupling**\nSealer | Bipolar feedback, ≤7 mm\nUltrasonic | ~55.5 kHz, hot blade"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Which port set-up most increases capacitive coupling?",
+      "reveal": "**Hybrid** port — metal cannula in a plastic anchor; charge discharges into bowel."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Pacemaker-dependent patient — just switch the device off?”\n✗ Switch off\n✓ Device-team plan: **asynchronous** pacing, bipolar or ultrasonic energy"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "~100 kHz | no nerve stimulation above\n20 mSv/yr | eye **lens** limit (5-yr average)\n10 vs 15% | leak with ICG (IntAct, NS)\n≤3 cm | CRLM ablation (COLLISION)"
+    },
+    {
+      "type": "management",
+      "title": "Ideal mesh",
+      "body": "Macroporous (>75 µm)\n**Monofilament** (resists infection)\nCompliant, minimal shrinkage\nBarrier coat if facing bowel\nOnly as strong as needed"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "MWA vs RFA — which is less affected by heat sink?",
+      "reveal": "**Microwave** ablation — faster, larger zones, no grounding pads."
+    }
+  ],
+  "references": [
+    "Jones SB et al. Fundamental Use of Surgical Energy (FUSE). Perm J 2017;21:16-050. PMID 28241913.",
+    "van der Lei S et al. Thermal ablation vs resection of small colorectal liver metastases (COLLISION). Lancet Oncol 2025;26:187-199. PMID 39848272.",
+    "Jayne D et al. ICG fluorescence angiography in rectal cancer surgery (IntAct). Lancet Gastroenterol Hepatol 2025;10:806-817. PMID 40690925.",
+    "Cassinotti E et al. EAES consensus on ICG fluorescence-guided surgery. Surg Endosc 2023;37:1629-1648. PMID 36781468.",
+    "HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165. PMID 29330835."
+  ]
+}
