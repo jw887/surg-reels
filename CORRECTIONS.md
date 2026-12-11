@@ -1,0 +1,53 @@
+# Corrections log
+
+Every change made to the source notes while turning them into reels. A ⚠️ marks a point
+that is uncertain or disputed; those cards carry a "⚠️ Check note" badge in the app.
+
+How claims were checked: trial results, guideline recommendations and PMIDs were checked
+against the PubMed abstracts (and the guideline text where it is free). Standard textbook
+facts (anatomy, classifications, organisms) were checked against Bailey & Love and current
+guidelines from my own knowledge. They were not each traced to a primary source. Anything I
+couldn't settle is flagged, not stated as fact.
+
+## Batch 1 — docs 184–188 (11 Dec 2026)
+
+### 185 – Necrotising enterocolitis
+- **Trial name corrected.** The note calls Blakely 2021 (Ann Surg; PMID 34506326) the "NET
+  trial". That trial is **NEST** (Necrotizing Enterocolitis Surgery Trial, NICHD). "NET" is
+  the earlier UK trial by Rees 2008 (PMID 18580206). Cards and references now say NEST.
+- **Numbers added from the abstract** (PMID 34506326): overall death or neurodevelopmental
+  impairment 69% vs 70% (no difference). With a pre-op diagnosis of NEC it was 69% vs 85%,
+  and the Bayesian probability that laparotomy helps was 97%. The note's wording was right;
+  the card adds the figures.
+
+### 187 – Melanoma
+- **SLNB indication softened.** The note says "offer SLNB for T1b and above". The ASCO–SSO
+  2018 guideline (PMID 29232171) says SLNB **may be considered for T1b** after discussion,
+  is **recommended for T2–T3**, and **may be recommended for T4**. Management card corrected
+  and flagged ⚠️.
+- **"~4% of skin cancers" → about 1%.** Melanoma makes up about 1% of skin cancers but most
+  skin-cancer deaths (American Cancer Society figures). This line isn't on a card, but it
+  is wrong in the source note.
+
+### 188 – Hand infections & tendon injuries
+- ⚠️ **Kanavel's signs.** The note calls pain on passive extension the "most
+  sensitive/earliest" sign. That is how it is classically taught. In Kennedy 2017
+  (PMID 28720000), all four signs were 91–97% sensitive with poor specificity on their
+  own. Tenderness along the sheath, pain on passive extension and symptoms under 5 days
+  were the independent predictors. The card still bolds pain on passive extension, since
+  that is the exam answer, but it is flagged ⚠️ and doesn't claim this sign is proven most
+  sensitive.
+
+### 184 – Neonatal intestinal obstruction
+- **Meconium ileus and CF:** "~90%" changed to **80–90%**, the range most sources quote.
+  This is a minor change.
+
+### 186 – Biliary atresia & choledochal cyst
+- No errors found. The START trial result (PMID 24794368) was checked against the abstract.
+  The transplant figures (about 50% by age 2, 70–80% by adulthood) match the note's own
+  "nuance" section.
+
+### App-level decisions (not content errors)
+- Added a **Plastics** specialty colour, because melanoma and hand topics fit none of the
+  10 requested specialties. Also added **General / Periop** for upcoming topics such as
+  ERAS, sepsis and local anaesthetics.

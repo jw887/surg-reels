@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "specialties": {
+    "colorectal": { "label": "Colorectal", "color": "#f97316" },
+    "hpb": { "label": "HPB", "color": "#eab308" },
+    "breast-endo": { "label": "Breast / Endo", "color": "#ec4899" },
+    "paeds": { "label": "Paeds", "color": "#22d3ee" },
+    "neuro": { "label": "Neuro", "color": "#a78bfa" },
+    "vascular": { "label": "Vascular", "color": "#ef4444" },
+    "thoracic": { "label": "Thoracic", "color": "#60a5fa" },
+    "trauma": { "label": "Trauma", "color": "#f43f5e" },
+    "upper-gi": { "label": "Upper GI", "color": "#84cc16" },
+    "urology": { "label": "Urology", "color": "#facc15" },
+    "plastics": { "label": "Plastics", "color": "#2dd4bf" },
+    "general": { "label": "General / Periop", "color": "#94a3b8" }
+  },
+  "topics": [
+    { "id": 188, "title": "Hand infections & tendon injuries", "specialty": "plastics" },
+    { "id": 187, "title": "Melanoma", "specialty": "plastics" },
+    { "id": 186, "title": "Biliary atresia & choledochal cyst", "specialty": "paeds" },
+    { "id": 185, "title": "Necrotising enterocolitis", "specialty": "paeds" },
+    { "id": 184, "title": "Neonatal intestinal obstruction", "specialty": "paeds" }
+  ]
+}

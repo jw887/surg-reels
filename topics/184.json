@@ -1,0 +1,58 @@
+{
+  "id": 184,
+  "title": "Neonatal intestinal obstruction",
+  "subtitle": "Duodenal & jejunoileal atresia, meconium ileus",
+  "specialty": "paeds",
+  "source_doc": "184 – Neonatal intestinal obstruction – duodenal & jejunoileal atresia, meconium ileus",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🫧",
+      "title": "Neonatal intestinal obstruction",
+      "body": "Green vomit in a newborn is **malrotation** with volvulus until proven otherwise — the one cause that cannot wait."
+    },
+    {
+      "type": "classification",
+      "title": "Grosfeld: jejunoileal atresia",
+      "body": "I | Mucosal web, bowel intact\nII | Fibrous cord between blind ends\nIIIa | Gap + V-shaped mesenteric defect\nIIIb | **Apple-peel** — single retrograde vessel\nIV | Multiple atresias"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "~30% | duodenal atresia with **trisomy 21**\n~85% | duodenal atresias are post-ampullary (bilious)\n80–90% | meconium ileus babies have CF\n24 h | no meconium — cardinal sign"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Day-1 baby: bilious vomiting, double bubble WITH distal gas. Next step?",
+      "reveal": "Urgent **upper GI contrast** — exclude malrotation with volvulus. Distal gas means the obstruction is incomplete."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why they differ",
+      "body": "Duodenal atresia: failed **recanalisation** (weeks 8–10) → other anomalies common.\nJejunoileal atresia: late vascular accident → anomalies rare.\n💡 A doorway never cut vs a corridor built, then flooded."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Microcolon on contrast enema means?”\n✗ Hirschsprung\n✓ An **unused** colon: distal small-bowel obstruction since fetal life — ileal atresia or meconium ileus."
+    },
+    {
+      "type": "management",
+      "title": "Management",
+      "body": "Warm, NG decompression, IV fluids, transfer\nBilious + unstable → upper GI contrast / Ladd's\nDuodenal atresia → semi-elective **Kimura** duodenoduodenostomy\nJI atresia → resect bulb, check distal patency\nSimple meconium ileus → Gastrografin enema"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "AXR: dilated loops with a “soap-bubble” pattern in the right iliac fossa. Diagnosis?",
+      "reveal": "**Meconium ileus** — gas mixed with sticky CF meconium. Uncomplicated → Gastrografin enema with IV fluid cover."
+    }
+  ],
+  "references": [
+    "Adams SD, Stanton MP. Malrotation and intestinal atresias. Early Hum Dev 2014;90:921-5. PMID 25448782.",
+    "Prasad TR, Bajpai M. Intestinal atresia. Indian J Pediatr 2000;67:671-8. PMID 11028122.",
+    "Miscia ME et al. Duodenal atresia and associated intestinal atresia. Pediatr Surg Int 2019;35:151-157. PMID 30386906.",
+    "Bailey & Love's Short Practice of Surgery, 28th ed — Paediatric surgery chapter."
+  ]
+}

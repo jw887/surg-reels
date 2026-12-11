@@ -1,0 +1,58 @@
+{
+  "id": 185,
+  "title": "Necrotising enterocolitis",
+  "subtitle": "Bell staging, surgery, NEST trial",
+  "specialty": "paeds",
+  "source_doc": "185 – Necrotising enterocolitis",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍼",
+      "title": "Necrotising enterocolitis",
+      "body": "The commonest GI surgical emergency of the newborn. Mostly **preterm**, formula-fed babies — and surgical NEC kills up to half."
+    },
+    {
+      "type": "classification",
+      "title": "Modified Bell staging",
+      "body": "I | Suspected — feed intolerance, mild distension\nIIA | Definite — **pneumatosis** intestinalis\nIIB | + portal venous gas, acidosis, ↓ platelets\nIIIA | Advanced, bowel intact — peritonitis, DIC\nIIIB | Perforated — pneumoperitoneum"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "5–10% | of very-low-birthweight babies\n<32 wk | and <1,500 g — main risk group\n10–35% | develop **strictures** later\n20–30% | overall mortality (~50% if surgical)"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "What is the only ABSOLUTE indication for surgery in NEC?",
+      "reveal": "**Pneumoperitoneum** (perforation). Deterioration, fixed loop, abdominal wall erythema and a mass are relative indications."
+    },
+    {
+      "type": "pathophys",
+      "title": "Pathophysiology",
+      "body": "Immature gut + **dysbiosis** + formula feeds + ischaemia → TLR4-driven mucosal injury → transmural necrosis.\nBreast milk protects (IgA, lactoferrin, oligosaccharides)."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“How is SIP different from NEC?”\nSpontaneous intestinal perforation: week 1, extremely preterm, isolated ileal hole, **no pneumatosis**, better prognosis."
+    },
+    {
+      "type": "management",
+      "title": "Management",
+      "body": "NBM + NG decompression\nIV antibiotics 7–14 days + TPN\nSerial AXR every 6–8 h\nPerforation → **laparotomy** (drain if tiny/unstable)\nContrast study before stoma closure"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "NEST trial: laparotomy or peritoneal drain when NEC is the pre-op diagnosis?",
+      "reveal": "**Laparotomy** likely better: death/NDI 69% vs 85% (97% Bayesian probability). Overall trial result showed no difference."
+    }
+  ],
+  "references": [
+    "Blakely ML et al. Initial laparotomy versus peritoneal drainage in ELBW infants with surgical NEC or isolated intestinal perforation (NEST). Ann Surg 2021;274:e370-e380. PMID 34506326.",
+    "Rees CM et al. Peritoneal drainage or laparotomy for neonatal bowel perforation? (NET trial). Ann Surg 2008;248:44-51. PMID 18580206.",
+    "Moss RL et al. Laparotomy versus peritoneal drainage for NEC and perforation. N Engl J Med 2006;354:2225-34. PMID 16723614.",
+    "Bell MJ et al. Neonatal necrotizing enterocolitis: therapeutic decisions based upon clinical staging. Ann Surg 1978;187:1-7. PMID 413500."
+  ]
+}

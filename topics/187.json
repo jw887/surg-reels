@@ -1,0 +1,59 @@
+{
+  "id": 187,
+  "title": "Melanoma",
+  "subtitle": "Staging, sentinel node & systemic therapy",
+  "specialty": "plastics",
+  "source_doc": "187 – Melanoma – staging, sentinel node & systemic therapy",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🦶",
+      "title": "Melanoma",
+      "body": "In Malaysians it hides on the **sole**: acral lentiginous melanoma — often mistaken for a fungal nail or diabetic ulcer."
+    },
+    {
+      "type": "classification",
+      "title": "AJCC 8th: T category",
+      "body": "T1a | <0.8 mm, not ulcerated\nT1b | <0.8 mm ulcerated, or **0.8**–1.0 mm\nT2 | >1–2 mm\nT3 | >2–4 mm\nT4 | >4 mm (a/b = ulceration)"
+    },
+    {
+      "type": "numbers",
+      "title": "WLE margins & more",
+      "body": "0.5–1 cm | in situ\n1 cm | ≤1 mm thick\n1–2 cm | 1–2 mm thick\n2 cm | >2 mm thick — **Breslow** decides"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Stage IIC vs stage IIIA — which has worse survival?",
+      "reveal": "**IIC** (10-yr melanoma-specific survival ~75% vs ~88%). A thick ulcerated primary outweighs microscopic nodes from a thin one."
+    },
+    {
+      "type": "mnemonic",
+      "title": "Mnemonic: ABCDE",
+      "body": "A — Asymmetry\nB — Border irregular\nC — Colour variation\nD — Diameter >6 mm\nE — **Evolution** (most important)"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Positive sentinel node — completion dissection?”\n✗ Routine CLND\n✓ Nodal **ultrasound** surveillance + adjuvant anti-PD-1 (MSLT-II: no melanoma-specific survival gain)."
+    },
+    {
+      "type": "management",
+      "title": "Management",
+      "body": "Excision biopsy, 1–2 mm margin (never shave)\nWLE by Breslow + SLNB (consider T1b, recommend T2–T3)\nPalpable nodes → **neoadjuvant** immunotherapy, then dissection\nAdjuvant anti-PD-1 for stage IIB–IV",
+      "flag": "SLNB wording corrected: ASCO–SSO 2018 says consider for T1b after discussion, recommend for T2–T3, may recommend for T4. The source note said ‘offer for T1b’."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "A pigmented nail streak with pigment spreading onto the nail fold. Name the sign.",
+      "reveal": "**Hutchinson's** sign — subungual melanoma until proven otherwise. Biopsy the nail matrix."
+    }
+  ],
+  "references": [
+    "Gershenwald JE et al. Melanoma staging: AJCC 8th edition. CA Cancer J Clin 2017;67:472-492. PMID 29028110.",
+    "Faries MB et al. Completion dissection or observation for sentinel-node metastasis in melanoma (MSLT-II). N Engl J Med 2017;376:2211-2222. PMID 28591523.",
+    "Patel SP et al. Neoadjuvant-adjuvant or adjuvant-only pembrolizumab in advanced melanoma (SWOG S1801). N Engl J Med 2023;388:813-823. PMID 36856617.",
+    "Wong SL et al. SLNB and management of regional lymph nodes in melanoma: ASCO–SSO guideline update. J Clin Oncol 2018;36:399-413. PMID 29232171."
+  ]
+}

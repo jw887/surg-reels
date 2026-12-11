@@ -1,0 +1,59 @@
+{
+  "id": 188,
+  "title": "Hand infections & tendon injuries",
+  "subtitle": "Kanavel, fight bite, flexor zones",
+  "specialty": "plastics",
+  "source_doc": "188 – Hand infections & tendon injuries",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "✋",
+      "title": "Hand infections & tendon injuries",
+      "body": "Tendon sheaths are closed tubes: pus spreads fast, and **delay** means a stiff finger — or no finger."
+    },
+    {
+      "type": "classification",
+      "title": "Verdan flexor zones",
+      "body": "I | Distal to FDS insertion (FDP only)\nII | A1 pulley → FDS insertion: **no man's land**\nIII | Palm\nIV | Carpal tunnel\nV | Forearm"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "≥4 | **strands** in the core suture for early active motion\nA2 + A4 | critical pulleys — loss → bowstringing\n<2 wk | window for primary repair\n~4% | rupture after zone II repair"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Name Kanavel's four signs of pyogenic flexor tenosynovitis.",
+      "reveal": "Flexed posture, fusiform swelling, sheath tenderness, **pain on passive extension**. Each is sensitive but poorly specific alone.",
+      "flag": "Pain on passive extension is classically taught as the earliest/most sensitive sign. A 2017 series found all four signs 91–97% sensitive, so don't single one out as proven most sensitive (Kennedy 2017, PMID 28720000)."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why zone II is hard",
+      "body": "FDS and FDP share a tight sheath under pulleys. A bulky repair or **adhesions** stop gliding.\n💡 A rope through tight pulleys — one knot and it jams."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Small cut over the knuckle after a punch?”\n✗ Wash and suture\n✓ **Explore** and wash out the MCP joint, leave open, co-amoxiclav (Eikenella)."
+    },
+    {
+      "type": "management",
+      "title": "Flexor tenosynovitis",
+      "body": "Elevate + splint in the safe position\nIV antibiotics; tetanus\nEarly, mild: antibiotics, review at 12–24 h\nEstablished → sheath **irrigation** (A1 + distal incisions)"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "A nurse has painful clustered vesicles on a fingertip. Incise and drain?",
+      "reveal": "**No** — herpetic whitlow. Incision risks spread and bacterial superinfection; consider antivirals."
+    }
+  ],
+  "references": [
+    "Kennedy CD et al. Differentiation between pyogenic flexor tenosynovitis and other finger infections. Hand (N Y) 2017;12:585-590. PMID 28720000.",
+    "Koshy JC, Bell B. Hand infections. J Hand Surg Am 2019;44:46-54. PMID 30017648.",
+    "Douwes GMB et al. Flexor tendon repair in zone II of the hand: evidence-based management. Hand Surg Rehabil 2025;44:102230. PMID 40769262.",
+    "Xu H et al. Outcome of surgical repair and rehabilitation of flexor tendon injuries in zone II: meta-analysis. J Hand Surg Am 2023;48:407.e1-407.e11. PMID 35131113."
+  ]
+}

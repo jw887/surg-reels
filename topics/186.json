@@ -1,0 +1,58 @@
+{
+  "id": 186,
+  "title": "Biliary atresia & choledochal cyst",
+  "subtitle": "Kasai, Todani, APBJ",
+  "specialty": "paeds",
+  "source_doc": "186 – Biliary atresia & choledochal cyst",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🟡",
+      "title": "Biliary atresia & choledochal cyst",
+      "body": "Jaundice beyond 2 weeks + **pale stools** = surgical jaundice until proven otherwise. Every week before Kasai costs liver."
+    },
+    {
+      "type": "classification",
+      "title": "Todani: choledochal cyst",
+      "body": "I | Extrahepatic fusiform/cystic — **commonest**\nII | Diverticulum\nIII | Choledochocoele\nIVa | Intra- + extrahepatic cysts\nV | Intrahepatic only (Caroli)"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "<60 d | **Kasai**, ideally <45 days\n~90% | biliary atresia type III (porta hepatis)\n~50% | need transplant by age 2\n70–80% | transplanted by adulthood"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "6-week-old, pale stools. Ultrasound: tiny gallbladder, echogenic triangle at the porta. Name the sign.",
+      "reveal": "**Triangular cord** sign — fibrotic duct remnant at the porta hepatis in biliary atresia."
+    },
+    {
+      "type": "pathophys",
+      "title": "Choledochal cyst: why?",
+      "body": "**Anomalous pancreaticobiliary junction** → long common channel → pancreatic juice refluxes into the bile duct → dilatation, dysplasia, cholangiocarcinoma."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Just drain the cyst?”\n✗ Cyst-enterostomy\n✓ Complete **excision** + Roux-en-Y hepaticojejunostomy — drainage leaves the cancer risk and causes cholangitis."
+    },
+    {
+      "type": "management",
+      "title": "Biliary atresia pathway",
+      "body": "Vitamin K, MCT feeds, fat-soluble vitamins\nIntra-operative cholangiogram\n**Kasai** portoenterostomy\nAntibiotic prophylaxis + UDCA\nJaundice not clearing by 3 months → transplant"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Do steroids after Kasai improve outcomes?",
+      "reveal": "**No** — START trial (2014): no better bile drainage or native-liver survival, and earlier serious adverse events."
+    }
+  ],
+  "references": [
+    "Hartley JL, Davenport M, Kelly DA. Biliary atresia. Lancet 2009;374:1704-13. PMID 19914515.",
+    "Bezerra JA et al. Corticosteroids after hepatoportoenterostomy: the START randomized clinical trial. JAMA 2014;311:1750-9. PMID 24794368.",
+    "Tam PKH et al. Biliary atresia. Nat Rev Dis Primers 2024;10:47. PMID 38992031.",
+    "Brown ZJ et al. Diagnosis and management of choledochal cysts. HPB (Oxford) 2023;25:14-25. PMID 36257874."
+  ]
+}
