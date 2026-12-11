@@ -1,0 +1,58 @@
+{
+  "id": 158,
+  "title": "Pilonidal sinus & hidradenitis suppurativa",
+  "subtitle": "Off-midline closure, Hurley, deroofing",
+  "specialty": "colorectal",
+  "source_doc": "158 – Pilonidal sinus & hidradenitis suppurativa",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🪒",
+      "title": "Pilonidal & HS",
+      "body": "Pilonidal disease is **acquired** — hair driven into midline pits. Get the scar out of the cleft."
+    },
+    {
+      "type": "classification",
+      "title": "Hurley staging (HS)",
+      "body": "I | Abscesses, no tracts or scarring\nII | Recurrent, tracts + scarring, separate lesions\nIII | **Diffuse** interconnected tracts"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "15–30 | typical age (years)\n3–4 : 1 | male : female, pilonidal\n42–59% | HS response to **adalimumab** (PIONEER)\n12 wk | antibiotic course in HS"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Acute pilonidal abscess. Where do you make the incision?",
+      "reveal": "**Off the midline** — lateral to the cleft."
+    },
+    {
+      "type": "pathophys",
+      "title": "Two different diseases",
+      "body": "Pilonidal: **foreign** hair from outside — remove hair, flatten the cleft.\nHS: the patient's own inflammation around a plugged follicle — needs medical control too."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Excise chronic pilonidal sinus and close in the midline?”\n✗ Midline closure — highest recurrence\n✓ **Off-midline** flap: Karydakis, Bascom cleft lift, Limberg"
+    },
+    {
+      "type": "management",
+      "title": "Hidradenitis suppurativa",
+      "body": "Stop smoking, lose weight\nTetracyclines; clindamycin + rifampicin\nModerate–severe: **adalimumab** or IL-17 inhibitor\nTunnels: deroofing\nHurley III: wide excision"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Non-healing exophytic area in long-standing perianal HS. Next step?",
+      "reveal": "**Biopsy** — exclude squamous cell carcinoma."
+    }
+  ],
+  "references": [
+    "Johnson EK et al. ASCRS clinical practice guidelines for pilonidal disease. Dis Colon Rectum 2019;62:146-157. PMID 30640830.",
+    "Stauffer VK et al. Common surgical procedures in pilonidal sinus disease: meta-analysis. Sci Rep 2018;8:3058. PMID 29449548.",
+    "Alikhan A et al. North American clinical management guidelines for HS, Part II. J Am Acad Dermatol 2019;81:91-101. PMID 30872149.",
+    "Kimball AB et al. Two phase 3 trials of adalimumab for hidradenitis suppurativa (PIONEER I and II). N Engl J Med 2016;375:422-434. PMID 27518661."
+  ]
+}

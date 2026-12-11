@@ -1,0 +1,58 @@
+{
+  "id": 163,
+  "title": "Intracranial tumours & SOL",
+  "subtitle": "Raised ICP, WHO CNS5, Stupp",
+  "specialty": "neuro",
+  "source_doc": "163 – Intracranial tumours & space-occupying lesions",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧠",
+      "title": "Intracranial tumours",
+      "body": "In adults the commonest brain tumour is a **metastasis** — always look for the primary."
+    },
+    {
+      "type": "classification",
+      "title": "Herniation syndromes",
+      "body": "Subfalcine | Contralateral leg weakness (ACA)\nUncal | **Ipsilateral** fixed dilated pupil\nCentral | Small pupils, DI\nTonsillar | Cushing's response, apnoea"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "60 Gy | RT with temozolomide (**Stupp**)\n14.6 vs 12.1 | months median survival (Stupp)\n80/10/10 | % brain / blood / CSF\nCPP | = MAP − ICP"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Suspected primary CNS lymphoma. Why hold dexamethasone before biopsy?",
+      "reveal": "Steroids **lyse** lymphoma cells — the lesion can vanish and the biopsy becomes non-diagnostic."
+    },
+    {
+      "type": "pathophys",
+      "title": "Monro–Kellie",
+      "body": "Fixed box: CSF and venous blood squeeze out first; then a tiny extra volume makes ICP **soar**.\n💡 A packed suitcase: soft clothes compress, then one more sock bursts the lid."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Glioblastoma: primary or secondary, grade IV?”\n✗ Old terms\n✓ WHO CNS5: glioblastoma is **IDH-wildtype**; IDH-mutant is astrocytoma grade 2–4."
+    },
+    {
+      "type": "management",
+      "title": "Glioblastoma",
+      "body": "Dexamethasone for oedema; levetiracetam if seizures\nMRI with gadolinium; CT CAP for a primary\nMaximal **safe** resection\nRT 60 Gy + concurrent temozolomide\n6 cycles adjuvant temozolomide"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Single accessible brain metastasis, good performance status. Treatment?",
+      "reveal": "**Resection** plus cavity SRS (Patchell 1990: surgery + RT beat RT alone)."
+    }
+  ],
+  "references": [
+    "Stupp R et al. Radiotherapy plus concomitant and adjuvant temozolomide for glioblastoma. N Engl J Med 2005;352:987-996. PMID 15758009.",
+    "Weller M et al. EANO guidelines on diffuse gliomas of adulthood. Nat Rev Clin Oncol 2021;18:170-186. PMID 33293629.",
+    "Louis DN et al. The 2021 WHO Classification of Tumors of the CNS: a summary. Neuro Oncol 2021;23:1231-1251. PMID 34185076.",
+    "Patchell RA et al. A randomized trial of surgery in the treatment of single metastases to the brain. N Engl J Med 1990;322:494-500. PMID 2405271."
+  ]
+}

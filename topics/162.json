@@ -1,0 +1,57 @@
+{
+  "id": 162,
+  "title": "Spinal cord compression & spinal injury",
+  "subtitle": "MSCC, cord syndromes, neurogenic shock",
+  "specialty": "neuro",
+  "source_doc": "162 – Spinal cord compression & spinal injury",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🦴",
+      "title": "Spinal cord compression",
+      "body": "New back pain in a cancer patient is **MSCC** until proven otherwise — act before they stop walking."
+    },
+    {
+      "type": "classification",
+      "title": "Incomplete cord syndromes",
+      "body": "Central | Arms > legs; elderly hyperextension\nAnterior | Motor + pain lost — **worst**\nBrown-Séquard | Hemisection — best\nCauda equina | Saddle anaesthesia, bladder"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "16 mg | **dexamethasone** for MSCC\n<24 h | whole-spine MRI if neuro signs\n84 vs 57% | walking: surgery + RT vs RT\n85–90 | MAP target after cord injury"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Trauma patient: BP 80/50, HR 48, warm peripheries. Diagnosis?",
+      "reveal": "**Neurogenic** shock (injury above ~T6) — but exclude haemorrhage first. Fluids, noradrenaline, atropine."
+    },
+    {
+      "type": "pathophys",
+      "title": "Brown-Séquard split",
+      "body": "Motor and proprioception cross high (medulla) → **ipsilateral** loss. Pain crosses within 1–2 segments → contralateral.\n💡 Two wires cross at the top, one crosses at once."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“High-dose methylprednisolone for acute cord injury?”\n✗ NASCIS steroids\n✓ **Not** recommended routinely — no consistent benefit, more infection and GI bleeding."
+    },
+    {
+      "type": "management",
+      "title": "MSCC",
+      "body": "Lie flat if mechanical pain\nDexamethasone 16 mg + PPI\nWhole-spine **MRI**\nSingle level, prognosis >3 months → surgery + RT\nRadiosensitive or multilevel → RT alone"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "T4 paraplegic: severe hypertension, headache, flushing above the lesion. Cause and first step?",
+      "reveal": "**Autonomic dysreflexia** — sit up and remove the trigger (catheterise, disimpact)."
+    }
+  ],
+  "references": [
+    "Patchell RA et al. Direct decompressive surgical resection for metastatic spinal cord compression: a randomised trial. Lancet 2005;366:643-648. PMID 16112300.",
+    "Fehlings MG et al. Early versus delayed decompression for traumatic cervical spinal cord injury (STASCIS). PLoS One 2012;7:e32037. PMID 22384132.",
+    "NICE NG234. Spinal metastases and metastatic spinal cord compression. 2023."
+  ]
+}

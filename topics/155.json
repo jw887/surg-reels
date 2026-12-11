@@ -1,0 +1,63 @@
+{
+  "id": 155,
+  "title": "FAP & Lynch syndrome",
+  "subtitle": "Hereditary colorectal cancer",
+  "specialty": "colorectal",
+  "source_doc": "155 – Polyposis syndromes & hereditary colorectal cancer (FAP, Lynch)",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧬",
+      "title": "Hereditary colorectal cancer",
+      "body": "Test **every** new colorectal cancer for mismatch-repair deficiency — that's how Lynch families are found."
+    },
+    {
+      "type": "classification",
+      "title": "Syndromes",
+      "body": "FAP | APC 5q21, AD — hundreds of adenomas\nLynch | MMR genes, AD — **commonest**\nMAP | MUTYH, recessive\nPeutz–Jeghers | STK11, hamartomas"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "~5% | of CRC is hereditary\n~100% | CRC by 40 in untreated FAP\n12–14 y | start FAP colonoscopy\n2-yearly | **Lynch** colonoscopy"
+    },
+    {
+      "type": "mnemonic",
+      "title": "Amsterdam II criteria",
+      "body": "**3-2-1**\n3 relatives with Lynch cancers · 2 successive generations · 1 diagnosed under 50"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Tumour loses MLH1/PMS2 staining and has BRAF V600E. Lynch?",
+      "reveal": "Most likely **sporadic** MSI-high (MLH1 promoter methylation), not Lynch."
+    },
+    {
+      "type": "pathophys",
+      "title": "MMR as a spell-checker",
+      "body": "Lynch patients are born with one broken DNA **spell-checker**. When the second copy fails, typos pile up in microsatellites — that's MSI."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“After FAP colectomy, what kills patients?”\n✓ **Desmoids** and duodenal cancer — hence Spigelman staging and duodenal surveillance from ~25."
+    },
+    {
+      "type": "management",
+      "title": "FAP surgery",
+      "body": "<~20 rectal adenomas → colectomy + **IRA**\nDense rectal polyposis → IPAA\nLow rectal cancer → panproctocolectomy\nLifelong rectum / pouch surveillance\nDuodenal surveillance (Spigelman)"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Which drug reduces colorectal cancer in Lynch carriers?",
+      "reveal": "**Aspirin** (CAPP2)."
+    }
+  ],
+  "references": [
+    "Monahan KJ et al. BSG/ACPGBI/UKCGG guidelines for hereditary colorectal cancer. Gut 2020;69:411-444. PMID 31780574.",
+    "Vasen HF et al. New clinical criteria for HNPCC (Amsterdam II). Gastroenterology 1999;116:1453-1456. PMID 10348829.",
+    "Burn J et al. Long-term effect of aspirin on cancer risk in Lynch carriers (CAPP2). Lancet 2011;378:2081-2087. PMID 22036019.",
+    "Spigelman AD et al. Upper gastrointestinal cancer in patients with FAP. Lancet 1989;2:783-785. PMID 2571019."
+  ]
+}

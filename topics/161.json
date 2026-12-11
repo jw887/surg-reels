@@ -1,0 +1,56 @@
+{
+  "id": 161,
+  "title": "Genitourinary trauma",
+  "subtitle": "Kidney, bladder, urethra, ureter",
+  "specialty": "urology",
+  "source_doc": "161 – Genitourinary trauma – kidney, bladder & urethra",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🏍️",
+      "title": "Genitourinary trauma",
+      "body": "Blood at the meatus after a pelvic fracture: **do not** blindly pass a catheter."
+    },
+    {
+      "type": "classification",
+      "title": "Bladder rupture",
+      "body": "Extraperitoneal | Pelvic fracture; commonest → **catheter** 10–14 d\nIntraperitoneal | Blow to full bladder (dome) → repair\nWith bladder neck / bone / rectal injury | Repair"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "80–90% | renal injuries blunt\n300–350 mL | contrast for CT cystogram\n~3 mo | delayed **urethroplasty**\n5–10 min | delayed CT phase for extravasation"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Stable patient, grade IV renal laceration with urinary extravasation. Operate?",
+      "reveal": "**No** — non-operative management regardless of grade if stable; stent for enlarging urinoma; embolise bleeding."
+    },
+    {
+      "type": "pathophys",
+      "title": "Butterfly bruise",
+      "body": "Straddle injury crushes the **bulbar** urethra; Colles' fascia confines the haematoma to the perineum — a butterfly."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“CT with catheter clamped excludes bladder rupture?”\n✗ Passive filling\n✓ **Retrograde** CT cystography, 300–350 mL — passive filling misses ruptures."
+    },
+    {
+      "type": "management",
+      "title": "Posterior urethral injury",
+      "body": "ATLS, pelvic binder\nNo blind catheter; **RUG** when stable\nSuprapubic catheter\n± Early endoscopic realignment\nDelayed urethroplasty ~3 months"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Ureter divided 3 cm above the bladder during anterior resection. Repair?",
+      "reveal": "**Reimplant** into the bladder, with psoas hitch if tension, over a JJ stent."
+    }
+  ],
+  "references": [
+    "Coccolini F et al. Kidney and uro-trauma: WSES-AAST guidelines. World J Emerg Surg 2019;14:54. PMID 31827593.",
+    "Morey AF et al. Urotrauma: AUA guideline. J Urol 2014;192:327-335. PMID 24857651."
+  ]
+}

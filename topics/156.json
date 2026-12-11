@@ -1,0 +1,58 @@
+{
+  "id": 156,
+  "title": "GIST & small bowel tumours",
+  "subtitle": "KIT, imatinib, NETs, adult intussusception",
+  "specialty": "upper-gi",
+  "source_doc": "156 – GIST & small bowel tumours",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🎈",
+      "title": "GIST & small bowel tumours",
+      "body": "A smooth submucosal gastric bulge on OGDS is a GIST until proven otherwise. Handle gently — **rupture** makes it high risk."
+    },
+    {
+      "type": "classification",
+      "title": "Mutation decides imatinib",
+      "body": "KIT exon 11 | Excellent response\nKIT exon 9 | Needs 800 mg (advanced)\nPDGFRA D842V | **Resistant** → avapritinib\nSDH-deficient / NF1 | Resistant"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "~60% | GISTs in stomach\n~30% | small bowel\n3 y | adjuvant **imatinib** for high risk\n<2 cm | gastric: EUS surveillance acceptable"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Two immunohistochemistry markers for GIST?",
+      "reveal": "**CD117** (KIT) and DOG1."
+    },
+    {
+      "type": "pathophys",
+      "title": "How imatinib works",
+      "body": "KIT is a doorbell jammed **on**. Imatinib plugs the button — but only where it fits (exon 11 best). D842V jams it in a shape imatinib can't reach."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Lymphadenectomy with GIST resection?”\n✗ Routine nodes\n✓ R0 with intact **capsule**; nodes only for SDH-deficient GIST."
+    },
+    {
+      "type": "management",
+      "title": "Localised GIST",
+      "body": "CT; EUS-guided biopsy if it changes plan\nAwkward site → neoadjuvant imatinib 6–12 months\nR0 resection, intact capsule\nRisk: size, **mitoses**, site, rupture\nHigh risk → imatinib 3 years"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Carcinoid syndrome from an ileal NET usually means what?",
+      "reveal": "**Liver** metastases — the liver normally clears serotonin from portal blood."
+    }
+  ],
+  "references": [
+    "Casali PG et al. GIST: ESMO-EURACAN-GENTURIS Clinical Practice Guidelines. Ann Oncol 2022;33:20-33. PMID 34560242.",
+    "Joensuu H et al. One vs three years of adjuvant imatinib for operable GIST (SSG XVIII). JAMA 2012;307:1265-1272. PMID 22453568.",
+    "DeMatteo RP et al. Adjuvant imatinib after resection of localised primary GIST (ACOSOG Z9001). Lancet 2009;373:1097-1104. PMID 19303137.",
+    "Joensuu H. Risk stratification of patients diagnosed with GIST. Hum Pathol 2008;39:1411-1419. PMID 18774375."
+  ]
+}

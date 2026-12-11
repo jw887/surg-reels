@@ -110,3 +110,34 @@ All 30 PMIDs cited in this batch were checked against PubMed.
 
 ### 164, 165, 168, 169, 170, 173
 - No errors found against the cited guidelines and trials.
+
+---
+
+## Batch 4 — docs 154–163
+
+All 35 PMIDs cited in this batch were checked against PubMed.
+
+### 161 – Genitourinary trauma
+- **Timing of delayed ureteric repair:** an earlier draft of the doc said about 3 months.
+  The notes say either early (within 1–2 weeks) or after 6–12 weeks. The doc was
+  corrected, and the timing isn't on the cards.
+
+### 160 – Carotid disease
+- **LDL target:** an earlier draft said under 1.8 mmol/L. **Under 1.4 mmol/L** is correct
+  (ESVS 2023/ESC), and the card uses that.
+- **Timing:** "within 14 days" is tightened to "ideally within 7, no later than 14", in line
+  with ESVS 2023.
+
+### 163 – Intracranial tumours
+- **Terminology:** "glioblastoma multiforme grade IV, primary vs secondary" is outdated.
+  Under WHO CNS5 (2021), glioblastoma is by definition IDH-wildtype, and IDH-mutant tumours
+  are called astrocytoma grade 2–4. The card uses the new terms.
+- The ring-enhancing mnemonic in the doc ("MAGIC DR") doesn't match the standard radiology
+  version, so it isn't used as a mnemonic card.
+
+### 154 – Enterocutaneous fistula
+- **Spontaneous closure:** the notes say about a third, and the doc says a third to a half.
+  The rate isn't on the cards.
+
+### 155, 156, 157, 158, 159, 162
+- No errors found against the cited guidelines and trials.

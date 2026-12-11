@@ -175,6 +175,56 @@
       "id": 164,
       "title": "Lung cancer & solitary pulmonary nodule",
       "specialty": "thoracic"
+    },
+    {
+      "id": 163,
+      "title": "Intracranial tumours & SOL",
+      "specialty": "neuro"
+    },
+    {
+      "id": 162,
+      "title": "Spinal cord compression & spinal injury",
+      "specialty": "neuro"
+    },
+    {
+      "id": 161,
+      "title": "Genitourinary trauma",
+      "specialty": "urology"
+    },
+    {
+      "id": 160,
+      "title": "Carotid disease",
+      "specialty": "vascular"
+    },
+    {
+      "id": 159,
+      "title": "Soft tissue sarcoma",
+      "specialty": "general"
+    },
+    {
+      "id": 158,
+      "title": "Pilonidal sinus & hidradenitis suppurativa",
+      "specialty": "colorectal"
+    },
+    {
+      "id": 157,
+      "title": "Obstructive jaundice & biliary cancers",
+      "specialty": "hpb"
+    },
+    {
+      "id": 156,
+      "title": "GIST & small bowel tumours",
+      "specialty": "upper-gi"
+    },
+    {
+      "id": 155,
+      "title": "FAP & Lynch syndrome",
+      "specialty": "colorectal"
+    },
+    {
+      "id": 154,
+      "title": "Enterocutaneous fistula & intestinal failure",
+      "specialty": "colorectal"
     }
   ]
 }

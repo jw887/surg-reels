@@ -1,0 +1,62 @@
+{
+  "id": 154,
+  "title": "Enterocutaneous fistula & intestinal failure",
+  "subtitle": "SNAP, FRIENDS, short bowel",
+  "specialty": "colorectal",
+  "source_doc": "154 – Enterocutaneous fistula & intestinal failure",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🚰",
+      "title": "Enterocutaneous fistula",
+      "body": "**Sepsis** kills, not the fistula. Control it, feed the patient, and resist early re-laparotomy."
+    },
+    {
+      "type": "classification",
+      "title": "Output",
+      "body": "Low | <200 mL/day\nModerate | 200–500 mL/day\nHigh | **>500** mL/day\nEnteroatmospheric | Open abdomen, no tract"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "~75% | postoperative\n4–6 wk | most spontaneous closures\n3–6 mo | wait before **definitive** surgery\n≥90 mmol/L | sodium in oral rehydration solution"
+    },
+    {
+      "type": "mnemonic",
+      "title": "Management order",
+      "body": "**SNAP**\nSepsis & skin · Nutrition · Anatomy · Planned surgery"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "High-output jejunal fistula. Why restrict plain water?",
+      "reveal": "Hypotonic fluid pulls **sodium** into the lumen and raises output. Give isotonic ORS instead."
+    },
+    {
+      "type": "mnemonic",
+      "title": "Why fistulas won't close",
+      "body": "**FRIENDS**\nForeign body · Radiation · Inflammation/infection · Epithelialisation · Neoplasm · Distal obstruction · Short tract / Steroids"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Octreotide closes fistulas?”\n✗ Improves closure\n✓ May **reduce** output; no proven effect on closure or mortality. Stop if no response in 48–72 h."
+    },
+    {
+      "type": "management",
+      "title": "Definitive surgery",
+      "body": "No sepsis, nutrition restored, soft abdomen\nUsually ≥3–6 months\nFull adhesiolysis\n**Resect** fistula segment + primary anastomosis\nAbdominal wall reconstruction"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Which short bowel type most often needs long-term PN?",
+      "reveal": "**End jejunostomy** — no colon to salvage fluid and energy."
+    }
+  ],
+  "references": [
+    "Pironi L et al. ESPEN guideline on chronic intestinal failure in adults – Update 2023. Clin Nutr 2023;42:1940-2021. PMID 37639741.",
+    "Klek S et al. Management of acute intestinal failure: ESPEN position paper. Clin Nutr 2016;35:1209-1218. PMID 27126711.",
+    "Jeppesen PB et al. Teduglutide reduces need for parenteral support in short bowel syndrome (STEPS). Gastroenterology 2012;143:1473-1481. PMID 22982184."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": 159,
+  "title": "Soft tissue sarcoma",
+  "subtitle": "Red flags, core biopsy, SR2, STRASS",
+  "specialty": "general",
+  "source_doc": "159 – Soft tissue sarcoma",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🦵",
+      "title": "Soft tissue sarcoma",
+      "body": "Never shell out a deep lump before diagnosis — the '**whoops**' excision contaminates planes and costs limbs."
+    },
+    {
+      "type": "classification",
+      "title": "Red flags for any lump",
+      "body": ">5 cm | Size\nDeep | To the deep **fascia**\nGrowing | Enlarging\nPainful | Or recurrent after excision"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "~1% | of adult cancers\n>90% | extremity: **limb-sparing**\n50 Gy | pre-op RT (vs 60–66 post-op)\n35 vs 17% | wound complications pre vs post (SR2)"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Commonest site of distant spread?",
+      "reveal": "**Lung** — stage with CT thorax. Lymph node spread is uncommon."
+    },
+    {
+      "type": "mnemonic",
+      "title": "Sarcomas that spread to nodes",
+      "body": "**SCARE**\nSynovial · Clear cell · Angiosarcoma · Rhabdomyosarcoma · Epithelioid"
+    },
+    {
+      "type": "pathophys",
+      "title": "Why not enucleate?",
+      "body": "The **pseudocapsule** contains satellite tumour cells. Shelling out along it leaves tumour behind."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Pre-op RT for every retroperitoneal sarcoma?”\n✗ Routine\n✓ **STRASS**: no overall improvement in abdominal recurrence-free survival."
+    },
+    {
+      "type": "management",
+      "title": "Extremity sarcoma",
+      "body": "MRI + CT thorax\nImage-guided **core** biopsy; tract in the excision line\nSarcoma MDT\nWide R0 excision, limb-sparing\nRT for high-grade, deep, >5 cm"
+    }
+  ],
+  "references": [
+    "Gronchi A et al. Soft tissue and visceral sarcomas: ESMO-EURACAN-GENTURIS guidelines. Ann Oncol 2021;32:1348-1365. PMID 34303806.",
+    "O'Sullivan B et al. Preoperative versus postoperative radiotherapy in soft-tissue sarcoma of the limbs (SR2). Lancet 2002;359:2235-2241. PMID 12103287.",
+    "Bonvalot S et al. Preoperative radiotherapy plus surgery versus surgery alone for retroperitoneal sarcoma (STRASS). Lancet Oncol 2020;21:1366-1377. PMID 32941794.",
+    "Dangoor A et al. UK guidelines for the management of soft tissue sarcomas. Clin Sarcoma Res 2016;6:20. PMID 27891213."
+  ]
+}

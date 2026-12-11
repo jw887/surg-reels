@@ -1,0 +1,64 @@
+{
+  "id": 160,
+  "title": "Carotid disease",
+  "subtitle": "NASCET, CEA within 14 days, CREST",
+  "specialty": "vascular",
+  "source_doc": "160 – Carotid disease & stroke prevention",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧠",
+      "title": "Carotid disease",
+      "body": "Carotid plaque causes stroke by **embolism**, and the risk is front-loaded — operate within 2 weeks of symptoms."
+    },
+    {
+      "type": "classification",
+      "title": "Symptomatic stenosis (NASCET)",
+      "body": "70–99% | **CEA** strongly recommended\n50–69% | Consider CEA\n<50% | Best medical therapy\nNear-occlusion / occlusion | BMT"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": ">230 cm/s | duplex PSV ≈ ≥70%\n≤14 d | CEA after symptoms (ideally ≤7)\n26 → 9% | 2-yr stroke, NASCET 70–99%\n<1.4 | **LDL** target, mmol/L"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Dizziness and syncope with a 75% carotid stenosis. Symptomatic?",
+      "reveal": "**No** — non-hemispheric symptoms aren't carotid. Symptoms = amaurosis fugax or hemispheric TIA/stroke."
+    },
+    {
+      "type": "pathophys",
+      "title": "NASCET vs ECST",
+      "body": "NASCET compares the narrowest lumen with the normal **distal** ICA; ECST with the estimated bulb — so ECST 70% ≈ NASCET 50%."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Stenting is as safe as CEA?”\n✓ CREST: stenting has more periprocedural **stroke**; CEA more MI. CEA preferred over age 70."
+    },
+    {
+      "type": "management",
+      "title": "Symptomatic 80% stenosis",
+      "body": "Brain imaging, duplex, CTA\nAntiplatelet, high-intensity **statin**, BP, stop smoking\nCEA within 14 days, patch closure\nGA or LA — equal (GALA)\nTight post-op BP control"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Day 1 after CEA: neck swelling and stridor. Action?",
+      "reveal": "Airway emergency — **open the wound** at the bedside, then back to theatre."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Tongue deviates to the right after right CEA. Which nerve?",
+      "reveal": "Right **hypoglossal** nerve — the tongue deviates towards the injured side."
+    }
+  ],
+  "references": [
+    "Naylor R et al. ESVS 2023 guidelines on atherosclerotic carotid and vertebral artery disease. Eur J Vasc Endovasc Surg 2023;65:7-111. PMID 35598721.",
+    "NASCET Collaborators. Beneficial effect of carotid endarterectomy in symptomatic high-grade stenosis. N Engl J Med 1991;325:445-453. PMID 1852179.",
+    "Brott TG et al. Stenting versus endarterectomy for carotid-artery stenosis (CREST). N Engl J Med 2010;363:11-23. PMID 20505173.",
+    "Rothwell PM et al. Endarterectomy for symptomatic carotid stenosis: clinical subgroups and timing. Lancet 2004;363:915-924. PMID 15043958."
+  ]
+}

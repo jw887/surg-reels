@@ -1,0 +1,58 @@
+{
+  "id": 157,
+  "title": "Obstructive jaundice & biliary cancers",
+  "subtitle": "Courvoisier, cholangiocarcinoma, gallbladder cancer",
+  "specialty": "hpb",
+  "source_doc": "157 – Obstructive jaundice, cholangiocarcinoma & gallbladder cancer",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🟡",
+      "title": "Obstructive jaundice",
+      "body": "Painless jaundice with a palpable gallbladder is **unlikely** to be stones (Courvoisier) — think malignancy."
+    },
+    {
+      "type": "classification",
+      "title": "Bismuth–Corlette (perihilar)",
+      "body": "I | Below the confluence\nII | Reaches the confluence\nIIIa | Into right hepatic duct\nIIIb | Into left hepatic duct\nIV | **Both** sides or multifocal"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "10 mg | IV vitamin K daily × 3\n≥10 mm | gallbladder polyp → **cholecystectomy**\n11.7 vs 8.1 | months OS, GemCis vs Gem (ABC-02)\n6 mo | adjuvant capecitabine"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Incidental T2 gallbladder cancer after lap chole. Next step?",
+      "reveal": "Re-stage, then **re-resect** liver segments IVb/V with hepatoduodenal lymphadenectomy. T1a needs nothing more."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why jaundiced patients get AKI",
+      "body": "No bile salts in the gut → **endotoxin** absorbed → renal injury; plus hypovolaemia. Also no vitamin K → coagulopathy."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Stent every jaundiced patient before Whipple's?”\n✗ Routine drainage\n✓ **DROP** trial: more complications. Drain only for cholangitis, high bilirubin, delay or neoadjuvant therapy."
+    },
+    {
+      "type": "management",
+      "title": "Perihilar cholangiocarcinoma",
+      "body": "CT + MRCP; staging laparoscopy\nDrain the future liver remnant\nPVE if FLR small\nMajor hepatectomy + **caudate** + bile duct resection\nAdjuvant capecitabine (BILCAP)"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "7 mm sessile gallbladder polyp, 45-year-old Malay woman. Plan?",
+      "reveal": "**Cholecystectomy** — Asian ethnicity and sessile shape are risk factors (European guideline 2022)."
+    }
+  ],
+  "references": [
+    "Valle J et al. Cisplatin plus gemcitabine versus gemcitabine for biliary tract cancer (ABC-02). N Engl J Med 2010;362:1273-1281. PMID 20375404.",
+    "Primrose JN et al. Capecitabine compared with observation in resected biliary tract cancer (BILCAP). Lancet Oncol 2019;20:663-673. PMID 30922733.",
+    "Vogel A et al. Biliary tract cancer: ESMO Clinical Practice Guideline. Ann Oncol 2023;34:127-140. PMID 36372281.",
+    "Foley KG et al. Management and follow-up of gallbladder polyps: updated joint guidelines. Eur Radiol 2022;32:3358-3368. PMID 34918177."
+  ]
+}
