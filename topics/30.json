@@ -1,0 +1,59 @@
+{
+  "id": 30,
+  "title": "Palliative care",
+  "subtitle": "Cancer pain, opioid conversions, MBO, SPIKES",
+  "specialty": "general",
+  "source_doc": "030 – Palliative care",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🕊️",
+      "title": "Palliative care",
+      "body": "Palliation targets a **symptom**, not the scan. Choose the least invasive option that works."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Weak opioid first, then morphine?”\n✗ Strict three-step ladder\n✓ WHO 2018: ladder is a **teaching** tool; low-dose morphine beats weak opioids"
+    },
+    {
+      "type": "numbers",
+      "title": "Opioid maths",
+      "body": "÷2 | oral → SC morphine\n÷1.5 | morphine → oxycodone\n−25% | when **rotating** opioids\n400 mg/day | tramadol maximum"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Which opioid side effect never develops tolerance?",
+      "reveal": "**Constipation** — prescribe a laxative with every regular opioid."
+    },
+    {
+      "type": "pathophys",
+      "title": "Malignant bowel obstruction",
+      "body": "💡 A blocked **sink** with the tap running: octreotide turns the tap down, NG or venting PEG bails, stent or stoma unblocks."
+    },
+    {
+      "type": "management",
+      "title": "MBO",
+      "body": "CT: level, multilevel, carcinomatosis\nGoals-of-care talk early\nHyoscine, octreotide, dexamethasone\nStent, stoma or bypass if single level\nMultilevel → **venting** gastrostomy"
+    },
+    {
+      "type": "classification",
+      "title": "SPIKES",
+      "body": "S | Setting\nP | Perception\nI | Invitation\nK | **Knowledge**\nE | Emotions\nS | Strategy & summary"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "In S1316, did surgery for MBO give more good days than non-surgical care?",
+      "reveal": "**No** difference — patient goals and selection decide."
+    }
+  ],
+  "references": [
+    "WHO. Guidelines for the pharmacological and radiotherapeutic management of cancer pain in adults and adolescents. 2018.",
+    "Bandieri E et al. Low-dose morphine vs weak opioids in moderate cancer pain. J Clin Oncol 2016;34:436-442. PMID 26644526.",
+    "Krouse RS et al. Surgical vs non-surgical management of malignant bowel obstruction (S1316). Lancet Gastroenterol Hepatol 2023;8:908-918. PMID 37541263.",
+    "Baile WF et al. SPIKES: delivering bad news. Oncologist 2000;5:302-311. PMID 10964998.",
+    "Temel JS et al. Early palliative care in metastatic NSCLC. N Engl J Med 2010;363:733-742. PMID 20818875."
+  ]
+}

@@ -224,3 +224,90 @@ All 23 PMIDs on these reels were checked against PubMed (esummary), and all matc
 ### 101, 102
 - No errors found against the cited guidelines. Two of 102's references (ESMO 2021 and ASCO
   2024 anal cancer) are cited without PMIDs, because the doc gave none.
+
+## Batch 7 – topics 37–28
+
+### 37 – Surgical nutrition
+- **Outdated:**
+  - 7–14 days of pre-op support for severe malnutrition. ESPEN 2025 says 10–14 days.
+  - PN if enteral feeding meets under 50–60% of needs by day 7. Now add supplemental PN if
+    under 50% by day 3–4.
+  - Glutamine as a standard immunonutrient. Not recommended; REDOXS showed harm.
+  - "Stop feeding if refeeding syndrome develops." Restrict energy, then increase slowly.
+  - Weight-loss bands replaced by GLIM (>5% in 6 months, >10% beyond 6 months).
+  - Refeeding start of 10–20 kcal/kg. NICE high-risk ceiling is 10 kcal/kg (5 if extreme).
+- **Error:** adjusted body weight = IBW + 1/3 of *excess* weight, not of whole actual weight.
+
+### 36 – Geriatric surgical patient
+- **Error:** sugammadex called an anticholinesterase. It is a relaxant-binding cyclodextrin.
+- **Outdated:**
+  - MMSE. Now Mini-Cog and the 4AT.
+  - Routine stress testing before major surgery (ESC 2022 limits it).
+  - "Senile dementia" and "post-surgical psychosis".
+  - TUG >20 s as the CGA trigger. CPOC–BGS use CFS ≥5.
+
+### 35 – Pre-op hypertension & cardiorespiratory disease
+- **Outdated:**
+  - BMS 6 weeks / DES 12 months. Timing now follows the indication: elective PCI 6 months,
+    ACS 12 months (ESC 2022).
+  - Starting atenolol on the day. POISE showed more deaths and strokes.
+  - "Stop smoking 6 months before." Benefit grows from ≥4 weeks; any stopping helps.
+  - "Switch the ICD off." Magnet or reprogramming per device plan.
+
+### 34 – Pre-op diabetes
+- **Outdated:**
+  - Alberti GIK drip, target 5.6–13.9 mmol/L. Now VRIII plus substrate, target 6–10 (up to 12).
+  - Omit all oral agents and VRIII for every OHA patient. Now drug-specific; VRIII only for
+    more than one missed meal or poor control.
+  - SGLT2 inhibitors not mentioned. Now omitted day before + day of (UK) or 3–4 days (US).
+  - ADA target 4.4–10. Now 5.6–10 mmol/L.
+
+### 33 – Preoperative assessment
+- **Outdated:**
+  - 4 METs (one flight of stairs) as adequate. Subjective METs unreliable (METS study).
+  - Starting beta-blockers 30 days pre-op and titrating to HR 60–70.
+  - Bridging in AF. ACCP 2022 recommends against it.
+  - ECG for everyone over 60 having major surgery. NICE NG45 ties it to ASA and surgical grade.
+  - "Hb ≥12 with EPO." Use WHO thresholds; PREVENTT showed IV iron did not cut transfusion.
+- ⚠️ Fixed CPET anaerobic-threshold cut-offs (11, 8) are still quoted but POETTS advises
+  interpreting them in context; not used on a card.
+
+### 32 – Patient safety
+- **Outdated:**
+  - "234 million operations a year." Weiser 2016 estimates 312.9 million (2012).
+  - Missing swab: "close and X-ray later." Radiograph before closure or leaving theatre.
+- Ontario null result and AMSTAR-2 low-confidence rating added alongside Haynes 2009.
+
+### 31 – Consent
+- **Outdated:**
+  - MMC 2016 guideline. Current is Version 3/2025.
+  - "Two senior doctors / two specialists must sign" for emergencies. The FAQ asks for a
+    second registered practitioner's agreement *where practicable*.
+  - "Consent no more than 2 weeks before." Local policy only; re-consent if things change.
+  - Lord Scarman as the governing test. It was a minority view; Montgomery (UK) and
+    Foo Fio Na (Malaysia) set materiality.
+
+### 30 – Palliative care
+- **Error:** tramadol maximum 600 mg/day. It is 400 mg/day.
+- **Outdated:**
+  - A mandatory weak-opioid step. WHO 2018 makes the ladder a teaching tool.
+  - "Respiratory depression and addiction never occur in cancer pain." Uncommon, not never.
+  - No dose reduction on opioid rotation. Reduce by ~25%.
+  - Talc pleurodesis as default. BTS 2023 offers IPC or talc by patient choice.
+
+### 29 – Rehabilitation & stoma care
+- **Outdated:**
+  - ERAS 2018. Now ERAS 2025 (mobilise ≥3 h/day from day 1, not 6 h).
+  - "Defunctioning ileostomy does not prevent leaks." It reduced symptomatic leak
+    (10.3 vs 28.0%) and reoperation.
+  - EHS 2018 strong recommendation for prophylactic mesh. EHS 2023 makes it conditional.
+  - High-output stoma and dehydration missing from the complication list. Added.
+
+### 28 – Robotic-assisted surgery
+- **Outdated:**
+  - Zeus and da Vinci as the two systems. The market is now multi-vendor (NICE HTE21).
+  - <300 ms latency for telesurgery. Programmes now aim for <~100 ms.
+  - "Similar costs" for robotic colorectal surgery. RCTs show higher costs.
+  - "Robotic prostatectomy gives better sexual function." RCT showed similar function.
+  - Robotic cholecystectomy "comparable". US data show ~3× bile duct injury.
+- ⚠️ "£1 million" price and "5 µm precision" could not be sourced; left out.

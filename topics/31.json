@@ -1,0 +1,58 @@
+{
+  "id": 31,
+  "title": "Consent: minors, psychiatric, unconscious",
+  "subtitle": "MMC 2025, Foo Fio Na, MHA 2001, Child Act, emergencies",
+  "specialty": "general",
+  "source_doc": "031 – Consent – minors, psychiatric & unconscious patients",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "✍️",
+      "title": "Consent",
+      "body": "The form is evidence of consent, not consent itself. Consent is a documented **process**."
+    },
+    {
+      "type": "classification",
+      "title": "Valid consent (MMC 2025)",
+      "body": "Capacity | Understand, retain, weigh, communicate\nInformation | Material risks, **alternatives**\nVoluntary | No coercion; can withdraw"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Bolam governs risk disclosure in Malaysia?”\n✗ Bolam for advice\n✓ Rogers via **Foo** Fio Na (2007); Bolam/Bolitho for diagnosis and treatment"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Detained psychiatric patient lacks capacity, needs laparotomy, no relative traceable. Who consents?",
+      "reveal": "**Two** psychiatrists, one the attending (MHA 2001)."
+    },
+    {
+      "type": "management",
+      "title": "Unconscious emergency",
+      "body": "Treat the immediate **necessity** only\nRespect valid written advance refusal\nSecond doctor's agreement if practicable\nDocument contact attempts\nPenal Code s 92 protects good faith"
+    },
+    {
+      "type": "numbers",
+      "title": "Minors",
+      "body": "18 | age of **majority** (Act 1971)\nEither parent | usually enough\nNon-parent adult | verify authority\nGillick | English law, untested here"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Adult Jehovah's Witness refuses blood — transfuse if dying?”\n✗ Transfuse anyway\n✓ Competent refusal is **binding**; maximise alternatives"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Parents refuse blood for an unstable 6-year-old with ruptured spleen. Action?",
+      "reveal": "Give life-saving treatment; use the **Child** Act 2001 or court, Penal Code s 92, and document."
+    }
+  ],
+  "references": [
+    "Malaysian Medical Council. Consent for Treatment of Patients by Registered Medical Practitioners. Guideline 3/2025.",
+    "Khan NN et al. Malaysian mental health law. BJPsych Int 2015;12:40-42.",
+    "Klein AA et al. Association of Anaesthetists: Jehovah's Witnesses and patients who refuse blood. Anaesthesia 2019;74:74-82. PMID 30270470.",
+    "Montgomery v Lanarkshire Health Board [2015] UKSC 11; Foo Fio Na v Dr Soo Fook Mun [2007] 1 MLJ 593 (FC)."
+  ]
+}

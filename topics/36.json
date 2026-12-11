@@ -1,0 +1,58 @@
+{
+  "id": 36,
+  "title": "The geriatric surgical patient",
+  "subtitle": "Frailty, CGA, delirium, NELA, shared decisions",
+  "specialty": "general",
+  "source_doc": "036 – Preoperative issues – the geriatric patient",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "👴",
+      "title": "Older patients",
+      "body": "**Frailty**, not age, drives surgical risk. Score it in everyone over 65."
+    },
+    {
+      "type": "pathophys",
+      "title": "Reserve",
+      "body": "Ageing removes reserve, not resting function.\n💡 A **bank** balance: a fit 80-year-old has savings; a frail 70-year-old lives month to month — one operation means overdraft."
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "≥5 | Clinical Frailty Scale = frail\n≥5% | NELA predicted mortality → consultants present\n80+, or 65+ frail | **geriatrician** input\n4AT | daily delirium screen"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Needs help with finances, transport and heavy housework; independent in personal care. CFS?",
+      "reveal": "**5** — mild frailty (help with higher-order IADLs)."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Sugammadex is an anticholinesterase?”\n✗ Like neostigmine\n✓ A cyclodextrin that **encapsulates** rocuronium"
+    },
+    {
+      "type": "management",
+      "title": "Delirium prevention",
+      "body": "Glasses, hearing aids, orientation\nSleep, hydration, nutrition\nEarly **mobilisation**; remove catheters\nOpioid-sparing analgesia\nAvoid benzodiazepines, anticholinergics"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Drowsy, inattentive, fluctuating on day 2 after hemicolectomy. First step?",
+      "reveal": "**Search** for causes — leak, hypoxia, retention, drugs, electrolytes — before any sedative."
+    },
+    {
+      "type": "classification",
+      "title": "Shared decision (BRAN)",
+      "body": "Benefits\nRisks\n**Alternatives**\nNothing — what if we don't operate?"
+    }
+  ],
+  "references": [
+    "Centre for Perioperative Care & British Geriatrics Society. Perioperative care for people living with frailty. 2021.",
+    "Parmar KL et al. Frailty in older patients undergoing emergency laparotomy (ELF). Ann Surg 2021;273:709-718. PMID 31188201.",
+    "Aldecoa C et al. ESAIC guideline update on postoperative delirium. Eur J Anaesthesiol 2024;41:81-108. PMID 37599617.",
+    "Molenaar CJL et al. Multimodal prehabilitation before colorectal cancer surgery (PREHAB). JAMA Surg 2023;158:572-581. PMID 36988937."
+  ]
+}

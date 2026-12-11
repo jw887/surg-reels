@@ -1,0 +1,60 @@
+{
+  "id": 29,
+  "title": "Rehabilitation & stoma care",
+  "subtitle": "Prehab, ERAS 2025, siting, high output, parastomal hernia",
+  "specialty": "colorectal",
+  "source_doc": "029 – Rehabilitation & stoma care",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🩹",
+      "title": "Stomas",
+      "body": "Dehydration is the commonest reason for **readmission** after a diverting ileostomy."
+    },
+    {
+      "type": "classification",
+      "title": "Ileostomy vs colostomy",
+      "body": "Ileostomy | RIF, spouted 2–3 cm, liquid\nColostomy | LIF, flush ~1 cm, formed\nUrostomy | RIF, **urine** + mucus"
+    },
+    {
+      "type": "management",
+      "title": "Siting",
+      "body": "Marked pre-op by stoma nurse\nThrough **rectus**\nFlat 5 cm skin platform\nVisible to patient (higher if obese)\nCheck lying, sitting, standing"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Which stoma has the highest parastomal hernia risk?",
+      "reveal": "End **colostomy** — loop transverse colostomy is the classic for prolapse."
+    },
+    {
+      "type": "pathophys",
+      "title": "High-output stoma",
+      "body": "💡 Jejunum is a leaky **sieve**: plain water washes sodium out. Glucose–salt solution lets the sodium pump work."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“High output — tell them to drink more water?”\n✗ More water\n✓ **Restrict** hypotonic fluid, sip glucose–saline, loperamide before meals"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": ">1.5–2 L/day | high output\n10.3 vs 28% | symptomatic leak with **stoma** (Matthiessen)\n≥3 h/day | mobilise from day 1 (ERAS 2025)\n8–13 days | safe early closure (EASY)"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "EHS 2023: prophylactic mesh at end colostomy?",
+      "reveal": "**Conditional** recommendation; strong only in high-risk patients after neutral RCTs."
+    }
+  ],
+  "references": [
+    "Gustafsson UO et al. ERAS Society colorectal recommendations 2025. Surgery 2025;184:109397. PMID 40783294.",
+    "Matthiessen P et al. Defunctioning stoma reduces symptomatic leakage after LAR. Ann Surg 2007;246:207-214. PMID 17667498.",
+    "Messaris E et al. Dehydration is the most common indication for readmission after diverting ileostomy. Dis Colon Rectum 2012;55:175-180. PMID 22228161.",
+    "Danielsen AK et al. Early closure of a temporary ileostomy (EASY). Ann Surg 2017;265:284-290. PMID 27322187.",
+    "Stabilini C et al. EHS rapid guideline: parastomal hernia prevention. J Abdom Wall Surg 2023;2:11549.",
+    "Nightingale JMD. How to manage a high-output stoma. Frontline Gastroenterol 2022;13:140-151. PMID 35300464."
+  ]
+}

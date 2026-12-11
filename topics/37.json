@@ -1,0 +1,57 @@
+{
+  "id": 37,
+  "title": "Surgical nutrition",
+  "subtitle": "MUST, GLIM, immunonutrition, PN timing, refeeding",
+  "specialty": "general",
+  "source_doc": "037 – Surgical nutrition",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍽️",
+      "title": "Surgical nutrition",
+      "body": "Screen everyone, then **diagnose** — and feed through the gut whenever it works."
+    },
+    {
+      "type": "classification",
+      "title": "Screen → diagnose",
+      "body": "Screen | MUST or NRS-2002\nDiagnose | **GLIM**: 1 phenotypic + 1 aetiologic\nAsian BMI | <18.5 (<70 yr), <20 (≥70 yr)"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "10–14 d | pre-op feeding if high risk\n<50% by day 3–4 | add **supplemental** PN\n≤10 kcal/kg/day | start if refeeding risk\n2 h / 6 h | clear fluids / solids"
+    },
+    {
+      "type": "pathophys",
+      "title": "Refeeding",
+      "body": "💡 Cupboards (intracellular PO₄, K, Mg) are bare but the shop **window** (serum) looks stocked. Insulin restocks the cupboards and empties the window."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Hallmark electrolyte of refeeding syndrome?",
+      "reveal": "**Hypophosphataemia** — give thiamine before feeding."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Glutamine as standard immunonutrition?”\n✗ Glutamine\n✓ **Arginine**, omega-3, nucleotides for tumour surgery; no IV glutamine in organ failure"
+    },
+    {
+      "type": "management",
+      "title": "Gut-first ladder",
+      "body": "Oral diet\nOral nutritional supplements\nTube: NG, NJ, feeding jejunostomy\nParenteral — only if gut **unusable** or inadequate\nRefeeding precautions throughout"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Refeeding syndrome develops — stop the feed?”\n✗ Stop feeding\n✓ **Slow** it (restrict 48 h), replace PO₄/K/Mg, then build up"
+    }
+  ],
+  "references": [
+    "Weimann A et al. ESPEN guideline on clinical nutrition in surgery – Update 2025. Clin Nutr 2025;53:222-261. PMID 40957230.",
+    "Cederholm T et al. GLIM criteria for the diagnosis of malnutrition. Clin Nutr 2019;38:1-9. PMID 30181091.",
+    "Heyland D et al. Glutamine and antioxidants in critically ill patients (REDOXS). N Engl J Med 2013;368:1489-1497. PMID 23594003.",
+    "NICE. Nutrition support for adults (CG32). 2006."
+  ]
+}

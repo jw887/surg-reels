@@ -1,0 +1,59 @@
+{
+  "id": 33,
+  "title": "Preoperative assessment",
+  "subtitle": "ASA, RCRI, DASI, CPET, NICE tests, fasting",
+  "specialty": "general",
+  "source_doc": "033 – Preoperative assessment",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "📋",
+      "title": "Pre-op assessment",
+      "body": "Risk = patient + operation + **urgency**. No single score captures all three."
+    },
+    {
+      "type": "classification",
+      "title": "ASA (2020)",
+      "body": "II | Smoker, BMI 30–40, controlled DM/HT\nIII | Poorly controlled disease, BMI 40+, dialysis\nIV | MI or stent <3 months, sepsis\n**E** | Emergency suffix"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Is age one of the six RCRI factors?",
+      "reveal": "**No** — high-risk surgery, IHD, heart failure, cerebrovascular disease, insulin, creatinine >177."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Can you climb a flight of stairs? Then 4 METs — fine.”\n✗ Subjective METs\n✓ METS study: unreliable — use **DASI** or two flights"
+    },
+    {
+      "type": "pathophys",
+      "title": "Anaerobic threshold",
+      "body": "💡 Towing a **trailer** uphill for days: CPET finds where the engine redlines on the flat."
+    },
+    {
+      "type": "numbers",
+      "title": "Fasting",
+      "body": "2 h | clear fluids (carb drink ok)\n4 h | breast milk\n6 h | light meal, formula\n8 h | **fatty** food"
+    },
+    {
+      "type": "management",
+      "title": "Targeted tests (NICE NG45)",
+      "body": "FBC for all major surgery\nECG by ASA grade and surgery grade\nNo routine **chest** X-ray\nNo routine clotting or dipstick\nEcho only if murmur + symptoms"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "In PREVENTT, did IV iron before major abdominal surgery reduce transfusion?",
+      "reveal": "**No** — still treat anaemia early, but don't promise fewer transfusions."
+    }
+  ],
+  "references": [
+    "Wijeysundera DN et al. Assessment of functional capacity before major non-cardiac surgery (METS). Lancet 2018;391:2631-2640. PMID 30070222.",
+    "Lee TH et al. Revised Cardiac Risk Index. Circulation 1999;100:1043-1049. PMID 10477528.",
+    "NICE. Routine preoperative tests for elective surgery (NG45). 2016.",
+    "Richards T et al. Preoperative IV iron before major abdominal surgery (PREVENTT). Lancet 2020;396:1353-1361. PMID 32896294.",
+    "Joshi GP et al. 2023 ASA practice guidelines for preoperative fasting. Anesthesiology 2023;138:132-151. PMID 36629465."
+  ]
+}

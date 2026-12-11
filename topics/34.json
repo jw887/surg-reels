@@ -1,0 +1,58 @@
+{
+  "id": 34,
+  "title": "Pre-op diabetes",
+  "subtitle": "HbA1c, drug plan, VRIII, SGLT2 and euglycaemic DKA",
+  "specialty": "general",
+  "source_doc": "034 – Preoperative issues – diabetes mellitus",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🩸",
+      "title": "Diabetes & surgery",
+      "body": "On an SGLT2 inhibitor, DKA can arrive with a **normal** glucose — check ketones, not just sugar."
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": ">69 mmol/mol | HbA1c (8.5%) → optimise (CPOC)\n6–10 mmol/L | target (up to 12 ok)\n<4 mmol/L | **hypoglycaemia**\n~80% | usual basal insulin dose"
+    },
+    {
+      "type": "classification",
+      "title": "Day-of-surgery drugs",
+      "body": "Metformin, DPP-4, pioglitazone | Usually continue\nSulfonylurea | **Omit** on the day\nSGLT2 inhibitor | Omit day before + day of (UK)\nBasal insulin | Never stop in type 1"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "When is a VRIII needed?",
+      "reveal": "On insulin and missing **more** than one meal, poor control, emergency, or type 1 without basal insulin."
+    },
+    {
+      "type": "pathophys",
+      "title": "VRIII",
+      "body": "💡 Insulin is the accelerator, glucose substrate the **road**, basal insulin the handbrake that stops rebound ketosis."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Aim for tight normoglycaemia 4.5–6 mmol/L?”\n✗ Tight control\n✓ NICE-SUGAR: **higher** mortality — target 6–10"
+    },
+    {
+      "type": "management",
+      "title": "Euglycaemic DKA",
+      "body": "Unwell on SGLT2i, glucose <11\nCheck ketones and blood gas\nStop SGLT2 inhibitor\nIV insulin **with** dextrose, fluids, K\nHDU, find the trigger"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Nil by mouth, CBG 3.2 on VRIII. Immediate step?",
+      "reveal": "150–200 mL **10%** glucose IV over 15 min (or glucagon IM); keep basal insulin."
+    }
+  ],
+  "references": [
+    "Centre for Perioperative Care. Perioperative care for people with diabetes undergoing surgery. 2021, republished 2023.",
+    "El-Boghdadly K et al. Peri-operative GLP-1 RA, GIP agonists and SGLT2 inhibitors: consensus. Anaesthesia 2025;80:412-424. PMID 39781571.",
+    "NICE-SUGAR Investigators. Intensive vs conventional glucose control in critically ill patients. N Engl J Med 2009;360:1283-1297. PMID 19318384.",
+    "ADA. Diabetes care in the hospital: Standards of Care 2026. Diabetes Care 2026;49(Suppl 1):S339-S355. PMID 41358892."
+  ]
+}

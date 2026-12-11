@@ -1,0 +1,60 @@
+{
+  "id": 35,
+  "title": "Pre-op hypertension & cardiorespiratory disease",
+  "subtitle": "BP thresholds, RCRI, stents, POISE, MINS, OSA",
+  "specialty": "general",
+  "source_doc": "035 – Preoperative issues – hypertension & cardiorespiratory disease",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "❤️",
+      "title": "Heart & lungs before surgery",
+      "body": "Most myocardial injury after surgery is **silent** — over 90% had no symptoms in VISION."
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "<160/100 | primary-care BP → proceed\n≥180/110 | clinic BP → defer elective\n4 METs | **functional** capacity threshold\n≥5 | STOP-Bang high OSA risk"
+    },
+    {
+      "type": "classification",
+      "title": "Stent timing",
+      "body": "Elective PCI | Defer **6** months; time-sensitive ≥1 month\nACS | Defer 12 months; time-sensitive ≥3 months\nAny stent <30 days | Never stop DAPT"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "What did POISE show with metoprolol started 2–4 h before surgery?",
+      "reveal": "Fewer MIs but more **deaths** and strokes — never start a beta-blocker on the day."
+    },
+    {
+      "type": "pathophys",
+      "title": "Severe aortic stenosis",
+      "body": "💡 A fixed narrow **doorway**: output can't rise. Drop SVR and pressure falls, starving a thick ventricle → ischaemia. Keep SVR and sinus rhythm."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Bare-metal 6 weeks, drug-eluting 12 months?”\n✗ Time by stent type\n✓ Time by **indication** — elective PCI vs ACS"
+    },
+    {
+      "type": "management",
+      "title": "Drugs on the day",
+      "body": "Continue beta-blockers, statins, aspirin\nACEi/ARB: continue or hold 24 h\nOmit diuretic that morning\nHold **SGLT2** inhibitors 3–4 days\nStop P2Y12 per drug"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Symptomatic severe AS, elective hemicolectomy planned. First?",
+      "reveal": "**Valve** intervention (SAVR or TAVI) before elective surgery."
+    }
+  ],
+  "references": [
+    "Halvorsen S et al. 2022 ESC Guidelines on non-cardiac surgery. Eur Heart J 2022;43:3826-3924. PMID 36017553.",
+    "Thompson A et al. 2024 AHA/ACC perioperative cardiovascular guideline. Circulation 2024;150:e351-e442. PMID 39316661.",
+    "Hartle A et al. BP measurement and hypertension before elective surgery (AAGBI/BHS). Anaesthesia 2016;71:326-337. PMID 26776052.",
+    "POISE Study Group. Extended-release metoprolol in non-cardiac surgery (POISE). Lancet 2008;371:1839-1847. PMID 18479744.",
+    "Legrand M et al. Continuation vs discontinuation of RAS inhibitors (Stop-or-Not). JAMA 2024;332:970-978. PMID 39212270.",
+    "VISION Writing Committee. Postoperative hs-troponin and 30-day mortality. JAMA 2017;317:1642-1651. PMID 28444280."
+  ]
+}

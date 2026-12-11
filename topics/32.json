@@ -1,0 +1,60 @@
+{
+  "id": 32,
+  "title": "Patient safety & the WHO checklist",
+  "subtitle": "Error types, Swiss cheese, Time Out, handover, RCA",
+  "specialty": "general",
+  "source_doc": "032 – Patient safety – error types & safety systems",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🛡️",
+      "title": "Patient safety",
+      "body": "Most harm is a **system** failure. Ask why the defences failed, not who erred."
+    },
+    {
+      "type": "pathophys",
+      "title": "Swiss cheese",
+      "body": "Each defence is a slice with moving holes.\n💡 Harm gets through only when the holes **line** up — plug holes or add slices."
+    },
+    {
+      "type": "classification",
+      "title": "Error types",
+      "body": "Slip | Right plan, wrong action (attention)\nLapse | Step forgotten (memory)\nMistake | **Wrong** plan\nViolation | Deliberate deviation"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Distracted by a call, surgeon marks the left knee though the plan says right. Error type?",
+      "reveal": "**Slip** — correct plan, failed execution."
+    },
+    {
+      "type": "numbers",
+      "title": "Haynes 2009",
+      "body": "1.5% → 0.8% | deaths\n11% → 7% | **complications**\n19 | checklist items\n3 | phases: Sign In, Time Out, Sign Out"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Swab missing at closure — close and X-ray later?”\n✗ Close first\n✓ Stop, recount, search, **radiograph** before leaving theatre"
+    },
+    {
+      "type": "management",
+      "title": "After harm (MOH)",
+      "body": "Make the patient safe\nInform HOD; report within 48 h\nOpen **disclosure** and apology\ne-IR; RCA if severe or death\nSystem fixes; support staff"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Why did mandated roll-out in Ontario show no benefit?",
+      "reveal": "Implementation **quality** — the checklist works when it changes team behaviour, not as a form."
+    }
+  ],
+  "references": [
+    "Reason J. Human error: models and management. BMJ 2000;320:768-770. PMID 10720363.",
+    "Haynes AB et al. A surgical safety checklist to reduce morbidity and mortality. N Engl J Med 2009;360:491-499. PMID 19144931.",
+    "Urbach DR et al. Surgical safety checklists in Ontario. N Engl J Med 2014;370:1029-1038. PMID 24620866.",
+    "Haugen AS et al. WHO checklist: stepped wedge cluster RCT. Ann Surg 2015;261:821-828. PMID 24824415.",
+    "Starmer AJ et al. Medical errors after a handoff program (I-PASS). N Engl J Med 2014;371:1803-1812. PMID 25372088.",
+    "Ministry of Health Malaysia. Guidelines on MOH Safe Surgery Saves Lives Programme, 2nd ed. 2018."
+  ]
+}

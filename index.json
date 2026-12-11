@@ -325,6 +325,56 @@
       "id": 38,
       "title": "Antibiotic prophylaxis",
       "specialty": "general"
+    },
+    {
+      "id": 37,
+      "title": "Surgical nutrition",
+      "specialty": "general"
+    },
+    {
+      "id": 36,
+      "title": "The geriatric surgical patient",
+      "specialty": "general"
+    },
+    {
+      "id": 35,
+      "title": "Pre-op hypertension & cardiorespiratory disease",
+      "specialty": "general"
+    },
+    {
+      "id": 34,
+      "title": "Pre-op diabetes",
+      "specialty": "general"
+    },
+    {
+      "id": 33,
+      "title": "Preoperative assessment",
+      "specialty": "general"
+    },
+    {
+      "id": 32,
+      "title": "Patient safety & the WHO checklist",
+      "specialty": "general"
+    },
+    {
+      "id": 31,
+      "title": "Consent: minors, psychiatric, unconscious",
+      "specialty": "general"
+    },
+    {
+      "id": 30,
+      "title": "Palliative care",
+      "specialty": "general"
+    },
+    {
+      "id": 29,
+      "title": "Rehabilitation & stoma care",
+      "specialty": "colorectal"
+    },
+    {
+      "id": 28,
+      "title": "Robotic-assisted surgery",
+      "specialty": "general"
     }
   ]
 }

@@ -1,0 +1,60 @@
+{
+  "id": 28,
+  "title": "Robotic-assisted surgery",
+  "subtitle": "Components, ROLARR vs REAL, hernia RCTs, safety, credentialing",
+  "specialty": "general",
+  "source_doc": "028 – Robotic-assisted surgery",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🤖",
+      "title": "Robotic surgery",
+      "body": "A surgical robot has no **autonomy** — it is a master–slave telemanipulator. Benefit is procedure-specific."
+    },
+    {
+      "type": "classification",
+      "title": "What it adds",
+      "body": "Wristed tips | Extra degrees of freedom\nSoftware | Tremor filter, motion **scaling**\nCamera | Stable surgeon-driven 3D\nCost | Money, docking, limited haptics"
+    },
+    {
+      "type": "numbers",
+      "title": "Rectal cancer trials",
+      "body": "ROLARR 2017 | conversion 8.1 vs 12.2%, NS\nREAL 2025 | 3-yr local recurrence 1.6 vs 4.0%\nREAL | better **DFS**, no OS difference\nTME curve | ~32–75 cases"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Robotic vs laparoscopic inguinal hernia (RIVAL)?",
+      "reveal": "No patient benefit — longer and **costlier** operations."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Robotic cholecystectomy is just as safe?”\n✗ Equivalent\n✓ US Medicare: bile duct injury 0.7 vs 0.2% — **laparoscopy** stays standard"
+    },
+    {
+      "type": "pathophys",
+      "title": "CUSUM learning curve",
+      "body": "💡 A running bank **balance**: good cases add a little, failures take a lot. The turning point marks competence."
+    },
+    {
+      "type": "management",
+      "title": "Robot fails, patient bleeds",
+      "body": "Tamponade with instrument\nTell anaesthetist, call help\nPractised emergency **undocking**\nConvert; haemorrhage protocol\nKeep instrument, report"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "4 h in lithotomy and steep Trendelenburg; day 1 severe calf pain, raised CK. Diagnosis?",
+      "reveal": "Lower-limb **compartment** syndrome — urgent fasciotomy."
+    }
+  ],
+  "references": [
+    "Jayne D et al. Robotic vs laparoscopic rectal cancer resection (ROLARR). JAMA 2017;318:1569-1580. PMID 29067426.",
+    "Feng Q et al. Robotic vs laparoscopic surgery for middle and low rectal cancer (REAL). JAMA 2025;334:136-148. PMID 40455621.",
+    "Prabhu AS et al. Robotic vs laparoscopic inguinal hernia repair (RIVAL). JAMA Surg 2020;155:380-387. PMID 32186683.",
+    "Kalata S et al. Comparative safety of robotic vs laparoscopic cholecystectomy. JAMA Surg 2023;158:1303-1310. PMID 37728932.",
+    "Ramirez PT et al. Minimally invasive vs abdominal radical hysterectomy (LACC). N Engl J Med 2018;379:1895-1904. PMID 30380365.",
+    "Stefanidis D et al. Expert consensus recommendations for robotic surgery credentialing. Ann Surg 2022;276:88-93. PMID 33214434."
+  ]
+}
