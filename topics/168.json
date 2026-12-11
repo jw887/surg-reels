@@ -1,0 +1,58 @@
+{
+  "id": 168,
+  "title": "Wilms tumour & neuroblastoma",
+  "subtitle": "The child with an abdominal mass",
+  "specialty": "paeds",
+  "source_doc": "168 – Paediatric solid tumours – Wilms & neuroblastoma",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧸",
+      "title": "Wilms & neuroblastoma",
+      "body": "A well toddler with a smooth flank mass is **Wilms**; an unwell infant with a craggy mass crossing the midline is neuroblastoma."
+    },
+    {
+      "type": "classification",
+      "title": "Wilms vs neuroblastoma",
+      "body": "Age | 3–4 y vs <2 y\nChild | Well vs unwell\nImaging | **Claw** sign vs outside kidney\nCalcification | Rare vs ~85–90%\nVessels | IVC thrombus vs encasement"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "~90% | Wilms overall survival\n5–7% | bilateral Wilms\n<18 mo | age limit for stage MS\n~90% | neuroblastomas with raised **VMA**/HVA"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Toddler with abdominal mass and periorbital bruising. Diagnosis?",
+      "reveal": "Metastatic **neuroblastoma** (orbital metastases, 'raccoon eyes'). Always consider safeguarding too."
+    },
+    {
+      "type": "pathophys",
+      "title": "Neuroblastoma biology",
+      "body": "**MYCN** amplification means high risk at any stage. Infant stage MS can regress on its own.\n💡 In infants it may move out by itself; with MYCN it's an aggressive squatter."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Biopsy every renal mass before treatment?”\n✗ Routine biopsy\n✓ SIOP treats typical Wilms without biopsy; in COG a biopsy **upstages** to III."
+    },
+    {
+      "type": "management",
+      "title": "Wilms",
+      "body": "US (IVC, other kidney), CT/MRI, CT chest\nSIOP: vincristine + actinomycin D 4 weeks\nRadical nephrectomy, no **spill**, node sampling\nAdjuvant therapy by stage and histology\nBilateral → nephron-sparing surgery"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Wilms tumour ruptured during nephrectomy. Consequence?",
+      "reveal": "Upstaged to **stage III** — more chemotherapy and abdominal radiotherapy."
+    }
+  ],
+  "references": [
+    "Pater L et al. Wilms tumor. Pediatr Blood Cancer 2021;68 Suppl 2:e28257. PMID 32893998.",
+    "Vujanić GM et al. The UMBRELLA SIOP-RTSG 2016 Wilms tumour pathology and molecular biology protocol. Nat Rev Urol 2018;15:693-701. PMID 30310143.",
+    "Cohn SL et al. The INRG classification system. J Clin Oncol 2009;27:289-297. PMID 19047291.",
+    "Monclair T et al. The INRG staging system. J Clin Oncol 2009;27:298-303. PMID 19047290."
+  ]
+}

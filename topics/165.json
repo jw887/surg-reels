@@ -1,0 +1,62 @@
+{
+  "id": 165,
+  "title": "Pneumothorax, empyema & mediastinal masses",
+  "subtitle": "BTS 2023, MIST2, the 4 Ts",
+  "specialty": "thoracic",
+  "source_doc": "165 – Pneumothorax, empyema & mediastinal masses",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🫁",
+      "title": "Pleura & mediastinum",
+      "body": "**Tension** pneumothorax is a clinical diagnosis: decompress first, image later."
+    },
+    {
+      "type": "classification",
+      "title": "Empyema stages",
+      "body": "Exudative | Days 1–5, free-flowing — antibiotics\nFibrinopurulent | Loculated, low pH — **drain** ± lytics\nOrganising | Peel traps lung — decortication"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "<7.2 | pleural pH → chest drain\n3–5 d | persistent air leak → **VATS**\n5th ICS | safe triangle base (nipple line)\n1–1.5 L | max to drain at once"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "22-year-old, large primary spontaneous pneumothorax, minimally symptomatic. Must he have a drain?",
+      "reveal": "**No** — BTS 2023 allows conservative management regardless of size (Brown 2020 RCT), with follow-up."
+    },
+    {
+      "type": "mnemonic",
+      "title": "Anterior mediastinal mass",
+      "body": "**4 Ts**\nThymoma · Teratoma (germ cell) · Terrible lymphoma · Thyroid"
+    },
+    {
+      "type": "pathophys",
+      "title": "Why tPA + DNase together",
+      "body": "tPA breaks the fibrin web; DNase thins **sticky** DNA from dead neutrophils.\n💡 A spilled drink turning to jelly: dissolve the jelly before it dries to a rubber sheet."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“GA for biopsy of a large anterior mediastinal mass?”\n✓ Risk of **airway** collapse on induction — biopsy under LA, keep spontaneous ventilation, ECMO standby."
+    },
+    {
+      "type": "management",
+      "title": "Pleural infection",
+      "body": "Ultrasound-guided small-bore drain\nAntibiotics with anaerobic cover, weeks\nPoor drainage → **tPA + DNase** (MIST2)\nFailing → VATS decortication\nSend AFB, GeneXpert, ADA (TB)"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Anterior mediastinal mass in a 25-year-old man. Which blood tests?",
+      "reveal": "**AFP**, β-hCG and LDH (germ cell tumour) — plus testicular examination."
+    }
+  ],
+  "references": [
+    "Roberts ME et al. British Thoracic Society guideline for pleural disease. Thorax 2023;78 Suppl 3:s1-s42. PMID 37433578.",
+    "Rahman NM et al. Intrapleural tPA and DNase in pleural infection (MIST2). N Engl J Med 2011;365:518-526. PMID 21830966.",
+    "Brown SGA et al. Conservative versus interventional treatment for spontaneous pneumothorax. N Engl J Med 2020;382:405-415. PMID 31995686."
+  ]
+}

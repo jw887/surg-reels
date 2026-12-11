@@ -1,0 +1,58 @@
+{
+  "id": 169,
+  "title": "Sepsis & source control",
+  "subtitle": "Sepsis-3, hour-1 bundle, STOP-IT",
+  "specialty": "general",
+  "source_doc": "169 – Sepsis, septic shock & source control",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🔥",
+      "title": "Sepsis & source control",
+      "body": "Antibiotics can't sterilise pus. The surgeon's unique job is **source** control."
+    },
+    {
+      "type": "classification",
+      "title": "Sepsis-3 (2016)",
+      "body": "Sepsis | Infection + SOFA rise ≥2\nSeptic shock | Vasopressors for MAP ≥65 **and** lactate >2 despite fluids\nSevere sepsis | Term dropped"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "1 h | antibiotics in shock or probable sepsis\n30 mL/kg | crystalloid for hypotension\n65 | MAP target (mmHg)\n~4 d | antibiotics after source control (**STOP-IT**)"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "First-line vasopressor, and what do you add second?",
+      "reveal": "**Noradrenaline**, then vasopressin when noradrenaline reaches 0.25–0.5 µg/kg/min."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why organs fail",
+      "body": "Cytokines wreck the **endothelium**: leak, vasodilatation, microthrombi.\n💡 A kitchen fire with sprinklers on in every room: control the source, ICU dries the rest."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Screen for sepsis with qSOFA?”\n✗ qSOFA alone\n✓ SSC 2021 recommends **against** qSOFA alone for screening; use NEWS2 or SOFA."
+    },
+    {
+      "type": "management",
+      "title": "Source control",
+      "body": "**Drain**: percutaneous abscess, nephrostomy, ERCP\nDebride: necrotising fasciitis\nRemove device: line, mesh, graft\nResect: perforated or dead bowel\nUnstable → damage control laparotomy"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Secondary peritonitis after source control: planned or on-demand relaparotomy?",
+      "reveal": "**On-demand** — fewer laparotomies, same mortality."
+    }
+  ],
+  "references": [
+    "Singer M et al. The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3). JAMA 2016;315:801-10. PMID 26903338.",
+    "Evans L et al. Surviving Sepsis Campaign: international guidelines 2021. Crit Care Med 2021;49:e1063-e1143. PMID 34605781.",
+    "Sartelli M et al. Management of intra-abdominal infections: 2017 WSES guidelines. World J Emerg Surg 2017;12:29. PMID 28702076.",
+    "Sawyer RG et al. Trial of short-course antimicrobial therapy for intraabdominal infection (STOP-IT). N Engl J Med 2015;372:1996-2005. PMID 25992746."
+  ]
+}

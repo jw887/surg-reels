@@ -1,0 +1,57 @@
+{
+  "id": 170,
+  "title": "ERAS",
+  "subtitle": "Enhanced recovery after surgery",
+  "specialty": "general",
+  "source_doc": "170 – Enhanced recovery after surgery (ERAS)",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🏃",
+      "title": "Enhanced recovery after surgery",
+      "body": "ERAS shrinks the stress response so organs recover sooner. The stock essay: structure it by **phase**."
+    },
+    {
+      "type": "classification",
+      "title": "Traditional vs ERAS",
+      "body": "Fasting | NBM midnight → clear fluids to **2 h**\nBowel prep | MBP alone → oral antibiotics + MBP\nDrains / NG | Routine → none\nFeeding | After flatus → day 0–1"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "30–50% | fewer complications\n2–3 d | shorter stay\n>70% | **compliance** needed for benefit\n28 d | VTE prophylaxis after major cancer surgery"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Rationale for the pre-op carbohydrate drink?",
+      "reveal": "Reduces post-op **insulin resistance** — the central target of ERAS — plus thirst and anxiety."
+    },
+    {
+      "type": "pathophys",
+      "title": "The stress response",
+      "body": "Cortisol, catecholamines and **insulin** resistance drive catabolism and fluid retention.\n💡 Surgery triggers a wartime economy; ERAS convinces the body it's a skirmish."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Zero fluids is best in ERAS?”\n✗ Very restrictive fluids\n✓ **RELIEF** trial: restrictive regimen increased AKI. Aim for zero balance."
+    },
+    {
+      "type": "management",
+      "title": "Elements by phase",
+      "body": "Pre-admission: prehab, IV iron, nutrition\nPre-op: carb load, no long sedatives\nIntra-op: laparoscopy, normothermia, spinal/TAP block\nPost-op: eat and mobilise day 0–1\n**Audit** compliance"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Day 3 after colectomy, patient isn't meeting ERAS milestones. What do you assume?",
+      "reveal": "A **complication** — usually a leak — until proven otherwise. Investigate (CT), don't just slow the pathway."
+    }
+  ],
+  "references": [
+    "Ljungqvist O, Scott M, Fearon KC. Enhanced Recovery After Surgery: a review. JAMA Surg 2017;152:292-298. PMID 28097305.",
+    "Gustafsson UO et al. ERAS Society recommendations for elective colorectal surgery: 2018. World J Surg 2019;43:659-695. PMID 30426190.",
+    "Myles PS et al. Restrictive versus liberal fluid therapy for major abdominal surgery (RELIEF). N Engl J Med 2018;378:2263-2274. PMID 29742967."
+  ]
+}

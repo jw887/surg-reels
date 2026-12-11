@@ -1,0 +1,58 @@
+{
+  "id": 164,
+  "title": "Lung cancer & solitary pulmonary nodule",
+  "subtitle": "Staging, fitness, segmentectomy, Fleischner",
+  "specialty": "thoracic",
+  "source_doc": "164 – Lung cancer & solitary pulmonary nodule",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🎯",
+      "title": "Lung cancer & the coin lesion",
+      "body": "In Asia many lung cancers are in never-smokers with **EGFR**-mutant adenocarcinoma — test before you treat."
+    },
+    {
+      "type": "classification",
+      "title": "Histology clues",
+      "body": "Adenocarcinoma | Peripheral, never-smokers\nSquamous | Central, **hypercalcaemia**\nSmall cell | SIADH, ACTH, Lambert–Eaton\nCarcinoid | Young, endobronchial"
+    },
+    {
+      "type": "numbers",
+      "title": "Fitness for resection",
+      "body": ">60% | ppoFEV1 and ppoDLCO → proceed\n<30% | either → high risk\n30–60% | → **exercise** testing\n<10 | VO₂max mL/kg/min → high risk"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Best test for mediastinal nodal staging before resection?",
+      "reveal": "**EBUS-TBNA** (± EUS); mediastinoscopy if negative but suspicion high."
+    },
+    {
+      "type": "pathophys",
+      "title": "Benign nodule signs",
+      "body": "**Popcorn** calcification (hamartoma), central or laminated calcification (granuloma — TB common in Malaysia), fat, solid and stable for 2 years."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Lobectomy is mandatory for every stage IA tumour?”\n✗ Always lobectomy\n✓ Peripheral ≤2 cm: **segmentectomy** is acceptable (JCOG0802, CALGB 140503)."
+    },
+    {
+      "type": "management",
+      "title": "NSCLC by stage",
+      "body": "I–II: VATS lobectomy + **nodal** dissection\nInoperable early: SBRT\nResectable III: neoadjuvant chemo-immunotherapy → surgery\nUnresectable III: chemoradiotherapy → durvalumab\nIV: targeted therapy or immunotherapy"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "4 mm solid incidental nodule, low-risk 45-year-old (Fleischner 2017)?",
+      "reveal": "**No routine follow-up.**"
+    }
+  ],
+  "references": [
+    "Saji H et al. Segmentectomy versus lobectomy in small peripheral NSCLC (JCOG0802). Lancet 2022;399:1607-1617. PMID 35461558.",
+    "Altorki N et al. Lobar or sublobar resection for peripheral stage IA NSCLC (CALGB 140503). N Engl J Med 2023;388:489-498. PMID 36780674.",
+    "National Lung Screening Trial Research Team. Reduced lung-cancer mortality with low-dose CT screening. N Engl J Med 2011;365:395-409. PMID 21714641.",
+    "MacMahon H et al. Fleischner Society 2017 guidelines for incidental pulmonary nodules. Radiology 2017;284:228-243. PMID 28240562."
+  ]
+}

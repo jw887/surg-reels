@@ -1,0 +1,62 @@
+{
+  "id": 172,
+  "title": "Liver disease & surgical risk",
+  "subtitle": "Child-Pugh, MELD, VOCAL-Penn",
+  "specialty": "general",
+  "source_doc": "172 – Liver disease & surgical risk (Child-Pugh, MELD)",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍺",
+      "title": "Cirrhosis & surgery",
+      "body": "A cirrhotic with an umbilical hernia looks simple. The real question is whether the **liver** survives the operation."
+    },
+    {
+      "type": "classification",
+      "title": "Child-Pugh (abdominal surgery mortality)",
+      "body": "A 5–6 | ~10%\nB 7–9 | ~30%\nC 10–15 | ~75–80% — **avoid** elective surgery"
+    },
+    {
+      "type": "mnemonic",
+      "title": "Child-Pugh components",
+      "body": "**ABCDE**\nAlbumin · Bilirubin · Clotting (INR) · Distension (ascites) · Encephalopathy"
+    },
+    {
+      "type": "numbers",
+      "title": "MELD for surgery",
+      "body": "<10 | elective surgery acceptable\n10–15 | caution\n>15 | avoid **elective** surgery\n8 g | albumin per litre drained (>5 L)"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "MELD was first developed to predict what?",
+      "reveal": "Survival after **TIPS** (Malinchoc 2000) — later used for transplant allocation and surgical risk."
+    },
+    {
+      "type": "pathophys",
+      "title": "Rebalanced haemostasis",
+      "body": "Pro- **and** anticoagulants both fall; INR only measures one side.\n💡 A seesaw with both ends lightened: balanced, but easy to tip into bleeding or clot."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“INR 2.0 before surgery — give FFP?”\n✗ FFP to correct INR\n✓ INR overestimates bleeding risk; FFP adds volume and portal **pressure**. Use TEG/ROTEM."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Child C with acute cholecystitis. Operation?",
+      "reveal": "Avoid cholecystectomy — percutaneous **cholecystostomy**."
+    },
+    {
+      "type": "management",
+      "title": "Optimise before surgery",
+      "body": "Decide: transplant referral or non-operative option?\nAscites: diuretics, paracentesis, **TIPS** if refractory\nEncephalopathy: lactulose, rifaximin\nNo NSAIDs; protein 1.2–1.5 g/kg/day\nTEG-guided products"
+    }
+  ],
+  "references": [
+    "Malinchoc M et al. A model to predict poor survival in patients undergoing TIPS. Hepatology 2000;31:864-71. PMID 10733541.",
+    "Teh SH et al. Risk factors for mortality after surgery in patients with cirrhosis. Gastroenterology 2007;132:1261-9. PMID 17408652.",
+    "Northup PG et al. AGA clinical practice update: surgical risk assessment and perioperative management in cirrhosis. Clin Gastroenterol Hepatol 2022;20:e1-e12."
+  ]
+}

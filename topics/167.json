@@ -1,0 +1,57 @@
+{
+  "id": 167,
+  "title": "Abdominal wall defects & anorectal malformations",
+  "subtitle": "Gastroschisis, exomphalos, ARM",
+  "specialty": "paeds",
+  "source_doc": "167 – Abdominal wall defects & anorectal malformations",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "👶",
+      "title": "Abdominal wall defects & ARM",
+      "body": "Born in a district hospital with bowel outside or no anus: safe **first aid** and transfer earn most of the marks."
+    },
+    {
+      "type": "classification",
+      "title": "Gastroschisis vs exomphalos",
+      "body": "Site | Right of cord vs central\nSac | None vs **sac**\nBowel | Thick peel vs normal\nAnomalies | Uncommon vs ~50%+\nMother | Young vs older"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "~10% | gastroschisis with **atresia**\n>5 cm + liver | giant exomphalos\n24 h | wait for an ARM fistula to show\n1 in 5,000 | births with ARM"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Exomphalos with macroglossia. What bedside test now?",
+      "reveal": "Blood **glucose** — Beckwith–Wiedemann causes neonatal hypoglycaemia."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why gastroschisis bowel is sick",
+      "body": "Unprotected bowel soaks in **amniotic** fluid → thick, matted, slow to work.\n💡 Exomphalos: luggage in its bag. Gastroschisis: a torn suitcase, clothes in water."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Loop colostomy for a boy with ARM and rectourethral fistula?”\n✗ Loop\n✓ **Divided** colostomy — a loop lets stool into the urinary tract (UTI, acidosis)."
+    },
+    {
+      "type": "management",
+      "title": "Gastroschisis first aid",
+      "body": "Cover bowel in cling film / bowel bag\nBaby on **right** side, bowel unkinked\nNG tube, IV fluids, warmth\nAntibiotics, glucose; transfer\nSilo or primary closure; weeks of PN"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Boy with no anus but meconium on the perineum. Operation?",
+      "reveal": "Perineal fistula → **primary anoplasty**, no colostomy."
+    }
+  ],
+  "references": [
+    "Lakshminarayanan B, Lakhoo K. Abdominal wall defects. Early Hum Dev 2014;90:917-920. PMID 25448781.",
+    "Holschneider A et al. Krickenbeck standards for anorectal malformations. J Pediatr Surg 2005;40:1521-1526. PMID 16226976.",
+    "Peña A, Devries PA. Posterior sagittal anorectoplasty. J Pediatr Surg 1982;17:796-811. PMID 6761417."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": 171,
+  "title": "Local anaesthetics & LAST",
+  "subtitle": "Doses, toxicity, lipid rescue",
+  "specialty": "general",
+  "source_doc": "171 – Local anaesthetics & local anaesthetic systemic toxicity",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "💉",
+      "title": "Local anaesthetic toxicity",
+      "body": "Every surgeon injects LA. Calculate the **dose** out loud before every lump — LAST is preventable."
+    },
+    {
+      "type": "numbers",
+      "title": "Maximum doses",
+      "body": "3 mg/kg | lidocaine plain\n7 mg/kg | lidocaine + adrenaline\n2 mg/kg | **bupivacaine**\n1% | = 10 mg/mL"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "70 kg patient, 1% lidocaine with adrenaline. Maximum volume?",
+      "reveal": "7 × 70 = 490 mg = **49 mL**."
+    },
+    {
+      "type": "mnemonic",
+      "title": "Amide or ester?",
+      "body": "Amides have an **i** before -caine\nlIdocaine, bupIvacaine, prIlocaine → amides (liver)\nprocaine, benzocaine → esters (allergy, PABA)"
+    },
+    {
+      "type": "pathophys",
+      "title": "Why LA fails in an abscess",
+      "body": "Only the uncharged base crosses the membrane. Acidic **pus** keeps it charged.\n💡 The key only fits through the door uncharged."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Bupivacaine for a Bier's block?”\n✗ Bupivacaine — cardiotoxic, arrest on cuff release\n✓ **Prilocaine**"
+    },
+    {
+      "type": "management",
+      "title": "LAST",
+      "body": "Stop injecting; call for help\n100% O₂, airway\nSeizures → benzodiazepine\n**20% lipid**: 1.5 mL/kg bolus, then 15 mL/kg/h\nArrest: ALS, adrenaline ≤1 µg/kg; prolonged CPR"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Cyanosed after prilocaine, PaO₂ normal, SpO₂ 85%. Diagnosis and treatment?",
+      "reveal": "**Methaemoglobinaemia** — IV methylene blue 1–2 mg/kg (not in G6PD deficiency)."
+    }
+  ],
+  "references": [
+    "Neal JM et al. The Third ASRA Practice Advisory on Local Anesthetic Systemic Toxicity: Executive Summary 2017. Reg Anesth Pain Med 2018;43:113-123. PMID 29356773.",
+    "Association of Anaesthetists. Management of severe local anaesthetic toxicity (safety guideline)."
+  ]
+}

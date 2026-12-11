@@ -83,3 +83,30 @@ All 29 PMIDs cited in this batch were checked against PubMed (author, year and t
 
 ### 174, 176, 178, 179, 180, 182
 - No errors found against the cited guidelines.
+
+---
+
+## Batch 3 — docs 164–173
+
+All 30 PMIDs cited in this batch were checked against PubMed.
+
+### 172 – Liver disease & surgical risk
+- **MELD and mortality:** the original notes say each MELD point adds ~1% mortality
+  "above 20". Teh 2007 (PMID 17408652) gives roughly 1% per point from MELD 8–20 and 2% per
+  point above 20. The doc already fixes this. The per-point figure is left off the cards.
+
+### 171 – Local anaesthetics
+- **Adrenaline in digits:** older teaching bans it. WALANT practice shows it is safe in
+  the fingers. Nothing on the cards relies on the old rule.
+
+### 167 – Abdominal wall defects
+- **"Paint and wait" agent:** an earlier draft listed povidone-iodine. Use silver
+  sulfadiazine or manuka honey instead, because povidone-iodine can suppress the neonatal
+  thyroid. The doc already makes this correction, and the agent isn't named on the cards.
+
+### 166 – Intussusception
+- **Peak age:** the notes say 6–9 months and the doc says 6–18 months. Sources vary, so the
+  card gives the uncontroversial range of 3 months to 3 years.
+
+### 164, 165, 168, 169, 170, 173
+- No errors found against the cited guidelines and trials.

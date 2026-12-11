@@ -1,0 +1,57 @@
+{
+  "id": 173,
+  "title": "Damage control & abdominal compartment syndrome",
+  "subtitle": "Lethal triad, WSACS, open abdomen",
+  "specialty": "trauma",
+  "source_doc": "173 – Damage control surgery, abdominal compartment syndrome & the open abdomen",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🚧",
+      "title": "Damage control & ACS",
+      "body": "Operate for **physiology**, not anatomy: stop bleeding, stop contamination, get out — fix the anatomy once the patient is warm."
+    },
+    {
+      "type": "classification",
+      "title": "IAH grades (WSACS 2013)",
+      "body": "I | 12–15 mmHg\nII | 16–20 mmHg\nIII | 21–25 mmHg\nIV | >25 mmHg\nACS | >20 + new **organ** dysfunction"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "25 mL | saline into bladder to measure IAP\n≥60 | target APP (MAP − IAP)\n<35 °C | hypothermia trigger\n4–7 d | aim for **fascial** closure"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Earliest clinical sign of abdominal compartment syndrome?",
+      "reveal": "**Oliguria** — renal vein compression. CVP reads falsely high, so don't be reassured by it."
+    },
+    {
+      "type": "pathophys",
+      "title": "Lethal diamond",
+      "body": "Hypothermia, acidosis, coagulopathy — plus **hypocalcaemia** from citrated blood. Each worsens the others.\n💡 ACS is a limb compartment syndrome of the abdomen: open the box."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Close the fascia tight after DC laparotomy to prevent hernia?”\n✗ Tension closure\n✓ Temporary closure with **NPWT** + fascial traction; tight closure causes ACS."
+    },
+    {
+      "type": "management",
+      "title": "Damage control sequence",
+      "body": "Damage control resuscitation: 1:1:1, TXA <3 h, calcium, warm\nLaparotomy <60–90 min: pack, control bleeding, staple off bowel\n**ICU** 24–48 h: rewarm, correct\nPlanned relook: definitive repair, close"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Most feared complication of the open abdomen?",
+      "reveal": "**Entero-atmospheric** fistula — isolate with a floating stoma or fistula VAC, TPN, repair months later."
+    }
+  ],
+  "references": [
+    "Rotondo MF et al. 'Damage control': an approach for improved survival in exsanguinating penetrating abdominal injury. J Trauma 1993;35:375-82. PMID 8371295.",
+    "Kirkpatrick AW et al. Intra-abdominal hypertension and the abdominal compartment syndrome: WSACS consensus. Intensive Care Med 2013;39:1190-206. PMID 23673399.",
+    "Coccolini F et al. The open abdomen in trauma and non-trauma patients: WSES guidelines. World J Emerg Surg 2018;13:7. PMID 29434652."
+  ]
+}

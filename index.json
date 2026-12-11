@@ -125,6 +125,56 @@
       "id": 174,
       "title": "Gynaecomastia & male breast cancer",
       "specialty": "breast-endo"
+    },
+    {
+      "id": 173,
+      "title": "Damage control & abdominal compartment syndrome",
+      "specialty": "trauma"
+    },
+    {
+      "id": 172,
+      "title": "Liver disease & surgical risk",
+      "specialty": "general"
+    },
+    {
+      "id": 171,
+      "title": "Local anaesthetics & LAST",
+      "specialty": "general"
+    },
+    {
+      "id": 170,
+      "title": "ERAS",
+      "specialty": "general"
+    },
+    {
+      "id": 169,
+      "title": "Sepsis & source control",
+      "specialty": "general"
+    },
+    {
+      "id": 168,
+      "title": "Wilms tumour & neuroblastoma",
+      "specialty": "paeds"
+    },
+    {
+      "id": 167,
+      "title": "Abdominal wall defects & anorectal malformations",
+      "specialty": "paeds"
+    },
+    {
+      "id": 166,
+      "title": "Intussusception & malrotation",
+      "specialty": "paeds"
+    },
+    {
+      "id": 165,
+      "title": "Pneumothorax, empyema & mediastinal masses",
+      "specialty": "thoracic"
+    },
+    {
+      "id": 164,
+      "title": "Lung cancer & solitary pulmonary nodule",
+      "specialty": "thoracic"
     }
   ]
 }

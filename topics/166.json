@@ -1,0 +1,57 @@
+{
+  "id": 166,
+  "title": "Intussusception & malrotation",
+  "subtitle": "Enema reduction, Ladd's procedure",
+  "specialty": "paeds",
+  "source_doc": "166 – Intussusception & malrotation with midgut volvulus",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🌀",
+      "title": "Intussusception & malrotation",
+      "body": "**Bilious** vomiting in a neonate is malrotation with volvulus until proven otherwise — the whole midgut is at stake."
+    },
+    {
+      "type": "classification",
+      "title": "When to suspect a lead point",
+      "body": "Age <3 months | Lead point likely\nAge >5 years | Meckel's, polyp, **lymphoma**\nRecurrent | Investigate\nSmall bowel only | Often lead point or post-op"
+    },
+    {
+      "type": "numbers",
+      "title": "Key numbers",
+      "body": "3 mo–3 y | typical intussusception age\n~1% | perforation risk with enema\n~10% | **recurrence** after enema\n270° | normal anticlockwise midgut rotation"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "First-line imaging for suspected intussusception?",
+      "reveal": "**Ultrasound** — target / doughnut sign."
+    },
+    {
+      "type": "pathophys",
+      "title": "Why malrotation twists",
+      "body": "A narrow mesenteric base lets the midgut spin around the **SMA**.\n💡 A fan pinned at one point spins like a pinwheel, wringing its own blood supply."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“At laparotomy, pull the intussusceptum out?”\n✗ Pull\n✓ **Milk** it back distal to proximal; resect if non-viable or a lead point is found."
+    },
+    {
+      "type": "management",
+      "title": "Ladd's procedure",
+      "body": "Detorse **anticlockwise**\nDivide Ladd's bands\nWiden the mesenteric base\nAppendicectomy\nSmall bowel right, colon left; second look if doubtful"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Contraindications to enema reduction?",
+      "reveal": "**Peritonitis**, perforation (free air), or shock not responding to resuscitation."
+    }
+  ],
+  "references": [
+    "Kim PH et al. Predictors of failed enema reduction in intussusception: meta-analysis. Eur Radiol 2021;31:8081-8097. PMID 33974147.",
+    "Liu L et al. Air versus hydrostatic enema reduction for intussusception: meta-analysis. PLoS One 2024;19:e0297985. PMID 38498581.",
+    "Svetanoff WJ et al. Diagnosis and management of intestinal rotational abnormalities. Semin Pediatr Surg 2022;31:151141. PMID 35305800."
+  ]
+}
