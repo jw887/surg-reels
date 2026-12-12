@@ -2,7 +2,7 @@
    Everything is network-first with a cache fallback (shell falls back after 3 s).
    After any successful index.json fetch, every topic it lists is cached, so the whole
    deck works offline after one online visit. Bump VERSION when shell files change. */
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CACHE = `surg-reels-${VERSION}`;
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-512.png'];
 

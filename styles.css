@@ -31,10 +31,12 @@ strong { color: var(--spec, var(--accent)); font-weight: 800; }
 .top-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .tabs { display: flex; gap: 4px; }
 .tabs button {
-  font-size: 16px; font-weight: 700; padding: 6px 10px; border-radius: 999px; color: var(--muted);
+  font-size: 16px; font-weight: 700; padding: 6px 8px; border-radius: 999px; color: var(--muted); white-space: nowrap;
 }
 .tabs button[aria-selected="true"] { color: var(--text); background: #ffffff1a; }
-.stats { display: flex; gap: 10px; font-size: 16px; font-weight: 700; white-space: nowrap; }
+.stats { display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700; white-space: nowrap; }
+.reset { font-size: 18px; line-height: 1; padding: 4px; margin-left: -2px; border-radius: 999px; color: var(--muted); }
+.reset:active { background: #ffffff1a; }
 .chips {
   display: flex; gap: 6px; overflow-x: auto; margin-top: 8px; padding-bottom: 2px; scrollbar-width: none;
 }

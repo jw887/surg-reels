@@ -207,6 +207,20 @@
   }
   $('#sheet').addEventListener('click', e => { if (e.target.id === 'sheet') e.target.close(); });
 
+  // Reset counters: streak, seen-today history and completed topics. Saved (❤️) topics are kept.
+  $('#reset').addEventListener('click', () => {
+    if (!confirm('Reset your streak, today\'s count and completed topics?\nSaved ❤️ topics are kept.')) return;
+    Object.assign(state.store, { completed: [], seen: {}, streak: { count: 0, last: null } });
+    saveStore(); renderStats();
+    if (state.feed === 'foryou') renderFeed();
+    else document.querySelectorAll('.done-badge').forEach(b => {
+      const prev = b.previousSibling;
+      if (prev && prev.nodeType === 3) prev.textContent = prev.textContent.replace(/ · $/, '');
+      b.remove();
+    });
+    toast('Counters reset');
+  });
+
   let toastT;
   function toast(msg) {
     const el = $('#toast'); el.textContent = msg; el.hidden = false;
