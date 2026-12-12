@@ -19,7 +19,7 @@
     {
       "type": "numbers",
       "title": "Fitness for resection",
-      "body": ">60% | ppoFEV1 and ppoDLCO → proceed\n<30% | either → high risk\n30–60% | → **exercise** testing\n<10 | VO₂max mL/kg/min → high risk"
+      "body": ">60% | ppoFEV1 and ppoDLCO → low risk\n30–60% | → stair climb or shuttle walk\n<30% | either → formal **CPET**\n<10 | VO₂max mL/kg/min → high risk"
     },
     {
       "type": "quiz",

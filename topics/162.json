@@ -19,7 +19,7 @@
     {
       "type": "numbers",
       "title": "Key numbers",
-      "body": "16 mg | **dexamethasone** for MSCC\n<24 h | whole-spine MRI if neuro signs\n84 vs 57% | walking: surgery + RT vs RT\n85–90 | MAP target after cord injury"
+      "body": "16 mg | **dexamethasone** for MSCC\n<24 h | whole-spine MRI if neuro signs\n84 vs 57% | walking: surgery + RT vs RT\n75–80 | MAP floor after cord injury, 3–7 d"
     },
     {
       "type": "quiz",
@@ -35,7 +35,8 @@
     {
       "type": "trap",
       "title": "Examiners love to ask…",
-      "body": "“High-dose methylprednisolone for acute cord injury?”\n✗ NASCIS steroids\n✓ **Not** recommended routinely — no consistent benefit, more infection and GI bleeding."
+      "body": "“High-dose methylprednisolone for acute cord injury?”\n✗ NASCIS steroids\n✓ **Not** recommended routinely — no consistent benefit, more infection and GI bleeding.",
+      "flag": "AO Spine 2017 suggests a 24-h methylprednisolone infusion started within 8 h may be offered as an option; NICE and most centres do not use it."
     },
     {
       "type": "management",

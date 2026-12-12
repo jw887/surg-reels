@@ -503,3 +503,18 @@ All 22 PMIDs in this batch were checked on PubMed and match (year, journal, volu
 - **Outdated:** needle decompression at 2nd ICS MCL in adults → 4th/5th ICS anterior to the mid-axillary line (Laan 2016; failure ~13% vs ~38%). 2nd ICS only in children.
 - **Outdated:** "whole-body CT improves survival" → REACT-2 2016 found no mortality difference; CT only for stable patients.
 - **Outdated:** shock classes based mainly on BP → base deficit; shock index and delta shock index for occult shock.
+
+## Re-verification pass – all 91 topics (2026-12-12)
+The study notes are now treated as a topic outline only. Every card (726) was re-read against current sources rather than the notes. The recent guidelines the cards rely on were checked directly: SSC 2026, ESICM 2025, ATLS 11, AoMRC Code 2025, AUA vasectomy 2026, ERNICA 2025 Hirschsprung's, EHS 2023 parastomal hernia, Endocrine Society 2025 primary aldosteronism, ATOMIC (NEJM 2026), IntAct, MMC consent 2025 and Mental Health Act 2001 s77.
+
+Fixes:
+- **183 SAH:** "Day-5 hyponatraemia is usually cerebral salt wasting" → SIADH is at least as common. The point is never to fluid-restrict, whatever the cause, because restriction raises DCI risk; keep the patient euvolaemic.
+- **173 ACS:** ⚠️ The APP ≥60 mmHg target is flagged. WSACS 2013 made no firm recommendation on an APP target.
+- **164 Lung resection fitness:** "<30% ppo → high risk" → ACCP: 30–60% → stair climb or shuttle walk; <30% → formal CPET.
+- **162 Cord injury:** MAP 85–90 (AANS/CNS 2013) → floor of 75–80 for 3–7 days (AO Spine 2024). ⚠️ Added a note to the steroid card: AO Spine 2017 allows a 24-h methylprednisolone infusion as an option.
+- **37 Nutrition:** "Supplemental PN if <50% by day 3–4" → ESPEN surgery: if <50% of needs for >7 days.
+- **29 Stomas:** "≥3 h/day mobilisation (ERAS 2025)" could not be verified in the 2025 guideline → "out of bed and mobilising day 0–1".
+- **2 Damage control:** "laparotomy within 90 min (MOH CPG)" could not be found in the CPG → "unstable → immediate laparotomy".
+- **169 Sepsis:** "Use NEWS2 or SOFA instead of qSOFA" → SSC compares qSOFA with NEWS/NEWS2, MEWS and SIRS. SOFA is not a screening tool.
+
+Checked and kept as written: ATOMIC 3-yr DFS 86.3 vs 76.2% (the NEJM 2026 figures; ASCO 2025 gave 86.4 vs 76.6), UK 2025 apnoea test (end PaCO2 ≥8.0 kPa, rise ≥2.7, pH <7.30, core temperature ≥36 °C), Malaysian family refusal ~90% (MOH, Dec 2025), EHS 2023 conditional mesh recommendation, and the Endocrine Society 2025 suggestion to screen all hypertensive adults (conditional, low certainty).

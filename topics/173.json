@@ -19,7 +19,8 @@
     {
       "type": "numbers",
       "title": "Key numbers",
-      "body": "25 mL | saline into bladder to measure IAP\n≥60 | target APP (MAP − IAP)\n<35 °C | hypothermia trigger\n4–7 d | aim for **fascial** closure"
+      "body": "25 mL | saline into bladder to measure IAP\n≥60 | target APP (MAP − IAP)\n<35 °C | hypothermia trigger\n4–7 d | aim for **fascial** closure",
+      "flag": "WSACS 2013 made no firm recommendation on an APP target; ≥60 mmHg is the traditional goal."
     },
     {
       "type": "quiz",
