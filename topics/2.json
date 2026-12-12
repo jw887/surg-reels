@@ -1,0 +1,60 @@
+{
+  "id": 2,
+  "title": "Trauma: resuscitation, damage control & transfer",
+  "subtitle": "DCR in ED, lethal diamond, DCS phases, safe transfer",
+  "specialty": "trauma",
+  "source_doc": "002 – Trauma – resuscitation, damage control & definitive care/transfer",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🚑",
+      "title": "Physiology before anatomy",
+      "body": "Damage control resuscitation starts in **ED**, not in theatre."
+    },
+    {
+      "type": "classification",
+      "title": "Lethal diamond",
+      "body": "Hypothermia\nAcidosis\nCoagulopathy\n**Hypocalcaemia** (citrate binds Ca²⁺)"
+    },
+    {
+      "type": "numbers",
+      "title": "DCR targets (MOH CPG 2025)",
+      "body": "SBP 80–90 | permissive\nMAP ≥80 | if TBI\n≤1 L | balanced **crystalloid**\n<90 min | laparotomy if unstable"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "At laparotomy: 34 °C, pH 7.1, 12 units given. Next?",
+      "reveal": "Damage control: pack, staple bowel ends, **temporary** closure, ICU, relook at 24–48 h."
+    },
+    {
+      "type": "management",
+      "title": "DCS phases",
+      "body": "0 · ED: DCR, MTP\nI · Theatre: bleeding, contamination, TAC\nII · ICU: rewarm, correct\nIII · **Relook** 24–48 h\nIV · Early fascial closure"
+    },
+    {
+      "type": "pathophys",
+      "title": "Lethal triad",
+      "body": "💡 A house **fire**: cold blood clots poorly, more bleeding worsens acidosis, acidosis stops clotting. DCS stops the spread; rebuild later."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“REBOA is a standard adjunct”?\n✗ Routine ED REBOA\n✓ UK-REBOA 2023: no **benefit**, possible harm"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Unstable patient at a district hospital needs transfer. Before leaving?",
+      "reveal": "Secure airway, drains on **flutter** valves (never clamped), blood and TXA running, escort, S-xABCDE-BAR handover."
+    }
+  ],
+  "references": [
+    "MaHTAS, MOH Malaysia. CPG: Management of Abdominal Trauma in Adults. 2025.",
+    "Roberts DJ et al. Indications for damage control surgery in civilian trauma. Ann Surg 2016;263:1018-1027. PMID 26445471.",
+    "Coccolini F et al. The open abdomen in trauma and non-trauma patients: WSES guidelines. World J Emerg Surg 2018;13:7. PMID 29434652.",
+    "Jansen JO et al. ED REBOA in trauma (UK-REBOA). JAMA 2023;330:1862-1871. PMID 37824132.",
+    "CRASH-3 collaborators. TXA in acute traumatic brain injury. Lancet 2019;394:1713-1723. PMID 31623894.",
+    "Holcomb JB et al. 1:1:1 vs 1:1:2 (PROPPR). JAMA 2015;313:471-482. PMID 25647203."
+  ]
+}

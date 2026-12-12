@@ -1,0 +1,60 @@
+{
+  "id": 1,
+  "title": "Trauma: mechanism & primary survey (ATLS 11)",
+  "subtitle": "Kinematics, xABCDE, ATOM-FC, adjuncts, shock index",
+  "specialty": "trauma",
+  "source_doc": "001 – Trauma – mechanism of injury & primary survey (ATLS)",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🩸",
+      "title": "x before A",
+      "body": "ATLS 11 (2025) starts with **exsanguination**: catastrophic bleeding kills before the airway does."
+    },
+    {
+      "type": "pathophys",
+      "title": "Deceleration injury",
+      "body": "KE = ½mv² — speed matters most.\n💡 A lamp in a braking bus tears at the ceiling **hook**: aortic isthmus, mesenteric root, DJ flexure."
+    },
+    {
+      "type": "classification",
+      "title": "B-step killers: ATOM-FC",
+      "body": "Airway obstruction\n**Tension** pneumothorax\nOpen pneumothorax\nMassive haemothorax\nFlail chest · Cardiac tamponade"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Thigh arterial bleeding plus noisy breathing. First priority?",
+      "reveal": "**Tourniquet** or direct pressure — x comes first, done in parallel with the airway."
+    },
+    {
+      "type": "numbers",
+      "title": "Circulation (MOH CPG 2025)",
+      "body": "≤1 L | crystalloid\nSBP 80–90 | MAP ≥80 if TBI\n<3 h | TXA 1 g + 1 g\nSI ≥1.0 | **priority**; ΔSI >0.1 = occult shock"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "Adult needle decompression at 2nd ICS mid-clavicular?\n✗ High failure (~38%)\n✓ 4th/5th ICS anterior to **mid-axillary** line"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Blood at the urethral meatus. Catheter?",
+      "reveal": "No urethral catheter — **retrograde** urethrogram first or suprapubic catheter."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Whole-body CT saves lives”?\n✗ REACT-2: no mortality difference\n✓ CT only if **stable**; unstable goes to theatre or transfer"
+    }
+  ],
+  "references": [
+    "American College of Surgeons Committee on Trauma. ATLS, 11th edition. 2025.",
+    "MaHTAS, MOH Malaysia. CPG: Management of Abdominal Trauma in Adults. 2025.",
+    "Laan DV et al. Chest wall thickness and decompression failure: meta-analysis. Injury 2016;47:797-804. PMID 26724173.",
+    "Sierink JC et al. Immediate total-body CT vs selective CT (REACT-2). Lancet 2016;388:673-683. PMID 27371185.",
+    "Newgard CD et al. National guideline for field triage of injured patients, 2021. J Trauma Acute Care Surg 2022;93:e49-e60. PMID 35475939.",
+    "CRASH-2 collaborators. Lancet 2010;376:23-32. PMID 20554319."
+  ]
+}

@@ -475,6 +475,36 @@
       "id": 8,
       "title": "Burns: pathophysiology",
       "specialty": "plastics"
+    },
+    {
+      "id": 7,
+      "title": "Shock: assessment & management",
+      "specialty": "general"
+    },
+    {
+      "id": 6,
+      "title": "Shock: types & pathophysiology",
+      "specialty": "general"
+    },
+    {
+      "id": 5,
+      "title": "Organ failure & MODS",
+      "specialty": "general"
+    },
+    {
+      "id": 3,
+      "title": "Critical care: monitoring",
+      "specialty": "general"
+    },
+    {
+      "id": 2,
+      "title": "Trauma: resuscitation, damage control & transfer",
+      "specialty": "trauma"
+    },
+    {
+      "id": 1,
+      "title": "Trauma: mechanism & primary survey (ATLS 11)",
+      "specialty": "trauma"
     }
   ]
 }

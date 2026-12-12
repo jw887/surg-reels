@@ -1,0 +1,59 @@
+{
+  "id": 7,
+  "title": "Shock: assessment & management",
+  "subtitle": "Perfusion windows, fluid responsiveness, vasopressors, MTP, ROSE",
+  "specialty": "general",
+  "source_doc": "007 – Shock – assessment & management",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "💧",
+      "title": "Fluid is a drug",
+      "body": "Give it only if the patient is still hypoperfused **and** fluid-responsive."
+    },
+    {
+      "type": "classification",
+      "title": "Three windows",
+      "body": "Skin | CRT >3 s, mottling\nKidney | UO <0.5 mL/kg/h\nBrain | Confusion\nPlus | **Lactate** trend"
+    },
+    {
+      "type": "pathophys",
+      "title": "Frank–Starling",
+      "body": "💡 The ventricle is a **sponge**: dry, it soaks up fluid and swells; saturated, it drips onto the floor — lungs and gut."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "PLR raises cardiac output by 4%, MAP 58 on noradrenaline. Next?",
+      "reveal": "Not fluid-responsive (<10%) — **increase** the vasopressor and find the cause."
+    },
+    {
+      "type": "management",
+      "title": "Vasoactive ladder (SSC 2026)",
+      "body": "Noradrenaline, peripheral OK\nMAP 65 (60–65 if ≥65 y)\nAdd **vasopressin** 0.03 U/min\nThen adrenaline\nDobutamine if low output"
+    },
+    {
+      "type": "numbers",
+      "title": "Massive haemorrhage",
+      "body": "1:1:1 | plasma : platelets : RBC\n<3 h | TXA 1 g + 1 g\n<1.5 g/L | give **fibrinogen**\nSBP 80–90 | permissive, not in TBI"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Use CVP to decide on more fluid”?\n✗ Static CVP\n✓ **Dynamic** tests: PLR with CO, or fluid challenge with SV"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "MTP running; QT prolongs and BP falls. Cause?",
+      "reveal": "**Hypocalcaemia** — citrate chelates calcium; check iCa and replace."
+    }
+  ],
+  "references": [
+    "Monnet X et al. Passive leg raising for predicting fluid responsiveness: meta-analysis. Intensive Care Med 2016;42:1935-1947. PMID 26825952.",
+    "CRASH-2 collaborators. Tranexamic acid in trauma patients with significant haemorrhage. Lancet 2010;376:23-32. PMID 20554319.",
+    "Holcomb JB et al. 1:1:1 vs 1:1:2 transfusion ratio (PROPPR). JAMA 2015;313:471-482. PMID 25647203.",
+    "Rossaint R et al. European guideline on major bleeding after trauma, 6th ed. Crit Care 2023;27:80. PMID 36859355.",
+    "Davenport R et al. Early empirical high-dose cryoprecipitate (CRYOSTAT-2). JAMA 2023;330:1882-1891. PMID 37824155."
+  ]
+}

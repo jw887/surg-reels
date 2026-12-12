@@ -1,0 +1,58 @@
+{
+  "id": 5,
+  "title": "Organ failure & MODS",
+  "subtitle": "Definitions, pathophysiology, SOFA-2, source control, organ support, ACS",
+  "specialty": "general",
+  "source_doc": "005 – Organ failure – single organ & MODS",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧯",
+      "title": "MODS",
+      "body": "No drug switches MODS off — the surgeon's best weapon is early **source** control."
+    },
+    {
+      "type": "pathophys",
+      "title": "Two-hit model",
+      "body": "💡 The first hit **loads** the gun (trauma, shock primes neutrophils); a modest second hit — leak, VAP, re-operation — pulls the trigger."
+    },
+    {
+      "type": "classification",
+      "title": "SOFA-2 (JAMA 2025)",
+      "body": "Brain, respiratory, cardiovascular\nLiver, kidney, **hemostasis**\n0–4 points each\nGI and immune not included"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Septic shock under Sepsis-3?",
+      "reveal": "Vasopressor for MAP ≥65 **and** lactate >2 mmol/L despite adequate fluid."
+    },
+    {
+      "type": "numbers",
+      "title": "Abdominal compartment (WSACS)",
+      "body": "≥12 mmHg | IAH\n>20 mmHg + new organ failure | **ACS**\nAPP | MAP − IAP\nRefractory | decompressive laparotomy"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Start RRT early on rising creatinine”?\n✗ Pre-emptive RRT (STARRT-AKI: no benefit)\n✓ Only for **definite** indications"
+    },
+    {
+      "type": "management",
+      "title": "SSC 2026 changes",
+      "body": "Screen with NEWS2, not qSOFA alone\nMAP ~65 (60–65 if ≥65 y)\n**Peripheral** noradrenaline OK\nNo vitamin C; no routine albumin\nActive fluid removal after"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Day 4 after anterior resection: hypotensive, oliguric, confused. Assume?",
+      "reveal": "Anastomotic **leak** — antibiotics, resuscitate, source control (often end colostomy)."
+    }
+  ],
+  "references": [
+    "Ranzani OT et al. Development and validation of the SOFA-2 score. JAMA 2025;334:2090-2103. PMID 41159833.",
+    "STARRT-AKI Investigators. Timing of initiation of RRT in AKI. N Engl J Med 2020;383:240-251. PMID 32668114.",
+    "Kirkpatrick AW et al. IAH and ACS: WSACS updated consensus. Intensive Care Med 2013;39:1190-1206. PMID 23673399.",
+    "Prescott HC et al. Surviving Sepsis Campaign 2026. Crit Care Med 2026."
+  ]
+}

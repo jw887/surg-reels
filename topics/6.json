@@ -1,0 +1,59 @@
+{
+  "id": 6,
+  "title": "Shock: types & pathophysiology",
+  "subtitle": "DO2, compensation, four mechanisms, ATLS classes, neurogenic vs spinal shock",
+  "specialty": "general",
+  "source_doc": "006 – Shock – types & pathophysiology",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🫀",
+      "title": "Shock isn't a BP number",
+      "body": "Shock is inadequate **oxygen** delivery to cells — hypotension comes late."
+    },
+    {
+      "type": "classification",
+      "title": "Four mechanisms",
+      "body": "Hypovolaemic | Empty tank\nCardiogenic | Failing pump\nObstructive | Blocked circuit\nDistributive | **Dilated** pipes"
+    },
+    {
+      "type": "pathophys",
+      "title": "Oxygen delivery",
+      "body": "DO2 = CO × CaO2.\n💡 A lorry **fleet**: more trips (CO) or bigger tanks (Hb) help; below a threshold the factory runs a back-up generator — lactate is the smoke."
+    },
+    {
+      "type": "numbers",
+      "title": "ATLS class III",
+      "body": "31–40% | blood loss\n1.5–2 L | in 70 kg\n−6 to −10 | base deficit\nBP | first **falls** here"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Stab wound, BP 75/40, distended neck veins, equal breath sounds?",
+      "reveal": "Cardiac **tamponade** — tension would give unilateral absent breath sounds."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Neurogenic shock = spinal shock”?\n✗ Same thing\n✓ Neurogenic is **haemodynamic** (↓BP, ↓HR, warm); spinal shock is loss of reflexes"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Collapse with wheeze after IV co-amoxiclav. First drug?",
+      "reveal": "IM **adrenaline** 0.5 mg anterolateral thigh; repeat at 5 min."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“IABP for cardiogenic shock after MI”?\n✗ Routine IABP (IABP-SHOCK II)\n✓ Early **revascularisation**; MCS only in selected patients"
+    }
+  ],
+  "references": [
+    "Vincent JL, De Backer D. Circulatory shock. N Engl J Med 2013;369:1726-1734.",
+    "Cecconi M et al. Consensus on circulatory shock and hemodynamic monitoring (ESICM). Intensive Care Med 2014;40:1795-1815.",
+    "Thiele H et al. Intraaortic balloon support for MI with cardiogenic shock (IABP-SHOCK II). N Engl J Med 2012;367:1287-1296. PMID 22920912.",
+    "Lamontagne F et al. Reduced vasopressor exposure in older patients (65 trial). JAMA 2020;323:938-949. PMID 32049269.",
+    "Kwon BK et al. AO Spine/Praxis guideline: haemodynamic management of acute SCI. Global Spine J 2024;14:187S-211S."
+  ]
+}

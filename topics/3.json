@@ -1,0 +1,60 @@
+{
+  "id": 3,
+  "title": "Critical care: monitoring",
+  "subtitle": "DO2, perfusion markers, fluid responsiveness, arterial line, CVC, IAP",
+  "specialty": "general",
+  "source_doc": "003 – Critical care – monitoring",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "📈",
+      "title": "Perfusion beats pressure",
+      "body": "A monitor never saved anyone — only the **action** it triggers does."
+    },
+    {
+      "type": "classification",
+      "title": "Lactate",
+      "body": "Type A | Hypoperfusion: shock, ischaemic bowel\nType B | No hypoxia: adrenaline, liver failure, **metformin**"
+    },
+    {
+      "type": "pathophys",
+      "title": "Fluid responsiveness",
+      "body": "💡 A heart on the flat Starling curve is a full **sponge** — more water just drips into lungs and gut. PLR: CO rise ≥10% = responder."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Ventilated septic patient in AF, PPV 18%. Fluid-responsive?",
+      "reveal": "**Unreliable** — PPV needs sinus rhythm; use PLR with stroke-volume measurement."
+    },
+    {
+      "type": "numbers",
+      "title": "Key thresholds",
+      "body": "~0.56 | CVP AUC for fluid response\n<70% | low ScvO2\n>6 mmHg | wide CO2 **gap**\n12 / >20 | IAH / ACS (mmHg)"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "Dilator went into the carotid during CVC insertion?\n✗ Pull it and press\n✓ Leave it **in**; vascular surgery or IR removes it"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "House-fire victim: SpO2 99%, confused, headache. Next test?",
+      "reveal": "Arterial **co-oximetry** — pulse oximetry reads COHb as oxygenated Hb."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Swan-Ganz for every high-risk patient”?\n✗ Routine PAC (no benefit: PAC-Man, Sandham)\n✓ **Echo** first-line for shock type"
+    }
+  ],
+  "references": [
+    "Monnet X et al. ESICM guidelines on circulatory shock and hemodynamic monitoring 2025. Intensive Care Med 2025;51:1971-2012.",
+    "Marik PE, Cavallazzi R. Does CVP predict fluid responsiveness? Updated meta-analysis. Crit Care Med 2013;41:1774-1781. PMID 23774337.",
+    "Harvey S et al. Pulmonary artery catheters in intensive care (PAC-Man). Lancet 2005;366:472-477. PMID 16084255.",
+    "Sandham JD et al. RCT of pulmonary-artery catheters in high-risk surgical patients. N Engl J Med 2003;348:5-14. PMID 12510037.",
+    "Sjoding MW et al. Racial bias in pulse oximetry measurement. N Engl J Med 2020;383:2477-2478. PMID 33326721.",
+    "Hernández G et al. Peripheral perfusion vs lactate targeting (ANDROMEDA-SHOCK). JAMA 2019;321:654-664. PMID 30772908."
+  ]
+}

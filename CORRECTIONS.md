@@ -452,3 +452,54 @@ All 23 PMIDs on these reels were checked against PubMed (esummary), and all matc
 - **Date:** Jackson's zones "1947" → usually cited Br J Surg 1953.
 - **Outdated:** steroids/antibiotics for inhalation injury → not recommended.
 - ⚠️ "WFSA severity cut-offs <10 / 10–30 / >30%" attribution could not be verified; not used.
+
+## Batch 10 – topics 7–1
+All 22 PMIDs in this batch were checked on PubMed and match (year, journal, volume, pages).
+⚠️ Some sources are cited from the study notes and have no PMID: Surviving Sepsis Campaign 2026, ESICM monitoring guideline 2025, ATLS 11 (2025), MOH Malaysia abdominal trauma CPG 2025 and ANDROMEDA-SHOCK-2. Their details could not be checked on PubMed in this run.
+
+### 7 – Shock: assessment & management
+- **Outdated:** a 1–2 L bolus and the "3:1 rule" → small fluid challenges, given only to patients who respond (PLR with CO rise ≥10%; Monnet 2016).
+- **Outdated:** FFP at 1:5 → 1:1:1 plasma : platelets : red cells (PROPPR 2015).
+- **Outdated:** CVP/EGDT targets → dynamic tests. EGDT showed no benefit in ProCESS, ARISE or ProMISe.
+- **Outdated:** "delay vasopressors until filled / central line" → start noradrenaline early, peripherally if needed (SSC 2026).
+- **Outdated:** "crystalloid or colloid" → balanced crystalloid; recommendation against starches.
+- **Updated:** SSC 2021 → SSC 2026.
+- **Added:** CRYOSTAT-2 (2023) showed no benefit from empirical cryoprecipitate; give fibrinogen when it is below 1.5 g/L.
+
+### 6 – Shock: types & pathophysiology
+- **Outdated:** EGDT and PA catheter to guide fluids → dynamic tests, echo, CRT and lactate trend.
+- **Outdated:** septic shock defined by SIRS → Sepsis-3 (vasopressor for MAP ≥65 and lactate >2 despite fluids).
+- **Outdated:** routine IABP in cardiogenic shock → no mortality benefit (IABP-SHOCK II 2012); early revascularisation.
+- **Outdated:** anaphylaxis "IV adrenaline, antihistamines, steroids" → IM adrenaline 0.5 mg first (RCUK 2021).
+- **Outdated:** phenylephrine for neurogenic shock → can worsen bradycardia; agents with β1 activity are preferred. MAP 75–80 to 90–95 for 3–7 days (AO Spine 2024).
+- **Outdated:** massive transfusion defined as >10 units in 24 h → this is a retrospective definition. Activate MTP using the ABC score, shock index or critical administration threshold.
+
+### 5 – Organ failure & MODS
+- **Outdated:** SIRS → sepsis → "severe sepsis" → Sepsis-3; "severe sepsis" has been retired.
+- **Outdated:** EGDT → individualised resuscitation.
+- **Outdated:** qSOFA as the screening tool → NEWS2/MEWS/SIRS rather than qSOFA alone (SSC 2026).
+- **Outdated:** "albumin if large crystalloid volumes" → crystalloids alone over routine albumin (SSC 2026).
+- **Updated:** SOFA (1996) → SOFA-2 (JAMA 2025): six systems, "hemostasis" replaces "coagulation", GI and immune not included.
+- **Added:** pre-emptive RRT gives no benefit (STARRT-AKI 2020); no vitamin C.
+- ⚠️ The steroid agent and dose in SSC 2026 were not stated in the summary the notes used. The card mentions no dose.
+
+### 3 – Critical care: monitoring
+- **Outdated:** EGDT targets (CVP 8–12, ScvO2 >70%) and dopamine → dynamic indices; noradrenaline first-line.
+- **Outdated:** "two 250 mL Gelofusin challenges" → balanced crystalloid; SSC suggests against gelatins.
+- **Outdated:** routine PAC → no mortality benefit (Sandham 2003, PAC-Man 2005); echo first-line.
+- **Outdated:** Allen's test as mandatory → poor predictive value; ultrasound-guided insertion preferred.
+- **Added:** CVP alone predicts fluid response poorly (AUC ~0.56; Marik 2013). Pulse oximetry over-reads in darker skin (Sjoding 2020).
+
+### 2 – Trauma: resuscitation, damage control & transfer
+- **Outdated:** "IV fluids via warm saline" → warmed balanced crystalloid, ≤1 L (MOH CPG 2025).
+- **Outdated:** 2 L crystalloid then reassess → ≤1 L, then blood.
+- **Outdated:** REBOA as an adjunct → UK-REBOA 2023 showed no benefit and possible harm.
+- **Outdated:** empirical cryoprecipitate → give it targeted to low fibrinogen (CRYOSTAT-2).
+- ⚠️ "2 g TXA bolus acceptable in TBI" could not be verified. CRASH-3 used 1 g + 1 g, so the card uses that regimen.
+- ⚠️ The TBI target differs between sources: ATLS 11 gives SBP ≥100–110 by age, the Malaysian CPG gives MAP ≥80. The card uses the CPG.
+
+### 1 – Trauma: mechanism & primary survey
+- **Outdated:** ABCDE (ATLS 10) → xABCDE (ATLS 11, 2025).
+- **Outdated:** needle decompression at 2nd ICS MCL in adults → 4th/5th ICS anterior to the mid-axillary line (Laan 2016; failure ~13% vs ~38%). 2nd ICS only in children.
+- **Outdated:** "whole-body CT improves survival" → REACT-2 2016 found no mortality difference; CT only for stable patients.
+- **Outdated:** shock classes based mainly on BP → base deficit; shock index and delta shock index for occult shock.
