@@ -1,0 +1,59 @@
+{
+  "id": 9,
+  "title": "Burns: acute management",
+  "subtitle": "First aid, airway, CO and cyanide, fluids, fluid creep, escharotomy, referral",
+  "specialty": "plastics",
+  "source_doc": "009 – Burns – acute management",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🚒",
+      "title": "A burn is trauma first",
+      "body": "Early **hypotension** isn't burn shock — look for bleeding, spinal injury, CO or cyanide."
+    },
+    {
+      "type": "management",
+      "title": "First aid",
+      "body": "Stop the burning\nCool running water **20** min (≤3 h)\nNo ice\nWarm the patient\nCling film in strips"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Drowsy after a house fire, SpO2 99%. Why?",
+      "reveal": "Oximetry can't see **carboxyhaemoglobin** — get co-oximetry; give 100% O2."
+    },
+    {
+      "type": "numbers",
+      "title": "Fluids (ATLS/ABA)",
+      "body": "2 mL/kg/%TBSA | adult start\n3 mL + dextrose maintenance | child\n4 mL | high-voltage electrical\n0.5 / 1 mL/kg/h | urine target, adult / **child**"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "70 kg, 40% TBSA, injured 2 h ago. First-8-h rate?",
+      "reveal": "5,600 mL/24 h; 2,800 mL by hour 8 → ~**467** mL/h over the remaining 6 h."
+    },
+    {
+      "type": "pathophys",
+      "title": "Fluid creep",
+      "body": "💡 Capillaries become a **soaker** hose for a day: enough keeps the kidneys wet; every extra litre becomes oedema."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Routine 20 mL/kg bolus for burns”?\n✗ Bolus all\n✓ Formula, then **titrate** hourly up and down; bolus only for hypotension"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Circumferential full-thickness arm, cold fingers. Next?",
+      "reveal": "**Escharotomy** mid-medial and mid-lateral; fasciotomy if perfusion doesn't return."
+    }
+  ],
+  "references": [
+    "Cartotto R et al. ABA Clinical Practice Guidelines on Burn Shock Resuscitation. J Burn Care Res 2024;45:565-589. PMID 38051821.",
+    "Griffin BR et al. Cool running water first aid decreases skin grafting in pediatric burns. Ann Emerg Med 2020;75:75-85. PMID 31474480.",
+    "Shoham Y et al. Early enzymatic burn debridement (DETECT RCT). J Burn Care Res 2024;45:297-307. PMID 37715999.",
+    "American Burn Association. Guidelines for Burn Patient Referral (2022); ATLS 10th/11th ed."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": 17,
+  "title": "Infantile hypertrophic pyloric stenosis",
+  "subtitle": "Acid–base, ultrasound, resuscitate first, Ramstedt, feeding",
+  "specialty": "paeds",
+  "source_doc": "017 – Infantile hypertrophic pyloric stenosis",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🍼",
+      "title": "Pyloric stenosis",
+      "body": "A hungry 4-week-old boy with **projectile** non-bilious vomiting after every feed."
+    },
+    {
+      "type": "numbers",
+      "title": "Bloods & scan",
+      "body": "↓ Cl, ↓ K, ↑ HCO3 | metabolic **alkalosis**\n≥3 mm | muscle thickness\n≥15–16 mm | channel length\nCl ≥100, HCO3 <28–30 | before theatre"
+    },
+    {
+      "type": "pathophys",
+      "title": "Paradoxical aciduria",
+      "body": "💡 The kidney is a **bank** guarding sodium: short of chloride and potassium, it pays in H+ — acid urine despite alkalosis."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Why not operate tonight?",
+      "reveal": "Uncorrected **alkalosis** blunts respiratory drive — post-operative apnoea. It's a medical emergency first."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "Vomiting 3-week-old: Na 124, K 6.8, acidosis.\n✗ Pyloric stenosis\n✓ Salt-wasting **CAH** — IHPS gives hypokalaemic alkalosis"
+    },
+    {
+      "type": "management",
+      "title": "Pathway",
+      "body": "NBM ± NGT (replace losses)\nIsotonic saline + dextrose + **KCl**\nElectrolytes 6–12-hourly\nRamstedt pyloromyotomy\nEarly ad libitum feeds"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Where do perforation and incomplete myotomy happen?",
+      "reveal": "Perforation at the **duodenal** end (abrupt fornix); incomplete myotomy at the gastric end."
+    },
+    {
+      "type": "numbers",
+      "title": "Open vs laparoscopic (Lancet 2009)",
+      "body": "18.5 vs 23.9 h | to full feeds\n34 vs 44 h | post-op stay\nSimilar | complications\nMeta-analysis | more **incomplete** myotomies lap"
+    }
+  ],
+  "references": [
+    "Hall NJ et al. Open vs laparoscopic pyloromyotomy: double-blind multicentre RCT. Lancet 2009;373:390-398. PMID 19155060.",
+    "Sullivan KJ et al. Feeding post-pyloromyotomy: a meta-analysis. Pediatrics 2016;137:e20152550. PMID 26719292.",
+    "van den Bunder FAIM et al. Diagnostic accuracy of palpation and ultrasonography for IHPS. Br J Radiol 2022;95:20211251. PMID 36043474.",
+    "NICE NG29. Intravenous fluid therapy in children and young people in hospital (2015, updated 2020)."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": 13,
+  "title": "Sutures, instruments & implants",
+  "subtitle": "Suture properties, small bites, staplers, mesh biology, instrument eponyms",
+  "specialty": "general",
+  "source_doc": "013 – Surgical instruments, implants & sutures",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧵",
+      "title": "Choosing a suture",
+      "body": "The suture should lose strength no faster than the **tissue** gains it."
+    },
+    {
+      "type": "classification",
+      "title": "Absorbables, fast → slow",
+      "body": "Vicryl Rapide | ~1–2 weeks\nMonocryl | Subcuticular skin\nVicryl | Braided, ~3 weeks 50%\nPDS | **Slow**, fascia"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Which suture keeps its strength essentially unchanged?",
+      "reveal": "Stainless **steel** — nylon and silk slowly degrade."
+    },
+    {
+      "type": "numbers",
+      "title": "Small bites (STITCH)",
+      "body": "5 mm | from edge\n5 mm | apart\n≥4:1 | suture : wound length\nSlowly absorbable | **monofilament**"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Close the abdomen with nylon, 1 cm bites”?\n✗ Large bites, permanent\n✓ **Small** bites with PDS (EHS/AHS 2022)"
+    },
+    {
+      "type": "pathophys",
+      "title": "Biofilm & mesh",
+      "body": "💡 A biofilm is a walled **fortress**: antibiotics can't get in, so the implant comes out. Macroporous polypropylene lets defenders in."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Grasp the appendix without crushing it?",
+      "reveal": "**Babcock** — Allis and Littlewood are traumatic."
+    },
+    {
+      "type": "management",
+      "title": "Stapling",
+      "body": "Match cartridge height to tissue\nCompress before firing\nB-shape keeps blood supply\nInspect and **under-run** bleeding\nCheck both doughnuts"
+    }
+  ],
+  "references": [
+    "Deerenberg EB et al. Small bites vs large bites for midline closure (STITCH). Lancet 2015;386:1254-1260. PMID 26188742.",
+    "Jairam AP et al. Prophylactic onlay and sublay mesh in high-risk patients (PRIMA). Lancet 2017;390:567-576. PMID 28641875.",
+    "Deerenberg EB et al. EHS/AHS updated guideline for abdominal wall closure. Br J Surg 2022;109:1239-1250. PMID 36026550.",
+    "Jalalzadeh H et al. Triclosan-containing sutures for SSI prevention: meta-analysis. JAMA Netw Open 2025;8:e250306. PMID 40053348."
+  ]
+}

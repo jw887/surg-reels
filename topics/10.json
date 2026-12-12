@@ -1,0 +1,59 @@
+{
+  "id": 10,
+  "title": "Burns: delayed management & rehab",
+  "subtitle": "Excision & grafting, burn sepsis, hypermetabolism, splinting, scars, reconstruction",
+  "specialty": "plastics",
+  "source_doc": "010 – Burns – delayed management & rehabilitation",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🔥",
+      "title": "After 72 hours",
+      "body": "The burn becomes a **closure** problem: close early, prevent infection, feed, protect function."
+    },
+    {
+      "type": "management",
+      "title": "Wound closure",
+      "body": "Decide depth by day 3–5\nEarly staged **excision**\nSheet graft face and hands\nMeshed / Meek for large burns\nAllograft or dermal template if short"
+    },
+    {
+      "type": "pathophys",
+      "title": "Hypermetabolism",
+      "body": "💡 A **furnace** with the damper jammed open: feeding adds fuel; propranolol, warmth and wound closure push the damper back."
+    },
+    {
+      "type": "numbers",
+      "title": "Nutrition",
+      "body": "1.5–2 g/kg/day | protein, adults\n~3 g/kg/day | protein, children\n≤8 mmol/L | glucose\nGlutamine | **no** benefit (RE-ENERGIZE)"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Day 8, 50% TBSA, SIRS. How do you diagnose infection?",
+      "reveal": "ABA burn **sepsis** triggers plus wound change; tissue culture, not swabs; excise infected tissue."
+    },
+    {
+      "type": "classification",
+      "title": "Anti-contracture positions",
+      "body": "Neck | Extension\nAxilla | Abduction ~90°\nHand | **Intrinsic**-plus\nAnkle | Neutral 90°"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Wait 12–18 months before any contracture release”?\n✗ Always wait\n✓ Operate early for ectropion, microstomia, **airway**, growth, unstable scar"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Non-healing ulcer in a 30-year-old burn scar?",
+      "reveal": "**Marjolin's** ulcer (SCC) — biopsy the edge, wide excision, nodal assessment."
+    }
+  ],
+  "references": [
+    "Heyland DK et al. Enteral glutamine for burn injuries (RE-ENERGIZE). N Engl J Med 2022;387:1001-1010. PMID 36082909.",
+    "Cartotto R et al. ABA CPG: early mobilization and rehabilitation of critically ill burn patients. J Burn Care Res 2023;44:1-15. PMID 35639543.",
+    "Greenhalgh DG et al. ABA consensus to define sepsis and infection in burns. J Burn Care Res 2007;28:776-790. PMID 17925660.",
+    "Harris IM et al. Pressure-garment therapy after burn injury. Cochrane Database Syst Rev 2024;CD013530. PMID 38189494.",
+    "Herndon DN et al. Reversal of catabolism by beta-blockade after severe burns. N Engl J Med 2001;345:1223-1229. PMID 11680441."
+  ]
+}

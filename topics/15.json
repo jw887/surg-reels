@@ -1,0 +1,58 @@
+{
+  "id": 15,
+  "title": "Undescended testis",
+  "subtitle": "Types, examination, timing, laparoscopy algorithm, Fowler-Stephens",
+  "specialty": "paeds",
+  "source_doc": "015 – Undescended testis",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🥚",
+      "title": "Empty scrotum",
+      "body": "Testes rarely descend after 6 months — refer by 6, operate **before** 12 months."
+    },
+    {
+      "type": "classification",
+      "title": "Classify first",
+      "body": "Palpable UDT | ~80%\nImpalpable | ~20% → EUA + laparoscopy\nRetractile | Stays down; **yearly** review\nAscending | Was scrotal, now high → operate"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Ultrasound to find the impalpable testis?”\n✗ Imaging\n✓ **Laparoscopy** — a negative scan never excludes an abdominal testis"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Laparoscopy: vas and vessels end blindly above a closed deep ring. Next?",
+      "reveal": "**Vanished** testis — stop. If they enter the ring, explore the groin."
+    },
+    {
+      "type": "pathophys",
+      "title": "Fowler-Stephens",
+      "body": "💡 Cut the main **pipe** (testicular vessels); wait ~6 months for the garden hose (artery to the vas) to widen. Never strip the vas."
+    },
+    {
+      "type": "numbers",
+      "title": "Cancer risk (Swedish cohort)",
+      "body": "RR 2.2 | orchidopexy before 13\nRR 5.4 | at 13 or later\n**Seminoma** | commonest tumour\nReduced | not abolished"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Newborn with bilateral impalpable testes. Worry?",
+      "reveal": "**CAH** in a virilised 46,XX baby — electrolytes, karyotype, 17-OHP; DSD work-up before surgery."
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“hCG to bring the testis down?”\n✗ Hormones for descent\n✓ Surgery; EAU 2024 gives only a **weak** yes in bilateral UDT for fertility"
+    }
+  ],
+  "references": [
+    "Pettersson A et al. Age at surgery for undescended testis and risk of testicular cancer. N Engl J Med 2007;356:1835-1841. PMID 17476009.",
+    "Kolon TF et al. Evaluation and treatment of cryptorchidism: AUA guideline. J Urol 2014;192:337-345. PMID 24857650.",
+    "Kollin C et al. Testicular volume at puberty after randomised treatment at different ages. Acta Paediatr 2024;113:1949-1956. PMID 38733138.",
+    "Skott M et al. EAU/ESPU Paediatric Urology: summary of 2024 updates, Part II. Eur Urol 2025;88:190-203."
+  ]
+}

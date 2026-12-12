@@ -1,0 +1,58 @@
+{
+  "id": 16,
+  "title": "Scrotal swellings & torsion",
+  "subtitle": "Acute scrotum, TWIST, exploration, hydrocele, varicocele, testicular mass",
+  "specialty": "urology",
+  "source_doc": "016 – Scrotal swellings, torsion & testicular maldescent",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "⏱️",
+      "title": "Testicular torsion",
+      "body": "Torsion is a **clinical** diagnosis — Doppler must never delay theatre."
+    },
+    {
+      "type": "numbers",
+      "title": "Time is testis",
+      "body": "<6 h | ~90–100% salvage\n12 h | ~**50%**\n>24 h | <10% — still explore\nUp to half | later atrophy"
+    },
+    {
+      "type": "pathophys",
+      "title": "Why flow can persist",
+      "body": "💡 A twisted garden **hose**: soft veins kink first, so the testis congests before the artery closes."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "14-year-old, 5 h pain, vomiting, high horizontal testis; Doppler shows some flow. Next?",
+      "reveal": "Explore now — persistent flow does **not** exclude torsion (EAU 2026)."
+    },
+    {
+      "type": "management",
+      "title": "Exploration",
+      "body": "Median raphe incision\nDetorse, warm packs 10 min\nKeep unless clearly necrotic\nFix with non-absorbable sutures\nAlways fix the **other** side"
+    },
+    {
+      "type": "classification",
+      "title": "Non-acute swelling",
+      "body": "Can't get above | Hernia\nTestis inside, transilluminates | **Hydrocele**\nSeparate, transilluminates | Epididymal cyst\nBag of worms | Varicocele"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Sclerotherapy for a child's hydrocele?”\n✗ Sclerosant\n✓ Observe ~12 months, then **inguinal** ligation of the processus"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Solid intratesticular mass. Approach?",
+      "reveal": "US, AFP/β-hCG/LDH, sperm banking, radical **inguinal** orchidectomy — never scrotal."
+    }
+  ],
+  "references": [
+    "Qin KR, Qu LG. Diagnosing with a TWIST: systematic review and meta-analysis. J Urol 2022;208:62-70. PMID 35238603.",
+    "Gnech M et al. EAU/ESPU Guidelines on Paediatric Urology: summary of the 2024 updates. Eur Urol 2024;86:447-456. PMID 38627150.",
+    "Taghavi K et al. The bell-clapper deformity of the testis. J Pediatr Surg 2021;56:1405-1410. PMID 32762939.",
+    "EAU Guidelines on Paediatric Urology 2026; EAU Testicular Cancer 2025; CDC STI Treatment Guidelines 2021 (epididymitis)."
+  ]
+}

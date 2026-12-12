@@ -1,0 +1,58 @@
+{
+  "id": 8,
+  "title": "Burns: pathophysiology",
+  "subtitle": "Jackson's zones, burn shock, hypermetabolism, inhalation injury, depth, prognosis",
+  "specialty": "plastics",
+  "source_doc": "008 – Burns – pathophysiology",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🌋",
+      "title": "A burn is dynamic",
+      "body": "The zone of **stasis** can live or die over 48–72 h — first aid and resuscitation decide."
+    },
+    {
+      "type": "classification",
+      "title": "Jackson's zones",
+      "body": "Coagulation | Dead, irreversible\nStasis | **Salvageable**\nHyperaemia | Recovers"
+    },
+    {
+      "type": "pathophys",
+      "title": "Burn wound conversion",
+      "body": "💡 Stasis is a **town** beside a wildfire: hypoperfusion, oedema, infection and cold blow the flames in. Cooling is the firebreak."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Why does a >20% burn cause shock?",
+      "reveal": "Systemic **capillary** leak, glycocalyx loss, negative interstitial pressure, myocardial depression — peak 8–12 h."
+    },
+    {
+      "type": "classification",
+      "title": "Depth",
+      "body": "Superficial partial | Pink, blisters, heals <2 wk\nDeep partial | Blotchy, >3 wk, **graft**\nFull thickness | White, leathery, insensate"
+    },
+    {
+      "type": "numbers",
+      "title": "Ryan mortality (NEJM 1998)",
+      "body": "Age >60, TBSA >40%, inhalation\n0 / 1 factor | 0.3% / 3%\n2 factors | **33%**\n3 factors | ~90%"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Alkali burns are milder than acid”?\n✗ Milder\n✓ **Liquefactive** necrosis — penetrates deeper; irrigate longer"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Revised Baux score?",
+      "reveal": "Age + %TBSA + **17** if inhalation injury."
+    }
+  ],
+  "references": [
+    "Ryan CM et al. Objective estimates of the probability of death from burn injuries. N Engl J Med 1998;338:362-366. PMID 9449729.",
+    "Osler T et al. Simplified estimates of the probability of death after burn injuries: revised Baux. J Trauma 2010;68:690-697. PMID 20038856.",
+    "Wood FM et al. Water first aid is beneficial in humans post-burn. PLoS One 2016;11:e0147259. PMID 26808839.",
+    "Jeschke MG et al. Burn injury. Nat Rev Dis Primers 2020;6:11."
+  ]
+}

@@ -386,3 +386,69 @@ All 23 PMIDs on these reels were checked against PubMed (esummary), and all matc
   - Blind sigmoid colostomy without frozen section.
   - Routine dilatation after Soave (ERNICA 2025: not recommended).
   - Dissection "0.5–2 cm above dentate line". Now above the anorectal line.
+
+## Batch 9 – topics 17–8
+
+### 17 – Infantile hypertrophic pyloric stenosis
+- **Outdated:** "feeds at 6 h, half volume ×2 then full ×2" → early ad libitum feeding (Pediatrics 2016 meta-analysis).
+- **Outdated:** 0.45% saline maintenance → isotonic saline + dextrose + KCl (NICE NG29); follow local protocol.
+- **Weak evidence:** "H. pylori, prone sleeping" as causes → established risks are male sex, first-born, bottle-feeding, maternal smoking, early macrolides.
+- Balloon dilatation not standard (already removed in Oct 2026 notes).
+
+### 16 – Scrotal swellings & torsion
+- **Overstated:** "torsion = 80–90% of acute scrotum" → the most important, not necessarily the most frequent, cause.
+- **Outdated:** "fluoroquinolones for all epididymo-orchitis" → by organism: ceftriaxone + doxycycline if STI likely (CDC 2021).
+- **Nuance:** "TWIST ≥5 → theatre" supported by 2022 meta-analysis, but EAU 2026 says scores must not be relied on alone.
+- **Updated:** neonatal torsion → early but not acute exploration with contralateral fixation (EAU 2026, weak).
+- Sclerotherapy never in children; reserved for unfit adults (Cochrane 2014).
+
+### 15 – Undescended testis
+- **Outdated:** "orchidopexy by 2 years" → before 12 months, by 18 months at the latest (EAU strong; AUA).
+- **Outdated:** ultrasound/MRI to locate impalpable testis → not recommended; EUA + laparoscopy.
+- **Error:** "peeping testis = divide vessels + microvascular anastomosis" → simple orchidopexy with vessels preserved.
+- **Corrected:** "cancer risk 5–10×" → RR ~2.2 before 13 y, ~5.4 after (Pettersson 2007).
+- **Updated:** EAU 2024 weak recommendation for endocrine therapy in bilateral UDT for fertility.
+- ⚠️ Paternity figures (~65% bilateral vs ~90% unilateral) not re-verified; not used.
+
+### 14 – Paediatric hernias & hydrocele
+- **Outdated emphasis:** preterm hernia "repair before discharge" → after NICU discharge for most (HIP trial 2024; EUPSA 2021), unless incarcerated or follow-up unreliable.
+- **Refined:** hydrocele "herniotomy if persisting beyond 2 years" → observe ~12 months before considering surgery (EAU/ESPU 2025).
+- **Practice varies:** umbilical hernia "repair if >1.5–2 cm after 2 years" → Zens 2017 supports observation to 4–5 years regardless of size.
+
+### 13 – Sutures, instruments & implants
+- **Outdated:** nylon with 1–2 cm bites for abdominal closure → PDS small bites 5 mm × 5 mm, SL:WL ≥4:1 (STITCH; EHS/AHS 2022).
+- Catgut withdrawn in many countries; fastest synthetic is Vicryl Rapide.
+- Needle grip: one-third to one-half back from the swage (not "from the eye").
+- Triclosan sutures: benefit mainly deep SSI in abdominal/colorectal surgery (2025–26 meta-analyses).
+
+### 12 – Theatre hazards
+- **Outdated:** HIV follow-up 6 weeks / 3 / 6 months (MOH 2007) → final test at 12 weeks (US PHS 2025); local policy may differ.
+- **Outdated:** zidovudine/raltegravir PEP → TDF/TAF + FTC/3TC + dolutegravir or bictegravir.
+- **Outdated:** lens limit 150 mSv/yr → 20 mSv/yr averaged (ICRP 118).
+- ⚠️ Whether Malaysian regulations adopted the lower lens limit could not be confirmed.
+- "Surgical mask enough for smoke" → local exhaust evacuation is the primary control.
+
+### 11 – Operating room, asepsis & sterility
+- **Outdated:** shave the site → no routine hair removal; clippers if needed (WHO 2016).
+- **Outdated:** aqueous iodine and CHG-alcohol as equal → CHG-alcohol preferred (Darouiche 2010).
+- **Outdated:** laminar flow "2–4-fold SSI reduction" (1982) → no SSI benefit (Bischoff 2017).
+- **Renamed:** B. stearothermophilus / B. subtilis → Geobacillus stearothermophilus / Bacillus atrophaeus.
+- "Universal" → standard + transmission-based precautions.
+
+### 10 – Burns: delayed management
+- **Outdated:** hypocaloric feeding (<14 kcal/kg) quoted for burns → ESPEN: meet measured needs, protein 1.5–2 g/kg.
+- **Outdated:** oxandrolone as routine → FDA withdrew approval 2023; glutamine no benefit (RE-ENERGIZE 2022).
+- **Added:** pressure garments weakly supported (Cochrane 2024); urgent exceptions to delayed reconstruction.
+
+### 9 – Burns: acute management
+- **Outdated:** routine 20 mL/kg bolus → bolus only for hypotension; look for another cause.
+- **Outdated:** Parkland 4 mL start → 2 mL/kg/%TBSA in adults (ABA 2023/24, ATLS).
+- **Outdated:** urine 0.5–1 (adult), 1–2 (child) → 0.5 and 1 mL/kg/h; higher means over-resuscitation.
+- **Outdated:** older UK referral criteria → ABA 2022 tiers.
+- **Error:** "Baux classification for inhalation injury" → Baux is a mortality score.
+
+### 8 – Burns: pathophysiology
+- **Error:** Ryan criterion "age >65; 2 factors = 30%" → age >60; 33% (NEJM 1998).
+- **Date:** Jackson's zones "1947" → usually cited Br J Surg 1953.
+- **Outdated:** steroids/antibiotics for inhalation injury → not recommended.
+- ⚠️ "WFSA severity cut-offs <10 / 10–30 / >30%" attribution could not be verified; not used.

@@ -1,0 +1,53 @@
+{
+  "id": 14,
+  "title": "Paediatric hernias & hydrocele",
+  "subtitle": "PPV spectrum, herniotomy, preterm timing, irreducible hernia, umbilical hernia",
+  "specialty": "paeds",
+  "source_doc": "014 – Paediatric hernias, hydrocele & umbilical hernia",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧦",
+      "title": "One sleeve, three problems",
+      "body": "A patent **processus** vaginalis: wide gives a hernia, narrow gives a communicating hydrocele."
+    },
+    {
+      "type": "management",
+      "title": "Inguinal hernia",
+      "body": "Repair soon after diagnosis\n**Herniotomy**: ligate sac at deep ring\nNo floor repair, no mesh\nDon't grasp the vas\nReturn testis to scrotum"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "2-month-old, irreducible hernia 4 h, no strangulation signs. Plan?",
+      "reveal": "Sedation and gentle **taxis**, admit, herniotomy after 24–48 h once oedema settles."
+    },
+    {
+      "type": "numbers",
+      "title": "HIP trial (JAMA 2024)",
+      "body": "338 | preterm infants\n28% vs 18% | serious adverse events, early vs **late**\nBest benefit | <28 weeks, BPD\nLate | after NICU discharge"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Aspirate or sclerose a child's hydrocele?”\n✗ Sclerosant — chemical peritonitis via the PPV\n✓ Observe ~12 months, then **inguinal** PPV ligation"
+    },
+    {
+      "type": "classification",
+      "title": "Umbilical vs para-umbilical",
+      "body": "Umbilical | Usually closes by 4–5 years\nPara-umbilical | **Never** closes — repair\nExomphalos | Membrane, not skin"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Infant girl, bilateral hernias, gonad looks like a testis. Next?",
+      "reveal": "Biopsy, karyotype, DSD team — think complete **androgen** insensitivity."
+    }
+  ],
+  "references": [
+    "HIP Trial Investigators; Blakely ML et al. Early vs late inguinal hernia repair in preterm infants. JAMA 2024;331:1035-1044. PMID 38530261.",
+    "Morini F et al. Surgical management of pediatric inguinal hernia: EUPSA guideline. Eur J Pediatr Surg 2022;32:219-232. PMID 33567466.",
+    "Zens T et al. Management of asymptomatic pediatric umbilical hernias: systematic review. J Pediatr Surg 2017;52:1723-1731. PMID 28778691.",
+    "Muff JL et al. Laparoscopic vs open repair for paediatric inguinal hernia. Cochrane Database Syst Rev 2026;CD015470."
+  ]
+}

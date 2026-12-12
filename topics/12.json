@@ -1,0 +1,58 @@
+{
+  "id": 12,
+  "title": "Theatre hazards",
+  "subtitle": "Classification, diathermy, fire, sharps & PEP, radiation, smoke",
+  "specialty": "general",
+  "source_doc": "012 – Theatre hazards",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "⚠️",
+      "title": "Theatre hazards",
+      "body": "Open every answer by **classifying**: patient vs staff; physical, chemical, biological, psychological."
+    },
+    {
+      "type": "classification",
+      "title": "Laparoscopic stray current",
+      "body": "Direct coupling | Tip touches other metal\nInsulation failure | Crack in shaft\n**Capacitive** | Induced current; hybrid trocars\nPresents | Perforation days 3–7"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Airway fire. First action?",
+      "reveal": "Remove the ETT and **stop** all gas flow at the same time; saline into the airway."
+    },
+    {
+      "type": "management",
+      "title": "Sharps injury",
+      "body": "Bleed freely, wash, don't scrub\nReport within 24 h\nTest source and worker\nHIV PEP ASAP, ≤72 h, **28** days\nHBV by immune status"
+    },
+    {
+      "type": "numbers",
+      "title": "Transmission per needlestick",
+      "body": "HBV | ~6–30%\nHCV | <2%\n**HIV** | ~0.3%\nDouble gloves | perforation RR 0.29"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“A surgical mask protects against diathermy smoke”?\n✗ Mask\n✓ Local **exhaust** evacuation at the source (ULPA)"
+    },
+    {
+      "type": "pathophys",
+      "title": "Plate burns",
+      "body": "💡 Like a garden **hose**: through a nozzle (tip) it cuts, through a sprinkler (plate) it's harmless. A peeling plate becomes a nozzle."
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Lens dose limit under ICRP 118?",
+      "reveal": "**20** mSv/year averaged over 5 years (was 150)."
+    }
+  ],
+  "references": [
+    "Kofman AD et al. 2025 US PHS guidelines for occupational HIV exposure and PEP. Infect Control Hosp Epidemiol 2025;46:863-873. PMID 41569270.",
+    "Makary MA et al. Needlestick injuries among surgeons in training. N Engl J Med 2007;356:2693-2699. PMID 17596603.",
+    "Mischke C et al. Gloves for preventing percutaneous exposure injuries. Cochrane Database Syst Rev 2014;CD009573. PMID 24610769.",
+    "ICRP Publication 118 (2012); APSF surgical fire prevention review (2020); MOH Malaysia Sharps Injury Surveillance Manual (2007)."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": 11,
+  "title": "Operating room, asepsis & sterility",
+  "subtitle": "Spaulding, autoclave validation, theatre design, skin prep, standard precautions",
+  "specialty": "general",
+  "source_doc": "011 – Operating room, asepsis, sterility & universal precautions",
+  "cards": [
+    {
+      "type": "hook",
+      "emoji": "🧼",
+      "title": "Sterile vs disinfected",
+      "body": "Sterilisation kills **everything**, spores included — disinfection does not. Cleaning always comes first."
+    },
+    {
+      "type": "classification",
+      "title": "Spaulding",
+      "body": "Critical | Sterile tissue → **sterilise**\nSemi-critical | Mucosa → high-level disinfection\nNon-critical | Intact skin → low-level"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "Most resistant to conventional sterilisation?",
+      "reveal": "**Prions** — then spores, mycobacteria, non-enveloped viruses."
+    },
+    {
+      "type": "numbers",
+      "title": "Autoclave",
+      "body": "134 °C | ~3 min hold\n121 °C | ~15 min hold\nDaily | Bowie–Dick test\n**Geobacillus** | biological indicator (steam)"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Shave the site while the surgeon scrubs”?\n✗ Razor\n✓ No routine hair removal; **clippers** on the day if needed"
+    },
+    {
+      "type": "numbers",
+      "title": "Skin prep (Darouiche 2010)",
+      "body": "9.5% vs 16.1% | SSI, CHG-alcohol vs iodine\nLet it **dry** | pooled alcohol + diathermy = fire"
+    },
+    {
+      "type": "trap",
+      "title": "Examiners love to ask…",
+      "body": "“Laminar flow cuts SSI 2–4-fold”?\n✗ 1982 data\n✓ 2017 meta-analysis: no SSI **benefit**; WHO advises against it for that aim"
+    },
+    {
+      "type": "quiz",
+      "title": "Quick quiz",
+      "body": "“Universal precautions” — current term?",
+      "reveal": "**Standard** precautions for all patients, plus contact, droplet or airborne precautions."
+    }
+  ],
+  "references": [
+    "Darouiche RO et al. Chlorhexidine-alcohol vs povidone-iodine for surgical-site antisepsis. N Engl J Med 2010;362:18-26. PMID 20054046.",
+    "Bischoff P et al. Laminar airflow ventilation and SSI: systematic review and meta-analysis. Lancet Infect Dis 2017;17:553-561. PMID 28216243.",
+    "Allegranzi B et al. New WHO recommendations on preoperative measures for SSI prevention. Lancet Infect Dis 2016;16:e276-e287. PMID 27816413.",
+    "Rutala WA, Weber DJ, HICPAC. Guideline for Disinfection and Sterilization in Healthcare Facilities (2008, updated 2019)."
+  ]
+}

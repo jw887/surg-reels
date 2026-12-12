@@ -425,6 +425,56 @@
       "id": 18,
       "title": "Hirschsprung's & paediatric colostomy",
       "specialty": "paeds"
+    },
+    {
+      "id": 17,
+      "title": "Infantile hypertrophic pyloric stenosis",
+      "specialty": "paeds"
+    },
+    {
+      "id": 16,
+      "title": "Scrotal swellings & torsion",
+      "specialty": "urology"
+    },
+    {
+      "id": 15,
+      "title": "Undescended testis",
+      "specialty": "paeds"
+    },
+    {
+      "id": 14,
+      "title": "Paediatric hernias & hydrocele",
+      "specialty": "paeds"
+    },
+    {
+      "id": 13,
+      "title": "Sutures, instruments & implants",
+      "specialty": "general"
+    },
+    {
+      "id": 12,
+      "title": "Theatre hazards",
+      "specialty": "general"
+    },
+    {
+      "id": 11,
+      "title": "Operating room, asepsis & sterility",
+      "specialty": "general"
+    },
+    {
+      "id": 10,
+      "title": "Burns: delayed management & rehab",
+      "specialty": "plastics"
+    },
+    {
+      "id": 9,
+      "title": "Burns: acute management",
+      "specialty": "plastics"
+    },
+    {
+      "id": 8,
+      "title": "Burns: pathophysiology",
+      "specialty": "plastics"
     }
   ]
 }
